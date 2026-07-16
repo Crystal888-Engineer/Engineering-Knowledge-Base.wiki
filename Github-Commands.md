@@ -1,0 +1,74 @@
+# # Welcome to the Engineering-Knowledge-Base wiki!
+
+## ## How to add a file to your repository
+
+Files in GitHub can do a handful of things, but the main purpose of files is to store data and information about your project. To add a file to a repository, you need at least Write access.
+
+Let’s review how to add a file to your repository.
+
+* * On GitHub.com, navigate to the main page of the repository.
+
+* * In your repository, browse to the folder where you want to create a file by selecting the creating a new file link or uploading an existing file.
+
+* * Once added, above the list of files select the Add file ᐁ drop-down menu. Then select Create new file.
+
+* * In the file name field, type the name and extension for the file. To create subdirectories, type the / directory separator.
+
+* * In the file contents text box, type content for the file.
+
+* * To review the new content, above the file contents, select Preview.
+
+* * Select Commit changes.
+
+* * In the Commit message field, type a short and meaningful commit message that describes the change you made to the file. You can attribute the commit to more than one author in the commit message.
+
+* * Below the Commit message fields, decide whether to add your commit to the current branch or to a new branch. If your current branch is the default branch, you should choose to create a new branch for your commit, and then create a pull request.
+
+* * Select Commit changes or Propose changes.
+
+***
+
+***
+
+## ## Forking and cloning Gists
+
+[Creating Gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)
+
+You can fork a gist to create a copy of someone else's gist in your account.
+
+* * Navigate to the gist you want to fork.
+* * Select Fork at the top-right of the gist page.
+
+``git clone https://gist.github.com/your-gist-id.git``
+
+***
+
+***
+## ## Creating, editing, and deleting wiki pages
+
+You can use the GitHub wiki to create and manage documentation for your project.
+
+### ### To create a wiki page:
+
+* * Navigate to the repository.
+* * Select the Wiki tab.
+* * Select Create the first page if no pages exist, or New Page to add a page.
+* * Enter a title and content, then select Save Page.
+
+### ### To edit a wiki page:
+
+* * Navigate to the wiki page you want to edit.
+* * Select Edit at the top-right.
+* * Make changes and select Save Page.
+
+### ### To delete a wiki page:
+
+Deleting a wiki page requires using Git. Clone the wiki repository, remove the file, and push the change.
+
+Learn more about managing wikis in [GitHub Docs - Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).You can use the GitHub wiki to create and manage documentation for your project.
+
+***
+
+
+
+***
