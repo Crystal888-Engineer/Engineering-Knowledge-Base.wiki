@@ -69,3 +69,40 @@ On GitHub.com, navigate to the main page of the repository.
 Use labels, mentions, and reactions to manage collaboration effectively and increase issue visibility. Issue templates help maintain consistent structure and expectations for contributors.
 
 ***
+## Discussions
+
+Discussions are designed for conversations that aren’t necessarily tied to code—such as Q&A, ideas, or general feedback. They support open, ongoing communication within a shared forum and can be public or private, depending on the repository's visibility.
+
+Repository owners and those with Write access can enable GitHub Discussions for a community on their public and private repositories. The visibility of a discussion inherits visibility from the repository they’re created in.
+
+When you first enable GitHub Discussions, you're prompted to configure a welcome post.
+
+1. On GitHub.com, navigate to the main page of the repository.
+2. Under your repository name, select Settings.
+3. Scroll down to the Features section and under Discussions, select Setup discussions.
+4. Under Start a new discussion, edit the template to match your community's tone and resources.
+5. Select Start discussion.
+
+_You're now ready to create a new discussion._
+
+### Create a new discussion
+
+Any authenticated user who can view the repository can create a discussion in that repository. For organization-level discussions, any user who can view the source repository can also create a discussion.
+
+1. On GitHub.com, navigate to the main page of the repository or organization where you want to start a discussion.
+
+2. Under your repository or organization name, select Discussions.
+
+3. On the right side of the page, select New discussion.
+
+4. Select a discussion category by choosing Get started. All discussions must be placed in a category. Repository maintainers define these categories.
+
+Each discussion category includes a unique name, emoji, and description to clarify its purpose. Categories help maintainers organize how conversations are filed. They're customizable to help distinguish categories that are Q&A or more open-ended conversations. The following table shows the default categories for discussions and their purpose.
+
+***
+
+
+
+
+
+
