@@ -80,6 +80,16 @@ While GitHub Flow is a lightweight workflow designed for continuous delivery, Gi
 
 <img width="1150" height="1524" alt="image" src="https://github.com/user-attachments/assets/660bedda-fb28-4548-a2ee-34be7f54582f" />
 
+### Git flow Branch Types
+
+Git flow uses several long-lived and temporary branches:
+
+* **master**: Always reflects production-ready code.
+* **develop**: Contains the latest development work for the next release.
+* **feature**/*: Used to create new features; branched from develop and merged back when complete.
+* **release**/*: Prepares a new production release from develop; allows final testing and minor bug fixes.
+* **hotfix**/*: Used to quickly patch production issues; branched from master.
+
 ### How the Git flow Process Works
 
 1. Developers create feature branches from develop to build new functionality.
