@@ -100,7 +100,23 @@ Any authenticated user who can view the repository can create a discussion in th
 Each discussion category includes a unique name, emoji, and description to clarify its purpose. Categories help maintainers organize how conversations are filed. They're customizable to help distinguish categories that are Q&A or more open-ended conversations. The following table shows the default categories for discussions and their purpose.
 
 ***
+## Reference a discussion in an issue
+If a discussion leads to work that needs to be tracked, you can convert the discussion into an issue.
 
+1. Navigate to the discussion you want to convert.
+2. Select the ... (three dots) menu at the top-right of the discussion.
+3. Select Reference in new issue.
+4. Confirm the new issue title and body.
+5. This keeps track of actionable work that originates from community conversations.
+
+## Pinning a discussion
+You can pin important discussions to the top of the Discussions page for better visibility.
+
+1. Navigate to the discussion you want to pin.
+2. Select the ... (three dots) menu at the top-right of the discussion.
+3. Select Pin discussion.
+
+Pinned discussions are helpful for highlighting announcements, important questions, or ongoing topics the community should notice
 
 
 
