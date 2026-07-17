@@ -35,3 +35,37 @@ While GitHub Flow is a lightweight workflow designed for continuous delivery, Gi
 6. If a critical production bug arises, a hotfix branch is created from master. Once fixed, it’s merged into both master and develop.
 
 ***
+## Issues
+
+GitHub Issues are used to track ideas, feedback, tasks, or bugs for work on GitHub. Issues can be created in various ways, so you can choose the most convenient method for your workflow.
+
+This walkthrough covers how to create an issue from a repository. Issues can also be created from:
+
+* An item in a task list.
+* A note in a project.
+* A comment in an issue or pull request.
+* A specific line of code.
+* A URL query.
+
+### Creating an issue from a repository
+
+On GitHub.com, navigate to the main page of the repository.
+1. Under your repository name, select Issues.
+2. If your repository uses issue templates, you should get a list of issues types, select the one you'd like to use.
+3. If the type of issue you'd like to open isn't included in the available options, select Blank issue. 
+
+> If not using templates, skip to Step 5.
+
+> If your repository uses issue forms, you'll see a structured form to fill out instead of a blank issue template. Issue forms allow maintainers to collect specific information in a standardized format.
+
+4. In the Add a title field, enter a title for your issue.
+
+5. In the Add a description field, type a description of your issue.
+
+6. If you're a project maintainer, you can assign the issue to someone, add it to a project board, associate it with a milestone, or apply a label.
+
+7. When you're finished, select Submit new issue
+
+Use labels, mentions, and reactions to manage collaboration effectively and increase issue visibility. Issue templates help maintain consistent structure and expectations for contributors.
+
+***
