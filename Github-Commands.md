@@ -100,3 +100,21 @@ Git flow uses several long-lived and temporary branches:
 6. If a critical production bug arises, a hotfix branch is created from master. Once fixed, it’s merged into both master and develop.
 
 ***
+## Issues
+
+GitHub Issues are used to track ideas, feedback, tasks, or bugs for work on GitHub. Issues can be created in various ways, so you can choose the most convenient method for your workflow.
+
+This walkthrough covers how to create an issue from a repository. Issues can also be created from:
+
+An item in a task list.
+* A note in a project.
+* A comment in an issue or pull request.
+* A specific line of code.
+* A URL query.
+
+Have a look under _Github Exercise_ for step-by-step instructions.
+
+***
+
+
+
