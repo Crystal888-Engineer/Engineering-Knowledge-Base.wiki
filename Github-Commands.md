@@ -115,6 +115,11 @@ An item in a task list.
 Have a look under _Github Exercise_ for step-by-step instructions.
 
 ***
+## Discussions
 
+Discussions are designed for conversations that aren’t necessarily tied to code—such as Q&A, ideas, or general feedback. They support open, ongoing communication within a shared forum and can be public or private, depending on the repository's visibility.
 
+Have a look under _Github Exercise_ for step-by-step instructions.
+
+***
 
