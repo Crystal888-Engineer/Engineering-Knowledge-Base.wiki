@@ -40,7 +40,7 @@ You can fork a gist to create a copy of someone else's gist in your account.
 ``git clone https://gist.github.com/your-gist-id.git``
 
 ***
-## reating, editing, and deleting wiki pages
+## Creating, editing, and deleting wiki pages
 
 You can use the GitHub wiki to create and manage documentation for your project.
 
