@@ -74,3 +74,19 @@ The GitHub flow is a simple workflow that helps you safely make and share change
 Have a look under _Github Exercise_.
 
 ***
+## Git flow
+
+While GitHub Flow is a lightweight workflow designed for continuous delivery, Git flow is a more structured branching model often used in release-driven environments. Git flow has been around longer than GitHub Flow, and you may still see the term master used instead of main as the default branch.
+
+<img width="1150" height="1524" alt="image" src="https://github.com/user-attachments/assets/660bedda-fb28-4548-a2ee-34be7f54582f" />
+
+### How the Git flow Process Works
+
+1. Developers create feature branches from develop to build new functionality.
+2. When it's time for a release, a release branch is created from develop. This isolates release preparation work so development can continue uninterrupted.
+3. Bug fixes can be added to the release branch, but major features should wait for a future release.
+4. Once ready, the release branch is merged into master and tagged with a version number. GitHub can use these tags to help you generate release notes.
+5. The same release branch should be merged back into develop to keep it in sync.
+6. If a critical production bug arises, a hotfix branch is created from master. Once fixed, it’s merged into both master and develop.
+
+***
