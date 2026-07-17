@@ -122,4 +122,14 @@ Discussions are designed for conversations that aren’t necessarily tied to cod
 Have a look under _Github Exercise_ for step-by-step instructions.
 
 ***
+## What are GitHub Pages?
+
+Now let’s take a look at GitHub Pages. You can use GitHub Pages to publicize and host a website about yourself, your organization, or your project directly from a repository on GitHub.com.
+
+GitHub Pages is a static site-hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub. Optionally, you can run the files through a build process and publish a website. You can specify a source branch and folder (e.g., /docs) for your Pages site, and GitHub will host the content publicly.
+
+***
+
+
+
 
