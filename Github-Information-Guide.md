@@ -458,6 +458,32 @@ GitHub provides detailed billing and consumption reports to track the usage of m
 
 GitHub Actions is a CI/CD automation tool where workflows run on virtual machines. The minutes consumed in these workflows are metered based on repository type, runner type, and usage.
 
+**Billing Details**
+* Free Allocation:
+> * Public repositories get unlimited free minutes.
+> * Private repositories receive free minutes based on the plan:
+> > * GitHub Free: 2,000 minutes/month
+> > * GitHub Pro: 3,000 minutes/month
+> > * GitHub Team: 3,000 minutes/month
+> > * GitHub Enterprise: 50,000 minutes/month
+* Pricing per Runner Type (as of 2024):
+> * Linux: .008 per minute
+> * Windows: .016 per minute
+> * macOS: .08 per minute
+
+## 🌍 Storage for GitHub Packages
+GitHub Packages allows storing artifacts, container images, and dependencies. Storage is metered based on the volume of stored data and data transfer usage.
+
+**Billing Details**
+* Free Allocation:
+> * Public repositories: Free storage and bandwidth.
+> * Private repositories:
+> * Storage up to 2GB
+> * Data transfer up to 1GB per month
+
+For details on storage limits and usage beyond the free allocation, see [GitHub’s pricing page](https://github.com/pricing).
+
+
 **Go to GitHub Exercises for samples**
 
 ***
