@@ -1,0 +1,2 @@
+**© 2026 Vitaray Intelligence (Crystal Jacobs).**
+This repository serves as a technical knowledge base for learning, research, and documentation. All original content remains the intellectual property of Vitaray Intelligence unless otherwise indicated.
