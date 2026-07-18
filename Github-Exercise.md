@@ -301,46 +301,46 @@ This helps you:
 
 ***
 
-# 📚 Metered Usage Reports
+## ⚙️ Metered Usage Reports
 
-## 🌍 GitHub Actions Minutes
+### 🤖 GitHub Actions Minutes
 GitHub Actions is a CI/CD automation tool where workflows run on virtual machines. The minutes consumed in these workflows are metered based on repository type, runner type, and usage.
 
-### Tracking Consumption
+**Tracking Consumption**
 * Navigate to **Settings → Billing **in your GitHub organization or account.
 * Under the **GitHub Actions** section, you can see the number of minutes used.
 * Usage is broken down by repository, runner type (Linux, macOS, Windows), and remaining quota.
 
-## 🌍 Storage for GitHub Packages
+### 🤖 Storage for GitHub Packages
 
-### 🤖 Tracking Consumption
+**Tracking Consumption**
 * Navigate to **Settings → Billing → GitHub Packages** to view storage usage.
 * Breakdown includes **storage (GB)** and **data transfer (GB)** used per repository.
 
-## 🌍 GitHub Enterprise (GHE) Licenses
+### 🤖 GitHub Enterprise (GHE) Licenses
 
-### 🤖 Tracking Consumption
+**Tracking Consumption**
 * Go to Enterprise Settings → Billing to view license usage reports.
 * Monitor active users vs. allocated licenses.
 
-## 🌍 GitHub Advanced Security (GHAS) Licenses
+### 🤖 GitHub Advanced Security (GHAS) Licenses
 
-### 🤖 Tracking Consumption
+**Tracking Consumption**
 * To view GitHub Advanced Security (GHAS) usage, on GitHub.com, select Enterprises from the side navigation, select your enterprise from the list, then navigate to Billing → Advanced Security.
 
 * An active committer is anyone who has pushed at least one commit to a repository with GitHub Advanced Security (GHAS) enabled within the last 90 days, regardless of when the commit was originally authored.
 
 * GHAS billing is based on the number of unique active committers per billing period.
 
-## 🌍 GitHub Copilot
+### 🤖 GitHub Copilot
 
-### 🤖 Tracking Consumption
+**Tracking Consumption**
 * Admins can track Copilot usage under Billing → Copilot in organization settings.
 * The report shows active users and monthly billing estimates.
 
-## 🌍 Large File Storage (LFS)
+### 🤖 Large File Storage (LFS)
 
-### 🤖 Tracking Consumption
+**Tracking Consumption**
 * View LFS usage in Billing → LFS Usage.
 * Report includes storage (GB) and bandwidth usage (GB).
 
