@@ -40,6 +40,7 @@ You can fork a gist to create a copy of someone else's gist in your account.
 ``git clone https://gist.github.com/your-gist-id.git``
 
 ***
+
 ## 🌍 Creating, editing, and deleting wiki pages
 
 You can use the GitHub wiki to create and manage documentation for your project.
@@ -68,7 +69,6 @@ Learn more about managing wikis in [GitHub Docs - Adding or editing wiki pages](
 ## 🌍 The GitHub flow
 
 <img width="2100" height="671" alt="image" src="https://github.com/user-attachments/assets/2f906808-08dc-41c0-80d5-fab312e42826" />
-
 The GitHub flow is a simple workflow that helps you safely make and share changes. It’s great for trying out ideas and collaborating with your team using branches, pull requests, and merges.
 
 Have a look under _Github Exercise_.
