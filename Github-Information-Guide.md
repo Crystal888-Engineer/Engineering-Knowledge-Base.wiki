@@ -471,6 +471,11 @@ GitHub Actions is a CI/CD automation tool where workflows run on virtual machine
 > * Windows: .016 per minute
 > * macOS: .08 per minute
 
+**Optimization Strategies**
+* Use self-hosted runners for high-volume workflows to reduce costs.
+* Optimize workflow scripts by caching dependencies and reducing redundant jobs.
+* Limit workflows to only trigger when necessary (e.g., push to main branch only).
+
 ## 🌍 Storage for GitHub Packages
 GitHub Packages allows storing artifacts, container images, and dependencies. Storage is metered based on the volume of stored data and data transfer usage.
 
@@ -481,15 +486,68 @@ GitHub Packages allows storing artifacts, container images, and dependencies. St
 > * Storage up to 2GB
 > * Data transfer up to 1GB per month
 
-For details on storage limits and usage beyond the free allocation, see [GitHub’s pricing page](https://github.com/pricing).
+**Optimization Strategies**
+* Regularly delete unused packages or enable retention policies.
+* Store frequently accessed images in a centralized registry to reduce duplication.
+* Use compressed formats to reduce storage consumption.
 
+For details on storage limits and usage beyond the free allocation, see [GitHub’s pricing page](https://github.com/pricing).
 
 **Go to GitHub Exercises for samples**
 
+## 🌍 GitHub Enterprise (GHE) Licenses
+
+**Billing Details**
+> * Pricing Model:
+> * Each user with access to private repositories consumes one license.
+* Organizations pay per user annually or monthly.
+* Inactive Users:
+> * If an admin removes a user, the license remains assigned for the billing period but can be reallocated.
+
+**Optimization Strategies**
+* Audit inactive users and revoke access to free up licenses.
+* Use SSO and SCIM provisioning to automate user management.
+
+## 🌍 GitHub Advanced Security (GHAS) Licenses
+
+**Billing Details**
+> * Pricing Model:
+> * Charged per unique committer per month.
+* If a committer contributes to multiple repositories, they only count once.
+* **Free Tier:** Not available (only for public repositories).
+
+**Optimization Strategies**
+* Restrict GHAS to repositories that truly need advanced security.
+* Use branch protections to limit unnecessary scans on feature branches.
+
+## 🌍 GitHub Copilot
+GitHub Copilot provides AI-driven code completion and suggestions, billed per user.
+
+**Billing Details**
+* Access Model:
+> * Available for individuals and businesses with different subscription options.
+* Free Access:
+> * Free for students and verified open-source maintainers.
+> * Free for select enterprise customers (trial-based).
+
+**Optimization Strategies**
+* Regularly review and deactivate Copilot for users who don’t need it.
+* Encourage developers to disable Copilot in projects where AI-generated code is unnecessary.
+
+## 🌍 Large File Storage (LFS)
+
+GitHub LFS is used for storing large binary files separately from Git repositories.
+
+**Billing Details**
+* Free Tier:
+* 1GB of storage per account per month
+* 1GB of bandwidth usage per month
+
+For more information on Git Large File Storage (LFS) usage and limits, see [GitHub's LFS documentation](https://docs.github.com/en/github/managing-large-files/about-git-large-file-storage#about-storage-and-bandwidth-usage).
+
+**Optimization Strategies**
+* Use external storage services (e.g., AWS S3, Azure Blob Storage) for large files.
+* Delete unused large files to optimize storage.
+* Enable Git LFS file pruning to remove unreferenced objects.
+
 ***
-
-
-
-
-
-
