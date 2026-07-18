@@ -129,7 +129,143 @@ Now let’s take a look at GitHub Pages. You can use GitHub Pages to publicize a
 GitHub Pages is a static site-hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub. Optionally, you can run the files through a build process and publish a website. You can specify a source branch and folder (e.g., /docs) for your Pages site, and GitHub will host the content publicly.
 
 ***
+# GitHub accounts and plans
 
+## GitHub account types
 
+It's important to understand that there's a difference between the types of GitHub accounts and the GitHub plans. Here are the three types of GitHub accounts:
 
+* Personal
+* Organization
+* Enterprise
 
+## Personal accounts
+
+**A GitHub personal account **(user account) is your identity on GitHub. It has a unique username and profile, and it owns resources such as repositories, projects, and packages. Any actions you perform—such as creating repositories, opening issues, or reviewing pull requests—are linked to your account. Personal accounts can use either GitHub Free or GitHub Pro.
+
+## Organization accounts
+
+**GitHub Organization: **A shared account that allows multiple people to collaborate on repositories, projects, and packages. Users sign in with their own personal GitHub accounts, and all actions are attributed to those accounts. Members can be assigned different roles and permissions, while organization owners and administrators manage settings, security, and access.
+
+## Enterprise accounts
+
+GitHub Enterprise Account: A central management account for multiple GitHub organizations. It enables enterprise owners to manage billing, security, policies, and access across all organizations, ensuring consistent governance and administration.
+
+## GitHub plans
+
+There are several free GitHub products, in addition to the paid ones:
+
+* GitHub Free for personal accounts and organizations
+* GitHub Pro for personal accounts
+* GitHub Team
+* GitHub Enterprise
+
+## GitHub Free
+
+GitHub Free provides the basics for individuals and organizations. Anyone can sign up for the free version of GitHub.
+
+### GitHub Free for personal accounts
+
+Signing up for GitHub Free gives a new user a personal user account. A personal user account includes unlimited public and private repositories and unlimited collaborators.
+
+With GitHub Free, a personal account includes:
+
+* GitHub Community Support
+* Dependabot alerts
+* Two-factor authentication enforcement
+* 500-MB GitHub Packages storage
+* 120 GitHub Codespaces core hours per month
+* 15-GB GitHub Codespaces storage per month
+* GitHub Actions:
+> * 2,000 minutes per month
+> * Deployment protection rules for public repositories
+
+## GitHub Free for organizations:
+
+With GitHub Free for organizations, you can work with unlimited collaborators on unlimited public repositories, with a full feature set. Or, unlimited private repositories with a limited feature set.
+
+In addition to the features available with GitHub Free for personal accounts, GitHub Free for organizations includes:
+
+* Team access controls for managing groups
+
+## GitHub Pro
+
+GitHub Pro is similar to GitHub Free but comes with upgraded features. The plan is designed for individual developers (using their personal account) who want advanced tools and insight within their repositories but don't belong to a team.
+
+GitHub Pro accounts include all of the features of a GitHub Free account, plus the following advanced features:
+
+* GitHub Support via email
+* 3,000 GitHub Actions minutes per month
+* 2-GB GitHub Packages storage
+* 180 GitHub Codespaces core hours per month
+* 20-GB GitHub Codespaces storage per month
+* Advanced tools and insights in private repositories:
+* Required pull request reviewers
+* Multiple pull request reviewers
+* Protected branches
+* Code owners
+* Autolinked references
+* GitHub Pages
+* Wikis
+* Repository insight graphs for pulse, contributors, traffic, commits, code frequency, network, and forks
+
+## GitHub Team
+
+GitHub Team is designed for organizations that need enhanced collaboration, security, and workflow management features beyond what’s available in GitHub Free for organizations. While it includes more generous usage limits (like additional GitHub Actions minutes and Packages storage), the real value lies in the advanced features that support teams working together efficiently and securely.
+
+Let's go over the extra features in GitHub Team that help with team collaboration:
+
+* GitHub Support via email
+* 3,000 GitHub Actions minutes per month
+* 2-GB GitHub Packages storage
+* Advanced tools and insights in private repositories:
+* Required pull request reviewers
+* Multiple pull request reviewers
+* Draft pull requests
+* Team pull request reviewers
+* Protected branches
+* Code owners
+* Scheduled reminders
+* GitHub Pages and Wikis for documentation and web content
+* Insightful repository graphs (e.g., pulse, contributors, traffic, commits, network)
+* Ability to enable or disable GitHub Codespaces for cloud development
+
+## GitHub Enterprise
+
+GitHub Enterprise provides enhanced support, robust security, compliance capabilities, and advanced deployment controls for organizations at scale.
+
+When you sign up for GitHub Enterprise, you create an enterprise account. As the enterprise owner, you can manage multiple organizations under a single umbrella, control administrator access, and enforce consistent security policies across your entire enterprise.
+
+In addition to everything included in GitHub Team, GitHub Enterprise adds:
+
+* Dedicated GitHub Enterprise Support
+* Expanded security, compliance, and deployment capabilities
+* Centralized user authentication and management through external identity providers
+* Deployment protection rules for private or internal repositories
+* GitHub Connect, which allows secure sharing of selected data between GitHub Enterprise Server and GitHub Enterprise Cloud—enabling unified contributions, centralized user identity, and greater visibility across environments
+* Option to purchase GitHub Advanced Security for enhanced code and dependency protection
+
+## GitHub Enterprise options
+
+There are two different GitHub Enterprise options:
+
+* GitHub Enterprise Server (GHES)
+* GitHub Enterprise Cloud (GHEC)
+
+The significant difference between GitHub Enterprise Server (GHES) and GitHub Enterprise Cloud is that GHES is a self-hosted solution that allows organizations to have full control over their infrastructure.
+
+The other difference between GHES and GitHub Enterprise Cloud is that GitHub Enterprise Cloud includes a dramatic increase in both GitHub Actions minutes and GitHub Packages storage.
+
+Here are the extra features of GitHub Enterprise Cloud:
+
+* 50,000 GitHub Actions minutes per month
+* 50-GB GitHub Packages storage
+* A service level agreement for 99.9% monthly uptime
+* Option to centrally manage policy and billing for multiple GitHub.com organizations with an enterprise account
+* Option to provision and manage the user accounts for your developers, by using Enterprise Managed Users
+
+_GitHub Copilot is not included in any plan by default. However, Copilot Business and Copilot Enterprise can be added to eligible plans._
+
+***
+
+## GitHub Mobile and GitHub Desktop
