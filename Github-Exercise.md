@@ -294,10 +294,24 @@ Monitor API-based integrations using:
 curl -H "Authorization: token YOUR-TOKEN" \
 "https://api.github.com/enterprises/YOUR-ENTERPRISE/audit-log"
 `
-
 This helps you:
 * Detect Inactive Services: Find services no longer in use.
 * Audit Third-Party Tools: Ensure external tools are necessary and properly configured.
 * Reduce Costs: Disable services that are not providing value."
+
+***
+
+# 📚 Metered Usage Reports
+
+## 🌍 GitHub Actions Minutes
+GitHub Actions is a CI/CD automation tool where workflows run on virtual machines. The minutes consumed in these workflows are metered based on repository type, runner type, and usage.
+
+### Tracking Consumption
+* Navigate to **Settings → Billing **in your GitHub organization or account.
+* Under the **GitHub Actions** section, you can see the number of minutes used.
+* Usage is broken down by repository, runner type (Linux, macOS, Windows), and remaining quota.
+
+
+
 
 
