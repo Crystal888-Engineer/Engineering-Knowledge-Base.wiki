@@ -379,5 +379,49 @@ GitHub's enhanced billing platform provides improved tools for financial managem
 
 * **Billing alerts** – Admins can receive alerts when approaching spending limits through the GitHub UI and by email notifications.
 
+_Refer to GitHub Exercises for code samples_
+
 ***
+
+## 🌍 License Usage Stats in Machine and Peripheral Devices
+
+Tracking license usage is essential for cost optimization and security compliance. Machine accounts (used for automation) and peripheral services (such as CI/CD, integrations, and API consumers) can consume licenses, impacting enterprise costs and resource management.
+
+## 🌍 Understanding Machine Accounts and Peripheral Services
+
+### 🤖 Machine Accounts
+
+A Machine Account is a GitHub account used by software or automation, rather than a person. It performs tasks automatically, such as running scripts, deploying applications, or integrating with external tools.
+
+**Key Points**
+* Used by automation, not human users.
+* Runs scripts, deployments, and other automated workflows.
+* Commonly used with CI/CD tools such as GitHub Actions, Jenkins, and CircleCI.
+* Has its own GitHub account and credentials.
+* Counts as a licensed GitHub user (consumes a GitHub license).
+
+Think of it as: A dedicated GitHub user account that allows software to securely perform tasks on behalf of a team without using a person's account
+
+### 🤖 Peripheral Services
+
+**Peripheral Services** are **external tools and services** that connect to GitHub using its APIs. They extend GitHub's functionality by automating tasks, integrating workflows, and improving development processes.
+
+#### Common Examples
+
+* **CI/CD Tools** – GitHub Actions, GitHub Runners, Jenkins
+* **Security Tools** – Dependabot, Snyk, CodeQL
+* **Third-Party Integrations** – Slack, Jira, Datadog
+* **Self-hosted GitHub Runners** – Execute workflows on your own infrastructure
+
+#### Why They Matter
+
+* Identify **unused integrations** and reduce unnecessary costs.
+* Monitor connected services and automation.
+* Detect **inactive or misconfigured** services that could create security risks.
+* Ensure integrations continue to function correctly and securely.
+
+> **Think of it as:** Peripheral services are the external tools that connect to GitHub to automate work, enhance security, and integrate with other systems.
+
+
+
 
