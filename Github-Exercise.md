@@ -311,7 +311,10 @@ GitHub Actions is a CI/CD automation tool where workflows run on virtual machine
 * Under the **GitHub Actions** section, you can see the number of minutes used.
 * Usage is broken down by repository, runner type (Linux, macOS, Windows), and remaining quota.
 
+## 🌍 Storage for GitHub Packages
 
-
+### Tracking Consumption
+* Navigate to **Settings → Billing → GitHub Packages** to view storage usage.
+* Breakdown includes **storage (GB)** and **data transfer (GB)** used per repository.
 
 
