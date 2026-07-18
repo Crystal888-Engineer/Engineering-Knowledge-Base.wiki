@@ -426,24 +426,44 @@ Think of it as: A dedicated GitHub user account that allows software to securely
 
 The following best practices will help you audit usage, enforce policies, and streamline your automation footprint:
 
-* Audit Machine Accounts Regularly: Identify and deactivate unused machine accounts.
+* **Audit Machine Accounts Regularly:** Identify and deactivate unused machine accounts.
 > * Over time, organizations accumulate unused or stale machine accounts that may still have access to repositories and systems.
 > * Unused accounts increase security risks, as they can be exploited if compromised.
 > * Regular audits ensure that only active and necessary machine accounts exist, reducing exposure to unauthorized access.
 
-* Monitor API Usage: Track third-party tools consuming enterprise licenses.
+* **Monitor API Usage:** Track third-party tools consuming enterprise licenses.
 > * Many third-party applications, CI/CD pipelines, and integrations consume GitHub API resources and enterprise licenses.
 > * Excessive API calls can lead to rate limits, affecting developers' workflows.
 > * Unauthorized or unknown API usage can expose sensitive data and security vulnerabilities.
 
-* Optimize Runner Usage: Identify idle self-hosted runners and reduce GitHub-hosted runner costs.
+* **Optimize Runner Usage:** Identify idle self-hosted runners and reduce GitHub-hosted runner costs.
 > * Self-hosted and GitHub-hosted runners execute CI/CD workflows. Inefficient use leads to unnecessary costs.
 > * Idle self-hosted runners waste computing resources and may expose organizations to security risks if left unmonitored.
 > * GitHub-hosted runners operate on a pay-as-you-go basis, and optimizing usage can significantly reduce costs.
 
-*** Restrict Machine Accounts:** Limit their permissions and enforce security policies.
+* **Restrict Machine Accounts:** Limit their permissions and enforce security policies.
 > * Machine accounts should not have unnecessary access to repositories, reducing the risk of privilege escalation.
 > * If compromised, machine accounts can be exploited to manipulate source code, deploy malicious changes, or expose secrets.
+> * Enforcing security policies helps ensure compliance and minimizes potential breaches.
 
-Enforcing security policies helps ensure compliance and minimizes potential breaches.
 Tracking license usage for machine accounts and peripheral services is crucial for cost optimization, security, and compliance in GitHub Enterprise. Admins should leverage GitHub UI, GraphQL, and REST APIs to identify inactive accounts, optimize usage, and prevent unnecessary spending.
+
+***
+
+# 📚 Metered Usage Reports
+
+GitHub provides detailed billing and consumption reports to track the usage of metered products. These reports help administrators monitor costs, allocate resources efficiently, and ensure compliance with organizational policies.
+
+## 🌍 GitHub Actions Minutes
+
+GitHub Actions is a CI/CD automation tool where workflows run on virtual machines. The minutes consumed in these workflows are metered based on repository type, runner type, and usage.
+
+**Go to GitHub Exercises for samples**
+
+***
+
+
+
+
+
+
