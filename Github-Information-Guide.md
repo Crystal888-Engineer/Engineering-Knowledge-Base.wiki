@@ -1,6 +1,6 @@
 # Welcome to the Engineering-Knowledge-Base wiki!
 
-## How to add a file to your repository
+# 📚 How to add a file to your repository
 
 Files in GitHub can do a handful of things, but the main purpose of files is to store data and information about your project. To add a file to a repository, you need at least Write access.
 
@@ -28,7 +28,7 @@ Let’s review how to add a file to your repository.
 
 ***
 
-## Forking and cloning Gists
+## 🌍 Forking and cloning Gists
 
 [Creating Gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)
 
@@ -40,7 +40,7 @@ You can fork a gist to create a copy of someone else's gist in your account.
 ``git clone https://gist.github.com/your-gist-id.git``
 
 ***
-## Creating, editing, and deleting wiki pages
+## 🌍 Creating, editing, and deleting wiki pages
 
 You can use the GitHub wiki to create and manage documentation for your project.
 
@@ -65,7 +65,7 @@ Learn more about managing wikis in [GitHub Docs - Adding or editing wiki pages](
 
 ***
 
-## The GitHub flow
+## 🌍 The GitHub flow
 
 <img width="2100" height="671" alt="image" src="https://github.com/user-attachments/assets/2f906808-08dc-41c0-80d5-fab312e42826" />
 
@@ -74,7 +74,7 @@ The GitHub flow is a simple workflow that helps you safely make and share change
 Have a look under _Github Exercise_.
 
 ***
-## Git flow
+## 🌍 Git flow
 
 While GitHub Flow is a lightweight workflow designed for continuous delivery, Git flow is a more structured branching model often used in release-driven environments. Git flow has been around longer than GitHub Flow, and you may still see the term master used instead of main as the default branch.
 
@@ -100,7 +100,8 @@ Git flow uses several long-lived and temporary branches:
 6. If a critical production bug arises, a hotfix branch is created from master. Once fixed, it’s merged into both master and develop.
 
 ***
-## Issues
+
+## 🌍 Issues
 
 GitHub Issues are used to track ideas, feedback, tasks, or bugs for work on GitHub. Issues can be created in various ways, so you can choose the most convenient method for your workflow.
 
@@ -115,23 +116,26 @@ An item in a task list.
 Have a look under _Github Exercise_ for step-by-step instructions.
 
 ***
-## Discussions
+
+## 🌍 Discussions
 
 Discussions are designed for conversations that aren’t necessarily tied to code—such as Q&A, ideas, or general feedback. They support open, ongoing communication within a shared forum and can be public or private, depending on the repository's visibility.
 
 Have a look under _Github Exercise_ for step-by-step instructions.
 
 ***
-## What are GitHub Pages?
+
+## 🌍 What are GitHub Pages?
 
 Now let’s take a look at GitHub Pages. You can use GitHub Pages to publicize and host a website about yourself, your organization, or your project directly from a repository on GitHub.com.
 
 GitHub Pages is a static site-hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub. Optionally, you can run the files through a build process and publish a website. You can specify a source branch and folder (e.g., /docs) for your Pages site, and GitHub will host the content publicly.
 
 ***
-# GitHub accounts and plans
 
-## GitHub account types
+# 📚 GitHub accounts and plans
+
+## 🌍 GitHub account types
 
 It's important to understand that there's a difference between the types of GitHub accounts and the GitHub plans. Here are the three types of GitHub accounts:
 
@@ -139,19 +143,19 @@ It's important to understand that there's a difference between the types of GitH
 * Organization
 * Enterprise
 
-## Personal accounts
+## 🌍 Personal accounts
 
 **A GitHub personal account **(user account) is your identity on GitHub. It has a unique username and profile, and it owns resources such as repositories, projects, and packages. Any actions you perform—such as creating repositories, opening issues, or reviewing pull requests—are linked to your account. Personal accounts can use either GitHub Free or GitHub Pro.
 
-## Organization accounts
+## 🌍 Organization accounts
 
 **GitHub Organization: **A shared account that allows multiple people to collaborate on repositories, projects, and packages. Users sign in with their own personal GitHub accounts, and all actions are attributed to those accounts. Members can be assigned different roles and permissions, while organization owners and administrators manage settings, security, and access.
 
-## Enterprise accounts
+## 🌍 Enterprise accounts
 
 GitHub Enterprise Account: A central management account for multiple GitHub organizations. It enables enterprise owners to manage billing, security, policies, and access across all organizations, ensuring consistent governance and administration.
 
-## GitHub plans
+## 🌍 GitHub plans
 
 There are several free GitHub products, in addition to the paid ones:
 
@@ -160,11 +164,11 @@ There are several free GitHub products, in addition to the paid ones:
 * GitHub Team
 * GitHub Enterprise
 
-## GitHub Free
+## 🌍 GitHub Free
 
 GitHub Free provides the basics for individuals and organizations. Anyone can sign up for the free version of GitHub.
 
-### GitHub Free for personal accounts
+## 🌍 GitHub Free for personal accounts
 
 Signing up for GitHub Free gives a new user a personal user account. A personal user account includes unlimited public and private repositories and unlimited collaborators.
 
@@ -180,7 +184,7 @@ With GitHub Free, a personal account includes:
 > * 2,000 minutes per month
 > * Deployment protection rules for public repositories
 
-## GitHub Free for organizations:
+## 🌍 GitHub Free for organizations:
 
 With GitHub Free for organizations, you can work with unlimited collaborators on unlimited public repositories, with a full feature set. Or, unlimited private repositories with a limited feature set.
 
@@ -188,7 +192,7 @@ In addition to the features available with GitHub Free for personal accounts, Gi
 
 * Team access controls for managing groups
 
-## GitHub Pro
+## 🌍 GitHub Pro
 
 GitHub Pro is similar to GitHub Free but comes with upgraded features. The plan is designed for individual developers (using their personal account) who want advanced tools and insight within their repositories but don't belong to a team.
 
@@ -209,7 +213,7 @@ GitHub Pro accounts include all of the features of a GitHub Free account, plus t
 * Wikis
 * Repository insight graphs for pulse, contributors, traffic, commits, code frequency, network, and forks
 
-## GitHub Team
+## 🌍 GitHub Team
 
 GitHub Team is designed for organizations that need enhanced collaboration, security, and workflow management features beyond what’s available in GitHub Free for organizations. While it includes more generous usage limits (like additional GitHub Actions minutes and Packages storage), the real value lies in the advanced features that support teams working together efficiently and securely.
 
@@ -230,7 +234,7 @@ Let's go over the extra features in GitHub Team that help with team collaboratio
 * Insightful repository graphs (e.g., pulse, contributors, traffic, commits, network)
 * Ability to enable or disable GitHub Codespaces for cloud development
 
-## GitHub Enterprise
+## 🌍 GitHub Enterprise
 
 GitHub Enterprise provides enhanced support, robust security, compliance capabilities, and advanced deployment controls for organizations at scale.
 
@@ -245,7 +249,7 @@ In addition to everything included in GitHub Team, GitHub Enterprise adds:
 * GitHub Connect, which allows secure sharing of selected data between GitHub Enterprise Server and GitHub Enterprise Cloud—enabling unified contributions, centralized user identity, and greater visibility across environments
 * Option to purchase GitHub Advanced Security for enhanced code and dependency protection
 
-## GitHub Enterprise options
+## 🌍 GitHub Enterprise options
 
 There are two different GitHub Enterprise options:
 
@@ -268,4 +272,4 @@ _GitHub Copilot is not included in any plan by default. However, Copilot Busines
 
 ***
 
-## GitHub Mobile and GitHub Desktop
+## 🌍 GitHub Mobile and GitHub Desktop
