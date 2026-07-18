@@ -273,4 +273,111 @@ _GitHub Copilot is not included in any plan by default. However, Copilot Busines
 
 ***
 
-## 🌍 GitHub Mobile and GitHub Desktop
+# 📚 GitHub Mobile and GitHub Desktop
+
+## 🌍 GitHub Mobile
+
+GitHub Mobile gives you a way to do high-impact work on GitHub quickly and from anywhere. GitHub Mobile is a safe and secure way to access your GitHub data through a trusted, first-party client application. GitHub Mobile is available for both iOS and Android devices.
+
+With GitHub Mobile you can:
+
+* Manage, triage, and clear notifications from github.com by marking them as read, muting threads, or filtering notifications by type.
+* Read, review, and collaborate on issues and pull requests.
+* Edit files in pull requests.
+* Search for, browse, and interact with users, repositories, and organizations.
+* Receive a push notification when someone mentions your username.
+* Schedule your push notifications for specific custom hours.
+* Secure your GitHub.com account with two-factor authentication.
+* Verify your sign in attempts on unrecognized devices.
+* Perform lightweight GitHub tasks when you're away from your desktop.
+
+## 🌍 GitHub Desktop
+
+GitHub Desktop is an open-source application that helps streamline your Git workflow. It facilitates collaboration between you and your team and the sharing of Git and GitHub best practices within your team. GitHub Desktop is available for Windows and macOS.
+
+Here are a few of the many things you can do with GitHub Desktop:
+
+* Add repositories to GitHub Desktop to manage existing projects locally.
+* Clone repositories from GitHub to quickly set up projects locally and start working.
+* Add changes to your commit interactively, making it easier to manage and review changes before committing.
+* Quickly add coauthors to your commit, ensuring proper attribution in collaborative projects.
+* Check out branches with pull requests to review and collaborate on code changes.
+* View CI statuses to ensure code quality and streamline collaboration.
+* Compare changed images to visually review updates in image files.
+
+***
+
+# 📚 GitHub billing
+
+GitHub bills accounts based on type—personal, organization, or enterprise. Personal accounts and most organizations receive separate bills, while enterprise accounts can consolidate billing across multiple organizations or route charges to different cost centers based on internal configuration.
+
+## 🌍 Pricing for GitHub Actions
+
+GitHub Actions enable automation of workflows directly within repositories. Its pricing model varies based on repository visibility and account type:
+
+* **Public repositories** – GitHub Actions usage is free for public repositories, providing unlimited minutes on GitHub-hosted runners.
+
+* **Private repositories** – Each account receives a certain number of free minutes and storage for GitHub-hosted runners, depending on the account's plan. 
+
+_For example, GitHub Free for personal accounts includes 2,000 CI/CD minutes per month. Usage beyond the included amounts is managed by spending limits._
+
+## 🌍 Pricing and support options for organizations
+
+GitHub offers various plans tailored to organizational needs, each with distinct features and support options:
+
+**GitHub Free for Organizations Features:**
+
+* Unlimited public/private repositories
+* Community support
+* 2,000 CI/CD minutes per month
+
+**GitHub Team Features:**
+
+* Everything in Free, plus:
+> * More collaboration tools
+> * Code owners
+> * Required reviews
+> * Enforced branch protections
+> * Email support
+
+**GitHub Enterprise Features:**
+
+* Everything in Team, plus:
+> * SAML (Security Assertion Markup Language) single sign-on
+> * Advanced auditing
+> * GitHub Connect
+> * 24/7 support
+> * Enterprise-level security features
+
+For more information about available features and pricing tiers, see GitHub’s [pricing page](https://github.com/pricing).
+
+## 🌍 Usage-based billing for licenses (metered billing)
+
+With the enhanced billing platform, GitHub introduced a usage-based billing model for licenses:
+
+* **Monthly billing **– Organizations are billed monthly for the exact number of GitHub Enterprise and GitHub Advanced Security licenses used.
+
+* **Pro rata charges** – If a user starts consuming a license partway through the month, the organization is charged a pro rata amount for that user's usage.
+
+* **Dynamic adjustments **– If a user stops consuming a license during the month, the billing for the following month reflects this change, ensuring organizations only pay for active users.
+
+This model eliminates the need to purchase a predefined number of licenses in advance, offering flexibility, and cost efficiency.
+
+## 🌍 Billing platform’s new capabilities
+
+GitHub's enhanced billing platform provides improved tools for financial management:
+
+* **Granular spending controls** – Administrators can set specific spending limits for services like GitHub Actions and GitHub Packages, preventing unexpected overages.
+
+* **Detailed usage insights** – The platform offers in-depth visibility into product usage, allowing organizations to monitor consumption patterns and optimize resource allocation.
+
+* **Automated reporting** – Features for automating usage reporting streamline financial oversight and facilitate internal chargebacks.
+
+## 🌍 Additional considerations
+
+* **GitHub Codespaces** – Using GitHub Codespaces incurs extra charges based on storage and compute time, depending on your plan.
+
+* **Billing alerts** – Admins can receive alerts when approaching spending limits through the GitHub UI and by email notifications.
+
+***
+
