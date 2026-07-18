@@ -1,4 +1,4 @@
-## The GitHub flow
+## ⚙️ The GitHub flow
 
 <img width="2100" height="671" alt="image" src="https://github.com/user-attachments/assets/0764f255-0370-499e-8e6d-7c7ead028cac" />
 
@@ -20,7 +20,8 @@ Now that we know the basics of GitHub we can walk through the GitHub flow and it
 
 ***
 
-## Git flow
+## ⚙️ Git flow
+
 While GitHub Flow is a lightweight workflow designed for continuous delivery, Git flow is a more structured branching model often used in release-driven environments. Git flow has been around longer than GitHub Flow, and you may still see the term master used instead of main as the default branch.
 
 <img width="1150" height="1524" alt="image" src="https://github.com/user-attachments/assets/d26993e8-12ee-4789-b590-c854200e6b12" />
@@ -35,7 +36,8 @@ While GitHub Flow is a lightweight workflow designed for continuous delivery, Gi
 6. If a critical production bug arises, a hotfix branch is created from master. Once fixed, it’s merged into both master and develop.
 
 ***
-## Issues
+
+## ⚙️ Issues
 
 GitHub Issues are used to track ideas, feedback, tasks, or bugs for work on GitHub. Issues can be created in various ways, so you can choose the most convenient method for your workflow.
 
@@ -69,7 +71,8 @@ On GitHub.com, navigate to the main page of the repository.
 Use labels, mentions, and reactions to manage collaboration effectively and increase issue visibility. Issue templates help maintain consistent structure and expectations for contributors.
 
 ***
-## Discussions
+
+## ⚙️ Discussions
 
 Discussions are designed for conversations that aren’t necessarily tied to code—such as Q&A, ideas, or general feedback. They support open, ongoing communication within a shared forum and can be public or private, depending on the repository's visibility.
 
@@ -100,7 +103,9 @@ Any authenticated user who can view the repository can create a discussion in th
 Each discussion category includes a unique name, emoji, and description to clarify its purpose. Categories help maintainers organize how conversations are filed. They're customizable to help distinguish categories that are Q&A or more open-ended conversations. The following table shows the default categories for discussions and their purpose.
 
 ***
-## Reference a discussion in an issue
+
+## ⚙️ Reference a discussion in an issue
+
 If a discussion leads to work that needs to be tracked, you can convert the discussion into an issue.
 
 1. Navigate to the discussion you want to convert.
@@ -109,7 +114,8 @@ If a discussion leads to work that needs to be tracked, you can convert the disc
 4. Confirm the new issue title and body.
 5. This keeps track of actionable work that originates from community conversations.
 
-## Pinning a discussion
+## ⚙️ Pinning a discussion
+
 You can pin important discussions to the top of the Discussions page for better visibility.
 
 1. Navigate to the discussion you want to pin.
@@ -118,7 +124,103 @@ You can pin important discussions to the top of the Discussions page for better 
 
 Pinned discussions are helpful for highlighting announcements, important questions, or ongoing topics the community should notice
 
+***
 
+## ⚙️ Find license usage for a specific organization
 
+### Method 1: Using the GitHub Enterprise Cloud (GHEC) Admin Console
+
+1. Navigate to GitHub Enterprise Cloud Admin Panel.
+2. Go to Settings > Billing & plans.
+3. Locate the License usage section.
+4. Review details such as:
+> * Total seats assigned
+> * Active seats in use
+> * Pending invitations
+> * Available licenses (only shown for prepaid accounts)
+
+Command-line alternative (GraphQL API)
+
+`
+{
+  organization(login: "org-name") {
+    billingInfo {
+      totalSeats
+      seatsUsed
+      seatsAvailable
+    }
+  }
+}
+
+`
+### Method 2: Find license usage across multiple organizations
+
+Using the Enterprise Account Billing Page
+
+1. Navigate to GitHub Enterprise Cloud > Enterprise settings.
+2. Go to Billing > License Usage.
+3. Review license usage for each organization under the enterprise account.
+
+GraphQL API query for all organizations
+
+`
+{
+  enterprise(slug: "enterprise-name") {
+    organizations(first: 50) {
+      nodes {
+        name
+        billingInfo {
+          totalSeats
+          seatsUsed
+          seatsAvailable
+        }
+      }
+    }
+  }
+}
+`
+### Method 3: Find license usage for enterprise accounts
+
+Using the GitHub Enterprise Server (GHES) dashboard
+
+1. Log in to the GitHub Enterprise Server Admin Console.
+2. Go to Settings > License Usage.
+3. Review:
+
+> * Total allocated licenses
+> * Active users
+> * Available seats
+> * Historical license usage trends
+
+REST API alternative
+
+curl -H "Authorization: token YOUR-TOKEN" \
+"https://api.github.com/enterprises/YOUR-ENTERPRISE/license"`
+`
+
+### Method 4: Find license usage across multiple GitHub instances
+
+Using the GitHub Enterprise Metrics API
+
+1. Access GitHub Enterprise Server admin settings.
+2. Use the Metrics API:
+
+`
+curl -H "Authorization: token YOUR-TOKEN" \
+"https://api.github.com/enterprise/settings/licenses"
+`
+3. Review:
+
+> * Total enterprise-wide licenses
+> * Usage per GitHub instance
+> * Available capacity per region
+
+### Best practices for license usage management
+* **Automate monitoring **– Use GraphQL or REST API queries to track usage trends.
+* **Reclaim unused seats** – Identify inactive users and free up unused licenses.
+* **Enable usage-based billing** – Align billing with actual consumption.
+* **Audit regularly **– Conduct monthly or quarterly reviews to control costs.
+
+***
 
 
