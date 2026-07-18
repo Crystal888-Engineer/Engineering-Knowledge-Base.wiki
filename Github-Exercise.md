@@ -194,8 +194,9 @@ Using the GitHub Enterprise Server (GHES) dashboard
 
 REST API alternative
 
+`
 curl -H "Authorization: token YOUR-TOKEN" \
-"https://api.github.com/enterprises/YOUR-ENTERPRISE/license"`
+"https://api.github.com/enterprises/YOUR-ENTERPRISE/license"
 `
 
 ### Method 4: Find license usage across multiple GitHub instances
@@ -222,5 +223,81 @@ curl -H "Authorization: token YOUR-TOKEN" \
 * **Audit regularly **– Conduct monthly or quarterly reviews to control costs.
 
 ***
+
+## ⚙️ License Usage Stats in Machine and Peripheral Devices
+
+### 🤖 Method 1: GitHub Enterprise Admin Console
+
+1. Navigate to Enterprise Settings.
+2. Select Billing & License Management.
+3. Look for a Machine Accounts section (if available).
+4. Identify:
+> * Number of active machine accounts.
+> * License consumption per machine account.
+> * Last active date.
+
+### 🤖 Method 2: GraphQL API Query for Machine Accounts
+
+To retrieve machine account usage statistics, use the GraphQL API:
+
+`
+{
+  enterprise(slug: "enterprise-name") {
+    organizations(first: 50) {
+      nodes {
+        name
+        machineAccounts {
+          totalCount
+          nodes {
+            login
+            createdAt
+            lastActiveAt
+          }
+        }
+      }
+    }
+  }
+}
+
+`
+Why Track These?
+* To identify inactive machine accounts.
+* To track when each machine account was last active.
+* To help reduce unnecessary license allocation.
+
+### 🤖 Method 1: GitHub Actions & Runners Usage Metrics for Peripheral Services
+
+1. Go to Enterprise Settings** → Actions.
+2. View:
+> * Total GitHub-hosted runner minutes used.
+> * Self-hosted runner usage.
+> * Billing for extra runner minutes.
+
+### 🤖 Method 2: REST API for Self-Hosted Runners
+
+To track self-hosted runners and their license usage:
+
+`
+curl -H "Authorization: token YOUR-TOKEN" \
+"https://api.github.com/enterprises/YOUR-ENTERPRISE/actions/runners"
+`
+Key Insights:
+* Identifies how many runners are consuming licenses.
+* Tracks idle runners that may be wasting resources.
+* Helps optimize billing for GitHub-hosted runner minute
+
+### 🤖 Method 3: Peripheral Services API Usage Tracking
+
+Monitor API-based integrations using:
+
+`
+curl -H "Authorization: token YOUR-TOKEN" \
+"https://api.github.com/enterprises/YOUR-ENTERPRISE/audit-log"
+`
+
+This helps you:
+* Detect Inactive Services: Find services no longer in use.
+* Audit Third-Party Tools: Ensure external tools are necessary and properly configured.
+* Reduce Costs: Disable services that are not providing value."
 
 
