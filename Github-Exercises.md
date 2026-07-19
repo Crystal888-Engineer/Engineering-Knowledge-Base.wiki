@@ -346,3 +346,27 @@ GitHub Actions is a CI/CD automation tool where workflows run on virtual machine
 
 ***
 
+## ⚙️ GitHub Code Scanning
+
+### 🤖 Enable CodeQL in your repository with the Default Setup
+
+If you have write permissions to a repository, you can set up or configure code scanning for that repository.
+
+Follow these steps to set up code scanning using the CodeQL GitHub Actions workflow:
+
+1. On GitHub.com, navigate to the repository's main page.
+
+2. Under your repository name, select Security.
+
+3. Select Set up code scanning. If this option isn't available, ask an organization owner or repository administrator to enable GitHub Advanced Security.
+
+4. In the Set up drop-down, select Default.
+
+5. Review the default options. If needed, select the Edit button in the bottom left corner of the new window to customize how CodeQL runs.
+
+6. The on:pull_request and on:push triggers are the default for code scanning are each useful for different purposes. You'll learn more about these triggers in the Configure Code Scanning unit.
+
+7. Select Enable CodeQL once you're ready to turn on code scanning.
+
+In the default CodeQL analysis workflow, code scanning is configured to analyze your code each time you either push a change to any protected branches or raise a pull request against the default branch. Once the push is made, code scanning runs automatically.
+
