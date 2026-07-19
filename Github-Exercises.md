@@ -413,6 +413,7 @@ To reject a suggestion, keep typing or select the Esc key.
 Inline suggestions are especially useful when you're working on repetitive tasks or you need quick boilerplate code.
 
 Here's an example:
+
 `
 def calculate_average(numbers):
     # Start typing here and watch Copilot suggest the function body
@@ -434,6 +435,7 @@ Copilot chat is an interactive feature that enables you to communicate with Copi
 For example, you might enter: "How do I implement a binary search in Python?" Copilot chat is ideal for exploring new coding concepts or getting help with unfamiliar syntax.
 
 Copilot might respond with:
+
 `
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
@@ -447,6 +449,7 @@ def binary_search(arr, target):
             right = mid - 1
     return -1
 `
+
 ### 🤖 Inline chat
 Inline chat enables context-specific conversations with Copilot directly within your code editor. You can use this feature to request code modifications or explanations without switching contexts.
 
@@ -461,29 +464,34 @@ Slash commands are shortcuts that allow you to quickly perform actions in Copilo
 Here are some common slash commands and their usage:
 
 * **/explain** - Provides an explanation of the selected code.
-* **/suggest **- Offers code suggestions based on the current context.
+* **/suggest ** - Offers code suggestions based on the current context.
 * **/tests** - Generates unit tests for the selected function or class.
 * **/comment** - Converts comments into code snippets.
 
 To use a slash command, just type the command in your editor and press Enter. For example:
+
 `
 # Select the function, use the shortcut to open the inline chat, and type: /explain
 def calculate_average(numbers):
 `
+
 ### 🤖 Comments to code
 Copilot uses natural language processing to convert comments into code. You can describe the functionality that you want in a comment. When you select the Enter key, Copilot generates code based on your description.
 
 Here's an example:
+
 `
 # Function to reverse a string
 def reverse_string(s):
     # Copilot suggests the function body here
 `
+
 `
 ## Function to reverse a string
 def reverse_string(s):
     return s[::-1]
 `
+
 ### 🤖 Explanations
 Understanding existing code is crucial, especially in large projects. You can use the Explain This feature to get explanations for code snippets.
 
