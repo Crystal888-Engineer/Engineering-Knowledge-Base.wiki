@@ -709,5 +709,22 @@ Each time the results of a new code scan are uploaded, the results are processed
 
 For more information on Code Scanning [Githbub Code Scanning](https://learn.microsoft.com/en-us/training/modules/configure-code-scanning/3-enable-code-scanning-with-third-party-tools)
 
+### 🤖 Use Copilot Autofix suggestions
+
+itHub Copilot Autofix helps developers resolve code scanning alerts by suggesting targeted code changes. Autofix uses information from the alert, the codebase, and the pull request to generate a potential fix. You don't need a separate GitHub Copilot subscription to use Copilot Autofix. It is available for public repositories on GitHub.com and for organization-owned repositories with GitHub Code Security enabled.
+
+Autofix suggestions are not automatic fixes. They are proposed changes that must be reviewed, tested, and approved like any other code change.
+
+When reviewing an Autofix suggestion:
+
+1. Read the alert and understand the security issue.
+2. Review the suggested code changes.
+3. Confirm that the fix addresses the alert without changing intended behavior.
+4. Run the project's tests and any required security checks.
+5. Modify the suggestion if needed.
+6. Commit the fix to the pull request.
+7. Confirm that the code scanning alert is resolved after checks run again.
+
+If an Autofix suggestion isn't appropriate, dismiss the suggestion rather than applying it. If the alert itself doesn't need to be fixed, dismiss the alert with the correct reason and a clear comment.
 
 
