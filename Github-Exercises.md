@@ -370,3 +370,32 @@ Follow these steps to set up code scanning using the CodeQL GitHub Actions workf
 
 In the default CodeQL analysis workflow, code scanning is configured to analyze your code each time you either push a change to any protected branches or raise a pull request against the default branch. Once the push is made, code scanning runs automatically.
 
+### 🤖 Switching from default to advanced code scanning setup
+
+If you already have a repository set up to use code scanning using the default setup method, you can switch to using the Advanced setup in the settings. Navigate to the Code scanning section under Settings > Advanced Security, and then select the three dots overflow icon (...). In the drop-down, select Switch to advanced. Then, follow the prompts to disable CodeQL, and re-enable it with the advanced setup's generated workflow file.
+
+### 🤖 Edit code-scanning workflow
+
+GitHub saves workflow files in the ._github/workflows_ directory of your repository. You can find a workflow you have added by searching for its file name. For example, by default, the workflow file for CodeQL code scanning is called codeql-analysis.yml.
+
+Follow these steps to edit a workflow file:
+
+1. To open the workflow editor, select the Edit icon in the upper-right corner of the file view.
+2. Make your edits.
+3. After you have edited the file, select Commit changes and complete the Commit changes form. You can choose to commit directly to the current branch, or create a new branch and start a pull request.
+
+Review the following sections for some common code scanning configuration options.
+
+### 🤖 Define the severities causing pull request check failure
+
+By default, only alerts with the severity level of Error or security severity level of Critical or High cause a pull-request check failure.
+
+These failures do not block code scanning from running, but they can block merging depending on repository rules.You can view pull request failure details in the Code scanning alerts tab under Security.
+
+You can configure which severity levels cause pull request check failures in repository settings, or through repository rulesets using the Require code scanning results rule. Both mechanisms work, but rulesets are the modern and preferred configuration method.
+
+1. On GitHub.com, navigate to the repository main page. Under your repository name, select Settings.
+
+2. In the left sidebar, select Advanced Security.
+
+3. In the Code scanning section under Protection rules, use the drop-down menu to select the severity level you would like to trigger a pull request check failure.
