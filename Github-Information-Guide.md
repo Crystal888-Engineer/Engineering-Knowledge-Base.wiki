@@ -727,4 +727,124 @@ When reviewing an Autofix suggestion:
 
 If an Autofix suggestion isn't appropriate, dismiss the suggestion rather than applying it. If the alert itself doesn't need to be fixed, dismiss the alert with the correct reason and a clear comment.
 
+***
+
+## 🌍 GitHub Copilot
+
+GitHub Copilot is an AI-powered developer assistant that helps you work faster and with greater confidence throughout the software development lifecycle. Copilot uses the context of your code and comments to help generate code, explain existing logic, refactor implementations, fix bugs, and write tests—all directly from your development environment.
+
+OpenAI created the generative pretrained language model in GitHub Copilot, powered by OpenAI Codex. An extension is available for Visual Studio Code (VS Code), Visual Studio, Neovim, and the JetBrains suite of integrated development environments (IDEs).
+
+Developers have reported the following benefits while using GitHub Copilot:
+
+* 46% of new code now written by AI
+* 55% faster overall developer productivity
+* 74% of developers feeling more focused on satisfying work
+
+### 🤖 Copilot chat
+GitHub Copilot includes an interactive chat experience directly inside supported editors (like Visual Studio Code, Visual Studio, and others). With chat, you can:
+
+* Ask questions about your code
+* Get explanations of logic or errors
+* Generate tests or documentation
+* Explore how to implement new features
+* The chat understands your code context and relates responses back to your project.
+
+### 🤖 Copilot pull request summaries
+When you open a pull request, Copilot can automatically generate a summary description of the changes. This helps reviewers understand intent, reduces the work in writing PR text, and improves clarity in collaboration.
+
+### 🤖 Copilot code review assistance
+Copilot can assist in code review workflows by suggesting potential issues to look at, describing changes, pointing out edge cases, and proposing improvements for reviewers. This helps speed up review cycles and reduce manual overhead.
+
+### 🤖 Copilot for the CLI
+Next to the editor and pull requests, the terminal is the place where developers spend the most time. However, even the most proficient developers need to scroll through many pages to remember the precise syntax of many commands. The GitHub Copilot command-line interface (CLI) allow you:
+
+* ask for command suggestions, code snippets
+* generate shell scripts
+* understand output or errors
+* generate and improve projects from the CLI
+
+### 🤖 Copilot Spaces
+Copilot Spaces provide a dedicated place to collaborate with AI on a project. In Spaces, you can:
+
+* explore project structure
+* ask high‑level planning questions
+* refine requirements
+* iterate on designs
+
+Spaces offer a context‑rich environment where Copilot retains knowledge of your repository and workflow.
+
+### 🤖 Copilot Cloud Agent
+The Copilot Cloud Agent acts as an autonomous AI assistant. It performs multi-step coding tasks based on your instructions. 
+
+You can ask it to:
+
+* Generate multiple related files
+* Implement a feature set
+* Build scaffolding from a specification
+
+Copilot executes these tasks under your direction, helping you complete complex workflows faster and stay in the flow.
+
+[Subscription plans](https://docs.github.com/en/copilot/get-started/plans)
+GitHub Copilot is available in several plans, each offering different capabilities for individuals, teams, and organizations.
+
+### 🤖 GitHub Copilot Free
+GitHub Copilot Free allows individual developers to use GitHub Copilot at no cost. 
+
+The Copilot Free plan includes limited monthly usage for code completions and chat, along with access to supported AI models.
+
+Key features:
+* Code completions in supported editors
+* Limited monthly completions and chat requests
+* Access to advanced AI models
+
+### 🤖 GitHub Copilot Pro
+
+GitHub Copilot Pro is designed for individual developers who want enhanced capabilities beyond the Free plan.
+
+Key features:
+* Higher usage limits compared to the Free plan
+* Priority access to the latest AI models
+* Advanced code suggestions and explanations
+* Integration with supported IDEs (VS Code, Visual Studio, JetBrains, Neovim)
+* Automated test generation and code explanation features
+
+### 🤖 GitHub Copilot Pro+
+
+Copilot Pro+ includes all the features of Copilot Pro with additional access to premium model usage and priority performance on high-demand resources. It's suited for individuals with higher usage needs.
+
+Key features:
+* All Pro features
+* Additional premium request capacity
+* Priority infrastructure access
+
+### 🤖 GitHub Copilot Business
+
+GitHub Copilot Business is for organizations that want to manage Copilot access and benefit from additional security and compliance features.
+
+Key features:
+* Centralized management and policy controls
+* Security vulnerability filtering
+* Code referencing and public code filtering
+* IP indemnity and enterprise-grade security, safety, and privacy
+* Chat in IDE and mobile
+* Filter for public code
+
+###  🤖 GitHub Copilot Enterprise
+
+GitHub Copilot Enterprise is designed for large organizations and enterprises that require advanced capabilities, deeper integration, and enhanced personalization.
+
+Key features:
+* All Business features
+* Personalized code suggestions based on internal/private code
+* Integration with GitHub Enterprise Cloud
+* AI-powered search and documentation generation across your codebase
+* Enhanced pull request support with AI-powered tags and summaries
+* Organization-wide customization and fine-tuning of Copilot models
+* Deep integration with GitHub for chat and codebase exploration.
+
+GitHub Copilot Enterprise includes everything in GitHub Copilot Business, plus a layer of personalization for organizations. It provides integration into GitHub as a chat interface, so developers can converse about their codebase. It also provides action buttons throughout the platform.
+
+[How to interact with Copilot](Interact with Copilot) or Go to GitHub Exercise in this Wiki.
+
 
