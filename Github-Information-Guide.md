@@ -929,3 +929,16 @@ There are many ways you can customize your Codespace. Let's review each one.
 You can add plugins and extensions within a Codespace to personalize your experience in JetBrains and VS Code.
 
 If you work on your Codespaces in the VS Code desktop application or the web client, you can add any extensions you need from the Visual Studio Code Marketplace. Refer to [Supporting Remote Development and GitHub Codespaces](https://code.visualstudio.com/api/advanced-topics/remote-extensions) in the VS Code documentation for information on how extensions run in GitHub Codespaces.
+
+## 🌍 Codespaces versus GitHub.dev editor
+
+You're probably asking yourself, when should I use GitHub Codespaces and when should I use GitHub.dev?
+
+You can use GitHub.dev to navigate files and sources code repositories from GitHub, and make and commit code changes. You can open any repository, fork, or pull request in GitHub.dev editor.
+
+If you want to do more heavy lifting like testing your code, use GitHub Codespaces. It has compute associated with it so you can build your code, run your code, and have terminal access. GitHub.dev doesn't have compute in it. With GitHub Codespaces, you get the power of a personal Virtual Machine (VM) with terminal access, the same way you could use your local environment, just in the cloud.
+
+You can start your workflow in GitHub.dev and continue working on a Codespace. If you try to access the Run and Debug View or the Terminal, you see a notification that they're not available in GitHub.dev.
+
+[Codespaces versus GitHub.dev editor](https://learn.microsoft.com/en-us/training/modules/code-with-github-codespaces/4-codespaces-versus-github-dev-editor)
+
