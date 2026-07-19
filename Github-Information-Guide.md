@@ -581,4 +581,133 @@ CodeQL supports both compiled and interpreted languages, and it can find vulnera
 * Ruby
 * Swift
 
+## 🌍 Enable code scanning with third party tools
+
+Instead of running code scanning in GitHub, you can perform analysis elsewhere and then upload the results. Alerts for code scanning that you run externally are displayed in the same way as those you run within GitHub. You can upload **Static Analysis Results Interchange Format (SARIF)** files generated outside GitHub or with GitHub Actions to see code scanning alerts from third-party tools in your repository.
+
+### 🤖 About SARIF file uploads for code scanning
+
+GitHub creates code-scanning alerts in a repository using information from SARIF files. You can generate SARIF files using many static analysis-security testing tools, including CodeQL. The results must use **SARIF version 2.1.0.**
+
+You can upload the results using the code-scanning API, the CodeQL CLI, or GitHub Actions. The best upload method will depend on how you generated the SARIF file.
+
+### 🤖 Code-scanning API
+
+The code-scanning API lets you retrieve information on code scanning alerts, analyses, databases, and default setup configuration from a repository. Additionally, you can update code-scanning alerts and the default setup configuration. You can use the endpoints to create automated reports for the code-scanning alerts in an organization or upload analysis results generated using offline code-scanning tools.
+
+You can access the GitHub API over HTTPS from https://api.github.com. All data is sent and received as JSON. The API uses custom media types to let consumers choose the format of the data they wish to receive. Media types are specific to resources, allowing them to change independently and support formats that other resources don't.
+
+There's one supported custom media type for the code scanning REST API, application/sarif+json.
+
+You can use this media type with GET requests sent to the /analyses/{analysis_id} endpoint. When you use this media type with this operation, the response includes a subset of the actual data that was uploaded for the specified analysis, rather than the summary of the analysis that's returned when you use the default media type. The response also includes additional data such as the github/alertNumber and github/alertUrl properties. The data is formatted as SARIF version 2.1.0.
+
+The following is an example cURL command using the API to list the code scanning alerts for an organization:
+
+`
+curl -L \ 
+
+-H "Accept: application/vnd.github+json" \ 
+
+-H "Authorization: Bearer <YOUR-TOKEN>" \ 
+
+-H "X-GitHub-Api-Version: 2022-11-28" \ 
+
+https://api.github.com/orgs/ORG/code-scanning/alerts
+
+`
+Review the [GitHub REST API docs](https://docs.github.com/rest/code-scanning/code-scanning) for more information about the using the code scanning API.
+
+### 🤖 CodeQL CLI
+
+The CodeQL CLI is a standalone product that you can use to analyze code. Its main purpose is to generate a database representation of a codebase, a CodeQL database. Once the database is ready, you can query it interactively, or you can run a suite of queries to generate a set of results in SARIF format and upload the results to GitHub.com. The CodeQL CLI is free to use on public repositories maintained on GitHub.com, and it's available to use on customer owned private repositories with an Code Security license. Download the CodeQL bundle from https://github.com/github/codeql-action/releases.
+
+The bundle contains:
+
+* CodeQL CLI product
+* A compatible version of the queries and libraries from https://github.com/github/codeql
+* Precompiled versions of all the queries included in the bundle
+
+You should always use the CodeQL bundle, because this ensures compatibility and also gives much better performance than a separate download of the CodeQL CLI and checkout of the CodeQL queries.
+
+### 🤖 Code-scanning analysis with GitHub Actions
+
+To use GitHub Actions to upload a third-party SARIF file to a repository, you'll need a GitHub Actions workflow. A GitHub Actions workflow is an automated process, made up of one or more jobs, configured as a** .yml** file. Workflows are stored in the **.github/workflows **directory for your repository.
+
+Your workflow uses the upload-sarif action, which is part of the **github/codeql-action** repository. This workflow includes input parameters that you can use to configure the upload.
+
+The main input parameter is sarif-file, which configures the file or directory of SARIF files to be uploaded. The directory or file path is relative to the root of the repository.
+
+The **upload-sarif** action can be configured to run when the **push **and **scheduled **event occurs.
+
+This example outlines the elements of the **upload-sarif** action yml file:
+
+`
+name: 'Code Scanning : Upload SARIF' 
+
+description: 'Upload the analysis results' 
+
+author: 'GitHub' 
+
+inputs: 
+
+sarif_file: 
+
+description: | 
+
+The SARIF file or directory of SARIF files to be uploaded to GitHub code scanning. 
+
+See https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/ 
+
+uploading-a-sarif-file-to-github#uploading-a-code-scanning-analysis-with-github-actions 
+
+for information on the maximum number of results and maximum file size supported by code scanning. 
+
+required: false 
+
+default: '../results' 
+
+checkout_path: 
+
+description: "The path at which the analyzed repository was checked out. 
+
+Used to relativize any absolute paths in the uploaded SARIF file." 
+
+required: false 
+
+default: ${{ github.workspace }} 
+
+token: 
+
+default: ${{ github.token }} 
+
+matrix: 
+
+default: ${{ toJson(matrix) }} 
+
+category: 
+
+description: String used by Code Scanning for matching the analyses 
+
+required: false 
+
+wait-for-processing: 
+
+description: If true, the Action will wait for the uploaded SARIF to be processed before completing. 
+
+required: true 
+
+default: "false" 
+
+runs: 
+
+using: 'node12' 
+
+main: '../lib/upload-sarif-action.js'
+
+`
+Each time the results of a new code scan are uploaded, the results are processed and alerts are added to the repository. GitHub uses properties in the SARIF file to display alerts. For example, to prevent duplicate alerts for the same problem, code scanning uses fingerprints to match results across various runs so they only appear once in the latest run for the selected branch. SARIF files created by the CodeQL analysis workflow include this fingerprint data in the **partialFingerprints **field. If you upload a SARIF file using the **upload-sarif** action and this data is missing, GitHub attempts to populate the **partialFingerprints** field from the source files.
+
+For more information on Code Scanning [Githbub Code Scanning](https://learn.microsoft.com/en-us/training/modules/configure-code-scanning/3-enable-code-scanning-with-third-party-tools)
+
+
 
