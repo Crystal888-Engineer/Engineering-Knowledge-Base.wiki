@@ -414,10 +414,9 @@ Inline suggestions are especially useful when you're working on repetitive tasks
 
 Here's an example:
 
-`
 def calculate_average(numbers):
     # Start typing here and watch Copilot suggest the function body
-`
+
 ### 🤖 Command palette
 
 The command palette provides quick access to the various functions in Copilot, so you can perform complex tasks with only a few keystrokes.
@@ -436,7 +435,6 @@ For example, you might enter: "How do I implement a binary search in Python?" Co
 
 Copilot might respond with:
 
-`
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
     while left <= right:
@@ -448,7 +446,6 @@ def binary_search(arr, target):
         else:
             right = mid - 1
     return -1
-`
 
 ### 🤖 Inline chat
 Inline chat enables context-specific conversations with Copilot directly within your code editor. You can use this feature to request code modifications or explanations without switching contexts.
@@ -482,11 +479,9 @@ Here's an example:
 def reverse_string(s):
     # Copilot suggests the function body here
 
-`
 ## Function to reverse a string
 def reverse_string(s):
     return s[::-1]
-`
 
 ### 🤖 Explanations
 Understanding existing code is crucial, especially in large projects. You can use the Explain This feature to get explanations for code snippets.
@@ -506,7 +501,6 @@ Unit tests are essential for ensuring code quality and reliability. Copilot can 
 
 Here's an example:
 
-`
 def add(a, b):
     return a + b
 
@@ -515,7 +509,7 @@ def test_add():
     assert add(2, 3) == 5
     assert add(-1, 1) == 0
     assert add(0, 0) == 0
-`
+
 Automated test generation helps you maintain code integrity and catch bugs early in the development process.
 
 [Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/3-interacting-with-copilot)
