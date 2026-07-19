@@ -448,6 +448,7 @@ def binary_search(arr, target):
     return -1
 
 ### 🤖 Inline chat
+
 Inline chat enables context-specific conversations with Copilot directly within your code editor. You can use this feature to request code modifications or explanations without switching contexts.
 
 1. Place your cursor where you want assistance.
@@ -467,19 +468,19 @@ Here are some common slash commands and their usage:
 
 To use a slash command, just type the command in your editor and press Enter. For example:
 
-# Select the function, use the shortcut to open the inline chat, and type: /explain
-def calculate_average(numbers):
+Select the function, use the shortcut to open the inline chat, and type: 
+/explain def calculate_average(numbers):
 
 ### 🤖 Comments to code
 Copilot uses natural language processing to convert comments into code. You can describe the functionality that you want in a comment. When you select the Enter key, Copilot generates code based on your description.
 
 Here's an example:
 
-# Function to reverse a string
+Function to reverse a string
 def reverse_string(s):
     # Copilot suggests the function body here
 
-## Function to reverse a string
+Function to reverse a string
 def reverse_string(s):
     return s[::-1]
 
@@ -504,7 +505,7 @@ Here's an example:
 def add(a, b):
     return a + b
 
-# Copilot might generate a test like this:
+Copilot might generate a test like this:
 def test_add():
     assert add(2, 3) == 5
     assert add(-1, 1) == 0
@@ -513,3 +514,40 @@ def test_add():
 Automated test generation helps you maintain code integrity and catch bugs early in the development process.
 
 [Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/3-interacting-with-copilot)
+
+## ⚙️ Sign up for GitHub Copilot
+
+Before you can start using GitHub Copilot, you need to sign in with a GitHub account that has access to GitHub Copilot.
+
+To get started, select your _**GitHub profile photo**_, and then select _**Settings**_. _**Copilot **_is on the left menu under _Code, planning, and automation._
+
+After you sign up, you need to install an extension for your preferred environment. 
+GitHub Copilot supports GitHub.com (which doesn't need an extension), VS Code, Visual Studio, JetBrains IDEs, and Neovim as an unobtrusive extension.
+
+### 🤖 Configure GitHub Copilot in VS Code
+
+Add the VS Code extension for GitHub Copilot
+
+1. In Visual Studio Marketplace, go to the [GitHub Copilot extension page](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) and select Install.
+2. A popup dialog asks you to open VS Code. Select Open.
+3. In VS Code, on the Extension: GitHub Copilot tab, select Install.
+4. If you didn't previously authorize VS Code in your GitHub account, you're prompted to sign in to GitHub in VS Code. Select Sign in to GitHub.
+
+GitHub Copilot can autocomplete code as you type when you use VS Code. After installation, you can enable or disable GitHub Copilot, and you can configure advanced settings within VS Code.
+
+### 🤖 Enable or disable GitHub Copilot in VS Code
+
+1. On the bottom pane of the VS Code window, select the status icon, and then select _Enable _or _Disable_.
+2. When GitHub Copilot is enabled, the background color matches the color of the status bar.
+3. When you're disabling GitHub Copilot, VS Code asks whether you want to disable completions globally or for the language of the file that you're currently editing.
+
+* To disable GitHub Copilot completions globally, select Disable completions.
+* To disable GitHub Copilot completions for a specified language, select Disable completions for LANGUAGE.
+
+### 🤖 Enable or disable inline suggestions in VS Code
+
+1. On the File menu, select Preferences > Settings.
+2. On the left-side pane of the Settings tab, select Extensions, and then select GitHub Copilot.
+3. Under Editor: Enable Auto Completions, select or clear the checkbox to enable or disable inline suggestions.
+
+[Set up, configure, and troubleshoot GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/4-setup-configure-troubleshoot)
