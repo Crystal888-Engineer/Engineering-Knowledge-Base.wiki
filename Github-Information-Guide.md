@@ -942,3 +942,15 @@ You can start your workflow in GitHub.dev and continue working on a Codespace. I
 
 [Codespaces versus GitHub.dev editor](https://learn.microsoft.com/en-us/training/modules/code-with-github-codespaces/4-codespaces-versus-github-dev-editor)
 
+***
+# 📚 Github Projects
+
+[Guide to setting up Github Projects](https://learn.microsoft.com/en-us/training/modules/manage-work-github-projects/1-introduction)
+
+***
+
+
+
+
+
+
