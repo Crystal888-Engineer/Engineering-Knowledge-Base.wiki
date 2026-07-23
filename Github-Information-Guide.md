@@ -949,6 +949,55 @@ You can start your workflow in GitHub.dev and continue working on a Codespace. I
 
 ***
 
+# 📚 Contribute to an open-source project on GitHub
+
+## 🌍 Find an open-source project that needs contributions
+
+> One important tip: All kinds of contributions are valuable. Your level of experience or knowledge of the project doesn't matter here. We all have something we can contribute. Be confident in yourself. The most important thing here is the will to help.
+
+### 🤖 Use GitHub search
+
+* You can also use GitHub search to explore topics and related projects. Head to [GitHub search](https://github.com/search), and enter your topic word.
+
+* You can then narrow your search by selecting Topics in the left sidebar.
+
+* From there, you can find repositories relevant to your search keyword and repositories curated by community members.
+
+**Most projects will have these documents at the top level of the repository:**
+
+* **LICENSE**: The project must contain an [open-source license](https://choosealicense.com/). If the project doesn't have a license, it's not open source.
+
+* README: The README file usually serves as the welcome page for the project. It generally provides information on how to get started using the project. It's also common for it to add information on how to engage with the community.
+
+* **CONTRIBUTING**: As its name suggests, this document provides guidance on how to contribute to the project. It usually describes how the contribution process works, and includes details on how to set up your development environment.
+
+* **CODE_OF_CONDUCT**: The code of conduct sets ground rules for community members. By doing so, it helps make the community a safe and welcoming environment for all.
+
+Although not all projects have CONTRIBUTING or CODE_OF_CONDUCT documents, having these documents is a good indication of how friendly and welcoming a project is.
+
+A good way to familiarize yourself with the community is by reading through some of these communication channels:
+
+* **Issue tracker:** Where folks discuss issues and tasks related to the project. To find the issues in GitHub, you can go to the main page of the repository on GitHub and add /issues to the end of the URL, for example: https://github.com/jupyter/notebook/issues.
+
+* **Pull request:** Where folks discuss and review changes to the project. You can find it in GitHub by adding pulls to the project's URL, for example, https://github.com/jupyter/notebook/pulls.
+
+* **Chat channels and forums:** Some projects use chat channels, such as Slack, Gitter, and IRC, or forums like Discourse for conversations and discussions.
+
+### 🤖 Identify tasks to work on
+You've found a project, you've read the contribution guidelines, and now you're ready to contribute.
+
+Perhaps you've already identified something to work on, such as fixing broken links or updating the docs. A good way to find beginner-friendly issues to help with is by visiting the project's /contribute URL, for example: [Github Contrabution URL](https://github.com/jupyter/notebook/contribute)
+
+You'll notice that most of the issues displayed in the contribute URL will have labels such as good-first-issue, help wanted, beginner-friendly, and so on. Labels are often used to provide top-level information of the issue and the type of help needed.
+
+<img width="1082" height="792" alt="image" src="https://github.com/user-attachments/assets/131665f8-b212-4aab-b656-0b6fca3bb2ff" />
+
+## 🌍 Sponsor a project
+There are many ways to contribute to open source. You can financially support the folks who build and maintain the open-source ecosystem through code, leadership, mentorship, design, and beyond.
+
+Open source heavily relies on volunteer work. GitHub Sponsors allow you to fund projects and individuals to help them keep doing their open-source work, while giving them the recognition they deserve.
+
+If a project is eligible for sponsorship through GitHub Sponsors, you'll find a Sponsor button on the project's main page.
 
 
 
