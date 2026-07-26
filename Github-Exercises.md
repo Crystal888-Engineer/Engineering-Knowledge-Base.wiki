@@ -568,3 +568,8 @@ GitHub Copilot can autocomplete code as you type when you use VS Code. After ins
 # ⚙️ Github Security
 
 [Exercise - Secure your repository's supply chain](https://learn.microsoft.com/en-us/training/modules/maintain-secure-repository-github/3-security-strategy-essentials)
+
+***
+[Manage repository changes by using pull requests on GitHub](https://learn.microsoft.com/en-us/training/modules/manage-changes-pull-requests-github/2-what-are-pull-requests)
+
+
