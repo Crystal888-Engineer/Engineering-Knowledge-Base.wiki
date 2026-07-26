@@ -572,4 +572,9 @@ GitHub Copilot can autocomplete code as you type when you use VS Code. After ins
 ***
 [Manage repository changes by using pull requests on GitHub](https://learn.microsoft.com/en-us/training/modules/manage-changes-pull-requests-github/2-what-are-pull-requests)
 
+***
+[Pull Request Exercises](https://github.com/skills/review-pull-requests)
+
+***
+
 
