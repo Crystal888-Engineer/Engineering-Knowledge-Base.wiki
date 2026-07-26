@@ -1529,4 +1529,62 @@ To star a repository:
 
 You can view all repositories you've starred by selecting your profile picture, then Your stars.
 
+***
+# 📚 Search and Organize Repository
+
+## 🌍 Create a milestone
+1. Navigate to the Issues tab of your repository.
+2. Select Milestones from the top menu.
+3. Click New milestone.
+4. Enter a title, description, and optionally a due date.
+5. Click Create milestone.
+
+## 🌍 Assign a milestone to an issue or pull request
+1. Open any issue or PR.
+2. In the right sidebar, select Milestone.
+3. Choose from the list of available milestones.
+
+You can also add milestones as a column to your GitHub Projects layout or display a milestone as a card on a GitHub Projects board. This helps visualize and manage your team’s progress directly from your project planning board.
+
+You can filter by milestone in GitHub Projects or with advanced search queries like:
+
+```
+is:open is:pr milestone:"Release v1.0"
+
+```
+### 🤖 What is git blame?
+Despite its ominous name, git blame is a command that displays the commit history for a file. It makes it easy for you to see who made what changes and when. This makes it much easier to track down other people who have worked on a file in order to seek out their input or participation.
+
+### 🤖 Saved replies
+Saved replies let you quickly respond to issues and pull requests with prewritten messages. They’re especially helpful for project maintainers who often give the same feedback or instructions.
+
+**Create or edit a saved reply**
+1. Click your profile photo in the top right corner and select Settings.
+2. In the left sidebar, click Saved replies.
+3. Select New saved reply.
+4. Enter a title and your message.
+5. Click Save reply.
+
+To edit or delete a saved reply, return to the Saved replies settings and use the options beside each one.
+
+**Using a saved reply**
+When writing a comment on an issue or pull request, you can insert a saved reply:
+
+1. Click the comment box.
+2. Select the Insert a saved reply icon (speech bubble with lines).
+3. Choose a saved reply from the list.
+4. Modify the text if needed, then click Comment.
+
+Saved replies save time and help ensure consistency when responding across your project.
+
+### 🤖 Adding assignees
+You can assign one or more people to an issue or pull request to show who’s responsible for working on it.
+
+**Add an assignee**
+1. Open the issue or pull request.
+2. In the right sidebar, click Assignees.
+3. Select one or more users from the dropdown.
+
+You can also assign people directly from the list view using the checkboxes beside each issue and selecting Assign from the top bar.
+
 
