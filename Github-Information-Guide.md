@@ -1101,3 +1101,115 @@ For projects that encourage external contributions, be sure to specify what work
 
 You should communicate a strategy for managing releases and deployments. These parts of the workflow affect day-to-day branching and merging, so it's important to communicate them to contributors. Learn more about how they relate to your [Git branching strategy](https://learn.microsoft.com/en-us/azure/devops/repos/git/git-branching-guidance).
 
+***
+# 📚 Secure GitHub repository
+
+There are many aspects to building and deploying secure applications. Here are three things to consider:
+
+* **There's a general knowledge problem**: Many developers and other staff members assume they understand security, but they don't. Cybersecurity is a constantly evolving discipline. A program of ongoing education and training is essential.
+
+* **Code must be created correctly and securely**: We need to be sure that the code is created correctly and securely implements the required features. We also need to make sure that the features were designed with security in mind.
+
+* **Applications must comply with rules and regulations**: We need to make sure that the code complies with required rules and regulations. We have to test for compliance while building the code and then retest periodically, even after deployment.
+
+## 🌍 Security tab features
+
+GitHub offers security features that help keep data secure in repositories and across organizations. To locate the security tab:
+
+1. On GitHub.com, go to the repository's main page.
+2. Under the repository name, select Security.
+
+From the Security tab, you can add features to your GitHub workflow to help avoid vulnerabilities in your repository and codebase. These features include:
+
+* **Security policies** that allow you to specify how to report a security vulnerability in your project by adding a SECURITY.md file to your repository.
+* **Dependabot alerts** that notify you when GitHub detects that your repository is using a vulnerable dependency or malware.
+* **Security advisories** that you can use to privately discuss, fix, and publish information about security vulnerabilities in your repository.
+* **Code scanning** that helps you find, triage, and fix vulnerabilities and errors in your code.
+* **Secret scanning** that detects tokens, credentials, and secrets committed to your repo and can block them before the push. Push protection is enabled by default on public repositories.
+
+For more information, see [GitHub security features](https://docs.github.com/code-security/getting-started/github-security-features).
+
+Developers looking to report or address security issues look for a SECURITY.md file in the root of a repository in order to responsibly disclose their concerns. Providing guidance in this file ultimately speeds up the resolution of these critical issues.
+
+To learn more about SECURITY.md, see [Adding a security policy to your repository](https://docs.github.com/code-security/getting-started/adding-a-security-policy-to-your-repository).
+
+### 🤖 GitHub Security Advisories
+GitHub Security Advisories allow repository maintainers to privately discuss and fix a security vulnerability in a project. After repository maintainers collaborate on a fix, they can publish the security advisory to publicly disclose the security vulnerability to the project's community. By publishing security advisories, repository maintainers make it easier for their community to update package dependencies and research the consequences of the security vulnerabilities. GitHub stores the published advisories in the Common Vulnerabilities and Exposures (CVE) list. This list is used for automatically notifying affected repositories that use software that has a listed vulnerability. For more information, see [About repository security advisories](https://docs.github.com/code-security/security-advisories/working-with-repository-security-advisories/about-repository-security-advisories).
+
+One technique to help avoid this risk is to build and maintain **.gitignore** files. These files instruct client tools, such as the git command line utility, to ignore paths and patterns when aggregating files for a commit.
+
+To learn more about .gitignore, see [Ignoring files](https://docs.github.com/get-started/git-basics/ignoring-files). Also check out the collection of starter .gitignore files offered for various platforms in the [gitignore repository](https://github.com/github/gitignore).
+
+### 🤖 Branch protection rules
+You can create a [branch protection rule](https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule) to enforce certain workflows for one or more branches. For example, you can require an approving review or passing status checks for all pull requests merged into the protected branch.
+
+You can use the workflows that protect the branch to:
+
+* Run a build to verify the code changes can be built;
+* Run a linter to check for typos and conformation to the internal coding conventions;
+* Run automated tests to check for any behavior changes of the code;
+* And so on.
+
+### 🤖 Required reviewers in pull requests
+You can improve repository security by requiring reviews before code is merged into important branches. Required reviewers help enforce quality, security, and accountability.
+
+To configure required reviewers:
+
+* Navigate to the repository on GitHub.
+* Under the repository name, click Settings > Branches.
+* Next to the branch you want to protect, click Add rule or edit an existing rule.
+* Select Require pull request reviews before merging.
+* Optionally, check:
+> * Require review from Code Owners
+> * Dismiss stale pull request approvals when new commits are pushed
+> * Require approval from someone other than the last pusher
+> * Required reviews can’t be bypassed without admin permissions. They ensure that proposed changes are reviewed by another contributor or designated code owner before being merged.
+
+For more details, see [About protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).
+
+### 🤖 Add a CODEOWNERS file
+By adding a [CODEOWNERS](https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-syntax) file to your repository, you can assign individual team members or entire teams as code owners to paths in your repository. These code owners are then required for pull-request reviews on any changes to files in a path for which they're configured.
+'
+# Changes to files with the js extensions need to be reviewed by the js-owner user/group:
+*.js    @js-owner
+
+# Changes to files in the builds folder need to be reviewed by the octocat user/group:
+/build/ @octocat
+'
+You can create the CODEOWNERS file in either the root of the repository or in the **docs **or **.github** folder.
+
+## 🌍 Automated security
+
+Virtually every project these days takes dependencies on external packages. While these components can offer substantial benefits in productivity, they can introduce other security risks. Staying on top of these packages and their vulnerability status can be time consuming, especially given how each dependency might have its own dependencies that can become difficult to track and maintain. Fortunately, GitHub provides features that reduce this workload.
+
+### 🤖 Repository dependency graphs
+One default feature every repository includes is dependency graphs. GitHub scans common package manifests, such as package.json, requirements.txt, and others. These graphs allow project owners to recursively track all of the dependencies their project relies on.
+
+For the list of supported dependency manifests, see [About the dependency graph](https://docs.github.com/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph).
+
+### 🤖 Dependabot alerts
+
+Even with a visual dependency graph, it can still be overwhelming to stay on top of the latest security considerations for every dependency a project has. To reduce this overhead, GitHub provides [Dependabot alerts](https://docs.github.com/code-security/dependabot/dependabot-alerts/about-dependabot-alerts) that watch your dependency graphs for you. It then cross-references target versions with versions on known vulnerability lists. When a risk is discovered, the project is alerted. Input for the analysis comes from [GitHub Security Advisories](https://docs.github.com/code-security/security-advisories/working-with-repository-security-advisories/about-repository-security-advisories#dependabot-alerts-for-published-security-advisories).
+
+Another advantage to code scanning is its ability to use CodeQL. CodeQL lets you query code as data, which lets you create custom queries or use queries maintained by the open-source community. Code scanning gives you the freedom to customize and maintain how the code within your repository is being scanned.
+
+You can enable code-scanning alerts and workflows in the security tab of a GitHub repository. Learn more about [Code scanning and CodeQL](https://docs.github.com/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning).
+
+### 🤖 Secret scanning
+Another automated scanning feature within a GitHub repository is secret scanning. Similar to the previous security scanning features, secret scanning looks for known secrets or credentials committed within the repository. This scanning is done to prevent the use of fraudulent behavior and to secure the integrity of any sensitive data. By default, secret scanning occurs on public repositories and you can enable secret scanning on private repositories by repository administrators or organization owners.
+
+When secret scanning detects a set of credentials, GitHub notifies the service provider who issued the secret. The service provider validates the credential. Then, it decides whether they should revoke the secret, issue a new secret, or reach out to you directly. The action depends on the associated risks to you or the service provider.
+
+Learn more about [Secret scanning for public and private repositories](https://docs.github.com/code-security/secret-scanning/introduction/about-secret-scanning).
+
+[Exercise - Secure your repository's supply chain](https://learn.microsoft.com/en-us/training/modules/maintain-secure-repository-github/3-security-strategy-essentials)
+
+
+
+
+
+
+
+
+
+
