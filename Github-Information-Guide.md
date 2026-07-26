@@ -999,7 +999,50 @@ Open source heavily relies on volunteer work. GitHub Sponsors allow you to fund 
 
 If a project is eligible for sponsorship through GitHub Sponsors, you'll find a Sponsor button on the project's main page.
 
+## 🌍 Communicate your intent to maintainers
 
+If you want to work on an existing issue, check that nobody is assigned to it by looking at the Assignees section. Also check the Linked pull requests section. A linked pull request means somebody is already working on it. Look through the comments to see if someone stated their interest to work on the issue. If everything's clear, post a comment on the issue to indicate your interest to work on it. That way, you're telling people who might come later that someone's working on the issue. Also, if needed, maintainers can reply to you with guidance and advice.
 
+If you want to work on a new feature or a bug that's not already present in the issue tracker, create a new issue. Make sure to follow the issue template if one is proposed, and clearly express your intent to work on the issue. If it's a new feature proposition or if the issue requires many changes, make sure to get the maintainers' approval before you move on to the next step.
+
+### 🤖 Create a pull request step by step
+
+1. Open the GitHub page of the project to which you want to contribute.
+
+2. Select the Fork button to create a copy of the repository on your GitHub account. This step is necessary because, by default, you don't have the permissions to make any changes on a public repository unless it's your own copy. By forking the project, you're creating a copy where you can make changes
+
+3. Select Your repositories from your account profile menu.
+4. Select the repository fork.
+
+5. Select the Code button to get information on how to "clone" the Git repository to your local machine.
+6. Select the clipboard icon to copy the repository URL, then enter in a terminal
+
+> This command will create a copy of the repository on your local machine.
+
+> Alternatively, you can use [GitHub Desktop](https://desktop.github.com/) if you prefer to use an application. Or, you can use [GitHub Codespaces](https://github.com/features/codespaces) if the option is proposed to you. If you're a Visual Studio Code user, GitHub Codespaces will feel familiar to you.
+
+7. After the project has finished cloning, enter the project folder:
+'cd <PROJECT_FOLDER>'
+
+8. (Optional) Create a new branch by using the following command:
+'git checkout -b <BRANCH_NAME>'
+
+9. Make the desired changes to the project and commit them:
+'
+git add .
+git commit -m "<COMMIT_MESSAGE>"
+'
+10. Push your changes to the remote by using the command:
+
+> This command creates a new branch on the upstream repository on GitHub (your fork), and pushes all your commits to it.
+
+11. Open your project fork on GitHub, and select the Compare & pull request button in the suggestion box that appears.
+12. Fill in the title and description and select Create pull request.
+
+### 🤖 Ask for guidance or reviews on pull requests
+You might be unsure about some changes you made and want to get the maintainers' opinions. The best way to do that is to comment directly on the pull requests. If you consider your changes a work-in-progress, you also have the option to create a draft pull request instead to ask for guidance or help from other contributors.
+
+### 🤖 Respond to comments on your pull request
+Remember to always be respectful in all your exchanges and to follow the code of conduct. It's likely that before your changes can be accepted, there will be an ongoing discussion with the maintainers or other contributors.
 
 
