@@ -1204,11 +1204,78 @@ Learn more about [Secret scanning for public and private repositories](https://d
 
 ***
 
+# ⚙️ GitHub administration
 
+GitHub administrators work to protect their organization's code and content assets while providing each team access to the repositories they rely on to collaborate and share their work.
 
+In this module, you'll learn about:
 
+* GitHub administrative tasks and their purpose at each hierarchical level.
+* The various ways that administrators can configure authentication so that users can access GitHub via the web browser and the git client.
+* Hierarchical permission levels and what these permissions allow you to do in GitHub.
 
+## 🌍 Repository permission levels
 
+You can customize access to each repository by assigning specific permission levels. There are five standard repository-level permissions:
+
+* **Read**: Recommended for non-code contributors who want to view or discuss your project. This level is good for anyone that needs to view the content within the repository but doesn't need to actually make contributions or changes.
+
+* **Triage**: Recommended for contributors who need to proactively manage issues and pull requests without write access. This level is useful for project managers who track issues and discussions without modifying code.
+
+* **Write**: Recommended for contributors who actively push to your project. Write is the standard permission for most developers.
+
+* **Maintain**: Recommended for project managers who need to manage the repository without access to sensitive or destructive actions.
+
+* **Admin**: Recommended for people who need full access to the project, including sensitive and destructive actions like managing security or deleting a repository. These people are repository owners and administrators.
+
+## 🌍 Repository Membership Options
+
+When granting access to a repository, there are several ways a user can become a collaborator:
+
+<html>
+<body>
+<!--StartFragment-->
+Membership Type | Description
+-- | --
+Direct Collaborator | Added explicitly to the repository with a specific role (Read, Triage, Write, Maintain, or Admin).Recommended for external contributors or small teams.
+Team Membership | A user inherits repository access via their team membership.Team permissions are often set at the organization level for consistent, scalable management.
+Organization Default Permissions | If the repository is part of an organization, there may be a default permission level for all organization members (e.g., None, Read).Owners can override these defaults for specific teams or users.
+Outside Collaborator | A user who is not a member of the organization but has explicit access to a repository.Useful for contractors, freelancers, or open-source contributors needing limited access.
+
+<!--EndFragment-->
+</body>
+</html>
+
+## 🌍 Monitoring and Auditing Repository Access
+
+Regularly auditing who has access to a repository ensures proper security and compliance. Here are some recommended steps and tools:
+
+**View Access in Repository Settings:**
+> * Navigate to Settings > Manage access (for the repository).
+> * Review the list of users and teams, along with their permission levels.
+
+* **Organization Audit Log (GitHub Enterprise or Organization-level):**
+> * Organization owners can view changes to membership, repository access, and permissions in the Audit log.
+> * Filter events by repository name or access changes for a more focused view.
+
+* **Enterprise Audit Log (GitHub Enterprise):**
+> * If you manage multiple organizations, use the Enterprise account’s audit log to track changes across all organizations and repositories.
+> * This is especially valuable for compliance reporting or large-scale security reviews.
+
+* **Automated Scripting:**
+> * Use the GitHub REST API or GraphQL API to programmatically list collaborators, teams, and permissions.
+> * Integrate scripts with your CI/CD pipeline or security dashboards to continuously monitor and flag anomalies.
+
+Tip: Set up branch protection rules and required reviews to add another layer of security and accountability for all code changes.
+
+## 🌍 Team permission levels
+A team in a GitHub organization is a group of users who collaborate on shared repositories. Teams help streamline access management and communication by applying consistent permissions across multiple repositories at once. Key benefits include:
+
+* **Centralized Access Control: **Assign repository permissions (e.g., Read, Write) to the entire team instead of managing each user individually.
+* **Structured Collaboration:** Organize members by department, project, or role for more efficient collaboration.
+* **Visibility & Communication:** Each team can have its own discussion board, making it easier to share updates and coordinate efforts.
+
+[GitHub administration](https://learn.microsoft.com/en-us/training/modules/github-introduction-administration/)
 
 
 
