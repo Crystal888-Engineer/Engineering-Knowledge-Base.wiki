@@ -1169,14 +1169,12 @@ For more details, see [About protected branches](https://docs.github.com/en/repo
 
 ### 🤖 Add a CODEOWNERS file
 By adding a [CODEOWNERS](https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-syntax) file to your repository, you can assign individual team members or entire teams as code owners to paths in your repository. These code owners are then required for pull-request reviews on any changes to files in a path for which they're configured.
-'
-# Changes to files with the js extensions need to be reviewed by the js-owner user/group:
-*.js    @js-owner
 
-# Changes to files in the builds folder need to be reviewed by the octocat user/group:
-/build/ @octocat
-'
+Changes to files with the js extensions need to be reviewed by the js-owner user/group:
+'*.js    @js-owner'
 You can create the CODEOWNERS file in either the root of the repository or in the **docs **or **.github** folder.
+
+***
 
 ## 🌍 Automated security
 
@@ -1204,6 +1202,7 @@ Learn more about [Secret scanning for public and private repositories](https://d
 
 [Exercise - Secure your repository's supply chain](https://learn.microsoft.com/en-us/training/modules/maintain-secure-repository-github/3-security-strategy-essentials)
 
+***
 
 
 
