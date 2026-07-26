@@ -1277,5 +1277,144 @@ A team in a GitHub organization is a group of users who collaborate on shared re
 
 [GitHub administration](https://learn.microsoft.com/en-us/training/modules/github-introduction-administration/)
 
+***
+# 📚 Authenticate and authorize user identities on GitHub
 
+Authentication is the gateway to your enterprise's software development ecosystem. Every user's interaction with GitHub begins with identity verification. While individual accounts can rely on usernames and passwords, strong enterprise security mandates two-factor authentication (2FA) or more advanced methods like passkeys and biometric login. Balancing usability with security is key—especially in a fast-paced development environment.
+
+## 🌍 Modern Authentication in GitHub Enterprise
+
+### 🤖 Passkeys and WebAuthn
+
+* Passkeys are a passwordless login method, tied to a physical device, and resistant to phishing.
+* WebAuthn supports biometric factors and hardware tokens like YubiKey.
+* These methods significantly reduce credential-based attacks and improve login UX.
+
+### 🤖 GitHub Mobile for 2FA
+Users can authenticate with GitHub Mobile, which supports push notifications for quick, secure approval—enhancing 2FA without disrupting workflows.
+
+### 🤖 OAuth and GitHub Apps
+* OAuth Apps use GitHub's OAuth 2.0 flow to authenticate users and grant scoped access to external applications.
+* GitHub Apps authenticate as individual installations with fine-grained permissions and are ideal for CI/CD and automation pipelines.
+
+### 🤖 Enterprise Managed Users (EMU)
+
+In GitHub Enterprise Cloud, EMUs ensure that authentication happens strictly through your Identity Provider (IdP). This model:
+
+* Restricts access to enterprise-managed accounts only.
+* Enforces centralized control over identity, credentials, and session policies.
+
+### 🤖 Organization Management with SAML SSO
+
+One foundational capability for enterprise-grade authentication is SAML Single Sign-On (SSO). SAML links your IdP with GitHub, enabling users to sign in across services using one set of credentials. GitHub uses the IdP to verify user identity before granting access to organization or enterprise resources.
+
+When users log into GitHub, they can see the enterprises they belong to—but access to repository data requires SAML reauthentication via the IdP.
+
+As an Enterprise Admin, your responsibilities include:
+* Authorizing access based on role and need-to-know.
+* Monitoring and auditing user activity.
+* Scoping permissions and minimizing surface area for attacks.
+
+[User identity and access management](https://learn.microsoft.com/en-us/training/modules/authenticate-authorize-user-identities-github/2-user-identity-access-management)
+
+GitHub Enterprise supports two recommended methods for secure user authentication:
+
+* SAML Single Sign-On(SSO)
+* Two-Factor Authentication(2FA)
+
+### 🤖 SAML SSO Authentication
+SAML(Security Assertion Markup Language) SSO integrates GitHub with your organization’s identity provider (IdP), allowing centralized access control, and improved compliance. When enabled, GitHub redirects users to the IdP for authentication before granting access to organization resources.
+
+**Organization-Level SAML SSO**
+* **Setup**: In your org settings under Security, input your IdP’s SAML SSO URL and public certificate. Test and save the configuration.
+* **Enforcement**: Select Require SAML SSO authentication to remove noncompliant members automatically.
+* **Use Case**: Ideal for phased rollouts or testing with limited impact.
+
+**Enterprise-Level SAML SSO**
+* **Setup**: In your enterprise account settings, enable SAML SSO similarly to org-level.
+* **Enforcement**: Apply SSO across all organizations in your enterprise.
+* **Benefits**: Ensures unified policies and reduces risk from fragmented configurations.
+* **Note**: GitHub does not immediately remove noncompliant enterprise members. They are prompted to authenticate upon access.
+
+### 🤖 Auditing 2FA Compliance
+To review who has enabled 2FA:
+
+1. Go to Your organizations → select org → People tab.
+2. Select the 2FA filter.
+
+From here, you can identify noncompliant users and follow up outside of GitHub, typically via email
+
+## 🌍 User authorization
+
+After a user successfully authenticates through your identity provider (IdP) by using SAML single sign-on (SSO), the next critical step is authorization—granting tools like personal access tokens (PATs), SSH keys, or OAuth apps with the ability to access organization resources.
+
+**Automating User Authorization with SAML SSO and SCIM**
+Security assertion markup language (SAML) SSO enables enterprise and organization owners to control access to GitHub resources like repositories, issues, and pull requests. Integrating SCIM (System for Cross-domain Identity Management) enhances access control by automating user provisioning and deprovisioning.
+
+### 🤖 Managing SSH Keys and PATs with SAML SSO
+SAML SSO and SCIM work together to reflect identity changes in GitHub. To support this cohesion:
+
+* NameID and userName must match between the SAML IdP and SCIM client.
+* Group changes in your IdP trigger SCIM updates in GitHub.
+
+Users accessing APIs or Git must use an authorized PAT or SSH key. These methods are auditable and securely tied to SAML SSO.
+
+**For Supported Providers**
+* Sign in to your IdP admin console.
+* Enable SCIM provisioning.
+* Provide GitHub’s SCIM base URL and bearer token.
+* Screenshot of SCIM configuration steps in IdP's administrative console.
+
+<img width="878" height="435" alt="image" src="https://github.com/user-attachments/assets/d580bd3c-c0b2-4412-92b6-ef4d4caca125" />
+
+**For Custom IdPs**
+1. Use GitHub's SCIM REST API.
+2. Authenticate with a PAT.
+3. Test the integration with sample requests.
+
+* **Key Benefits of SCIM Integration**
+* **Provisioning**: Automatically create accounts.
+* **Updates**: Synchronize roles and departments.
+* **Deprovisioning**: Remove access promptly upon user exit.
+
+[User Authorization](https://learn.microsoft.com/en-us/training/modules/authenticate-authorize-user-identities-github/4-authorization)
+
+## 🌍 Team synchronization
+
+If your company uses Microsoft Entra ID or Okta as your identity provider (IdP), you can manage GitHub team membership through team synchronization. When enabled, team sync automatically reflects changes in IdP groups on GitHub—reducing the need for manual updates or custom scripts. This centralized approach simplifies onboarding, permissions management, and access revocation.
+
+**Team Synchronization Use Cases**
+Team sync is ideal for enterprises looking to streamline membership management within GitHub organizations. Admins can map GitHub teams to IdP groups and manage memberships automatically. This is useful for:
+
+* Onboarding new employees
+* Adjusting access as users move between teams
+* Removing users who leave the organization
+
+⚠️ To use team sync, your IdP admin must enable SAML SSO and SCIM.
+
+## 🌍 Enable team synchronization
+1. Enable Security Assertion Markup Language(SAML) Single Sign-On(SSO) and SCIM in your IdP.
+2. Map GitHub teams to IdP groups via GitHub UI or API.
+3. Changes in group membership sync automatically to GitHub.
+
+Supported IdPs:
+
+* **Microsoft Entra ID**: Requires permissions for profile reading and directory access.
+* **Okta**: Requires SAML SSO, SCIM, tenant URL, and Single Sign-on for Web Systems(SSWS) token with read-only admin access.
+
+### 🤖 Disable team synchronization
+
+To disable:
+
+1. Navigate to Settings > Organization security
+2. Click Disable team synchronization
+
+### 🤖 Usage Limits
+When using team synchronization, observe these limits:
+
+* Max members per team: 5,000
+* Max members per organization: 10,000
+* Max teams per organization: 1,500
+
+Exceeding these may result in performance issues or sync failures.
 
