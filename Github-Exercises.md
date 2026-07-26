@@ -578,3 +578,12 @@ GitHub Copilot can autocomplete code as you type when you use VS Code. After ins
 ***
 
 [Connect the Dots](https://github.com/skills/connect-the-dots)
+
+***
+[Exercise - Set up GitHub Copilot to work with Visual Studio Code](https://learn.microsoft.com/en-us/training/modules/introduction-copilot-python/3-exercise-setup)
+
+***
+[Exercise - Update a Python web API with GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-copilot-python/5-exercise-python-web-api)
+
+
+
