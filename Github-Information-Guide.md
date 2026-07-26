@@ -1049,5 +1049,55 @@ Remember to always be respectful in all your exchanges and to follow the code of
 
 [Exploring projects on GitHub](https://docs.github.com/en/get-started/exploring-projects-on-github)
 
+***
 
+# 📚 Manage an InnerSource program by using GitHub
+
+Suppose you're a leader at a company that made significant investments in its proprietary software. It doesn't need to be a technology company; businesses of all shapes and sizes build and maintain their own software and other IP to enjoy a competitive edge in their industry. However, you developed a great respect for the patterns used in open source, such as source-code visibility, project bug awareness, and feature request transparency. You also like the pull-request model that simplifies the integration of external contributions. You'd really like to bring those benefits to your development teams, but don't want to open source the company's valuable software. What you need is a hybrid that delivers the advantages of both approaches. What you need is InnerSource.
+
+## 🌍 What is InnerSource?
+Anyone can freely use, modify, and share open-source software. Using open-source software, anyone can view, modify, and distribute a project for any purpose with the idea that sharing code leads to better, more reliable software.
+
+InnerSource is the practice of applying open-source patterns to projects with a limited audience. For example, a company might establish an InnerSource program that mirrors the structure of a typical open-source project, except that it's only accessible to the employees of that company. In effect, it's an open-source program behind your company's firewall.
+
+### 🤖 Set repository visibility and permissions
+
+You can configure GitHub repositories with three levels of visibility. Users who don't meet the visibility requirement see "not found" pages when they try to access your repository. The levels are:
+
+* **Public repositories** are visible to everyone. Use this visibility for projects that are truly open source and offer access to people inside and outside of your organization. 
+
+* **Internal repositories** are only visible to members of the enterprise that owns them.
+
+* **Private repositories** are only visible to the owner and any teams or individuals they add. Use this visibility for projects that only specific users and groups should have access to.
+
+Once you establish repository visibility, you can configure permissions on an individual or team basis. There are five permission levels:
+
+* **Read level **is recommended for noncode contributors who want to view or discuss the project.
+* **Triage level** is recommended for contributors who need to proactively manage issues and pull requests without write access.
+* **Write level** is recommended for contributors who actively push to the project.
+* **Maintain level** is recommended for project managers who need to manage the repository without access to sensitive or destructive actions.
+* **Admin level** is recommended for people who need full access to the project, including sensitive and destructive actions like managing security or deleting a repository.
+
+Learn more about [repository access permissions by level](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).
+
+[Licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+
+### 🤖 Manage projects on GitHub
+
+To proactively address this issue, GitHub looks for a CONTRIBUTING.md file in the root (or /docs or /.github) of a repository. Use this file to explain the contribution policy for the project. The exact details might vary, but it's a good idea to let potential contributors know what conventions the project follows. For example, where the team is looking for pull requests, what details are requested for bug reports, and so on.
+
+If a CONTRIBUTING.md exists, GitHub presents a link to it when users create issues or pull requests to encourage them to follow it.
+
+<img width="1021" height="438" alt="image" src="https://github.com/user-attachments/assets/b6e38022-179c-4a52-8221-dcccb8b87f37" />
+
+Check out some [Awesome CONTRIBUTING.md examples](https://github.com/mntnr/awesome-contributing)
+
+Additionally, consider [adding a CODEOWNERS file](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) to the repository to define individuals or teams that are responsible for reviewing code modifications.
+
+[GitHub issue & Pull request Template](https://github.com/devspace/awesome-github-templates)
+
+### 🤖 Define workflows
+For projects that encourage external contributions, be sure to specify what workflow the project follows. The workflow should include details about where and how branches should be used for bugs and features. It should also include how pull requests should be opened, and any other details people outside the repository team should know before they push code. If you don't yet have a workflow in mind, you should consider [the GitHub flow](https://guides.github.com/introduction/flow/).
+
+You should communicate a strategy for managing releases and deployments. These parts of the workflow affect day-to-day branching and merging, so it's important to communicate them to contributors. Learn more about how they relate to your [Git branching strategy](https://learn.microsoft.com/en-us/azure/devops/repos/git/git-branching-guidance).
 
