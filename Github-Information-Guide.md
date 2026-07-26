@@ -1271,7 +1271,7 @@ Tip: Set up branch protection rules and required reviews to add another layer of
 ## 🌍 Team permission levels
 A team in a GitHub organization is a group of users who collaborate on shared repositories. Teams help streamline access management and communication by applying consistent permissions across multiple repositories at once. Key benefits include:
 
-* **Centralized Access Control: **Assign repository permissions (e.g., Read, Write) to the entire team instead of managing each user individually.
+* **Centralized Access Control:** Assign repository permissions (e.g., Read, Write) to the entire team instead of managing each user individually.
 * **Structured Collaboration:** Organize members by department, project, or role for more efficient collaboration.
 * **Visibility & Communication:** Each team can have its own discussion board, making it easier to share updates and coordinate efforts.
 
