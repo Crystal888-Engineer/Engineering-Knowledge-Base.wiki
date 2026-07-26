@@ -552,12 +552,12 @@ GitHub Copilot can autocomplete code as you type when you use VS Code. After ins
 
 [Set up, configure, and troubleshoot GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/4-setup-configure-troubleshoot)
 
-## First Github Contribution Exercises
+# ⚙️ First Github Contribution Exercises
 
 [Github Contrubtion Exercises](https://github.com/firstcontributions/first-contributions)
 
 ***
-# 📚 InnerSource fundamentals
+# ⚙️ InnerSource fundamentals
 
 [Exercise - InnerSource fundamentals](https://learn.microsoft.com/en-us/training/modules/manage-innersource-program-github/3-innersource-fundamentals)
 
