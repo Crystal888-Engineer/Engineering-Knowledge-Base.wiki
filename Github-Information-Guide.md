@@ -1045,4 +1045,9 @@ You might be unsure about some changes you made and want to get the maintainers'
 ### 🤖 Respond to comments on your pull request
 Remember to always be respectful in all your exchanges and to follow the code of conduct. It's likely that before your changes can be accepted, there will be an ongoing discussion with the maintainers or other contributors.
 
+## 🌍 Exploring projects on GitHub
+
+[Exploring projects on GitHub](https://docs.github.com/en/get-started/exploring-projects-on-github)
+
+
 
