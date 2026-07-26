@@ -551,3 +551,8 @@ GitHub Copilot can autocomplete code as you type when you use VS Code. After ins
 3. Under Editor: Enable Auto Completions, select or clear the checkbox to enable or disable inline suggestions.
 
 [Set up, configure, and troubleshoot GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/4-setup-configure-troubleshoot)
+
+## First Github Contribution Exercises
+
+[Github Contrubtion Exercises](https://github.com/firstcontributions/first-contributions)
+
