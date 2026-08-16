@@ -61,17 +61,20 @@ Once installation is completed, add the Python Extension from Marketplace in VS 
 ## 🗝️ Shortcut Keys
 
 Open Command Section:
-Shirt + Ctrl + P
-Search: Preferences: Open Keyboard Shortcuts 
-Search for the Shortcut e.g. Run Python File
-To add a Shortcut key, "double click" Keybinding and select the key combination --> Enter
+* Shift + Ctrl + P
+* Search: Preferences: Open Keyboard Shortcuts 
+* Search for the Shortcut e.g. Run Python File
+* To add a Shortcut key, "double click" Keybinding and select the key combination --> Enter
 
 ---
 
 ## 🌍 Recommended Plug-ins
 
-One Dark Pro - Atom's iconic One Dark theme, and one of the most installed themes.
-Prism Brackets – Rainbow Bracket Highlighter for VS Code
-Material Icon Theme
-autopep8 - The autopep8 extension for Visual Studio Code provides formatting support for your Python files (recommended for Best coding Practices)
+* One Dark Pro - Atom's iconic One Dark theme, and one of the most installed themes.
+* Prism Brackets – Rainbow Bracket Highlighter for VS Code
+* Material Icon Theme
+* autopep8 - The autopep8 extension for Visual Studio Code provides formatting support for your Python files (recommended for Best coding Practices)
 
+Open Command Section:
+* Shift + Ctrl + P
+* Format Document
