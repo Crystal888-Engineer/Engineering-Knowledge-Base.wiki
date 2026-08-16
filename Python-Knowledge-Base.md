@@ -67,3 +67,11 @@ Search for the Shortcut e.g. Run Python File
 To add a Shortcut key, "double click" Keybinding and select the key combination --> Enter
 
 ---
+
+## 🌍 Recommended Plug-ins
+
+One Dark Pro - Atom's iconic One Dark theme, and one of the most installed themes.
+Prism Brackets – Rainbow Bracket Highlighter for VS Code
+Material Icon Theme
+autopep8 - The autopep8 extension for Visual Studio Code provides formatting support for your Python files (recommended for Best coding Practices)
+
