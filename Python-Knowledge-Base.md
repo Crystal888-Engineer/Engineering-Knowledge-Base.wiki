@@ -56,3 +56,14 @@ Recommended options include:
 - Add VS Code to the PATH
 
 Once installation is completed, add the Python Extension from Marketplace in VS Code. 
+
+---
+## 🗝️ Shortcut Keys
+
+Open Command Section:
+Shirt + Ctrl + P
+Search: Preferences: Open Keyboard Shortcuts 
+Search for the Shortcut e.g. Run Python File
+To add a Shortcut key, "double click" Keybinding and select the key combination --> Enter
+
+---
