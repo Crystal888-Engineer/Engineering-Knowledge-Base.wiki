@@ -62,10 +62,12 @@ print("I am a programming language")
 print("I am easy to learn and use!")
 
 # This is a Variable
-name = "Python"
-print("My Name is ", name)
-print(name, " is a programming language")
-print(name, "is easy to learn and use!")
+name = "Crystal"
+language = "Python"
+print("My Name is", name)
+print(language, "is a programming language")
+print(language, "is easy to learn and use!")
+
 ```
 ---
 ## ⚙️ ?
