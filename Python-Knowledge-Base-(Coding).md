@@ -49,16 +49,33 @@ This is the second line.
  
 ```
 ---
-## ⚙️ ?
+## ⚙️ Variables in Python?
+
+* This is a Variable: name = "Python"
 
 ### Syntax:
 ```
- 
+ # Variables are containers for storing data values. In Python, variables are created when you assign a value to them.
+
+print("My Name is Python")
+print("I am a programming language")
+print("I am easy to learn and use!")
+
+# This is a Variable
+name = "Python"
+print("My Name is ", name)
+print(name, " is a programming language")
+print(name, "is easy to learn and use!")
 ```
 ---
 ## ⚙️ ?
 
 ### Syntax:
 ```
- 
+```
+---
+## ⚙️ ?
+
+### Syntax:
+```
 ```
