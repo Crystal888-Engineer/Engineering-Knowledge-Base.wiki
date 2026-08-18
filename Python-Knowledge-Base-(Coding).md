@@ -91,13 +91,6 @@ print(language, "is easy to learn and use!")
 * j = " "         # str =Empty space
 ```
 ---
-## ⚙️ ?
-
-### Syntax:
-```
-```
----
-
 ## ⚙️ Python Data Classes
 
 * Standalone Functions: print(), type(), input()
