@@ -92,3 +92,157 @@ AWS provides a global infrastructure that allows applications and workloads to b
 4. **Increase speed and agility**
 5. **Stop maintaining data centers**
 6. **Go global in minutes**
+
+### AWS Regions and Availability Zones
+
+AWS Global Infrastructure consists of physical locations around the world that contain groups of data centers. To learn more about the design of AWS Regions and Availability Zones, choose each of the following two numbered markers. Availability Zones (AZs) are configured as isolated resources, and they are each equipped with independent power, networking, and connectivity.
+
+### AWS Shared Responsibility Model
+
+### Overview
+
+The **AWS Shared Responsibility Model** defines how security and compliance responsibilities are divided between **AWS and the customer**.
+
+AWS is responsible for **security of the cloud**, while the customer is responsible for **security in the cloud**.
+
+The exact responsibilities of the customer depend on the AWS services being used. The more AWS manages on behalf of the customer, the less infrastructure the customer needs to manage themselves.
+
+### 1. AWS Responsibility — Security of the Cloud
+
+AWS is responsible for protecting the infrastructure that runs AWS Cloud services.
+
+This includes:
+
+- Physical data centers
+- Physical security
+- Hardware
+- Networking infrastructure
+- AWS infrastructure software
+- Virtualization layer
+- Facilities where AWS services operate
+
+AWS operates, manages, and controls the underlying infrastructure used to provide AWS services. 
+
+### AWS Example
+
+If an AWS customer uses Amazon EC2, AWS is responsible for the physical server, data center, networking infrastructure, and virtualization layer that support the EC2 service.
+
+### 2. Customer Responsibility — Security in the Cloud
+
+The customer is responsible for securing their use of AWS services.
+
+Customer responsibilities can include:
+
+- Customer data
+- Identity and access management
+- IAM permissions
+- Application security
+- Operating system security
+- Security configurations
+- Network configuration
+- Encryption
+- Security group configuration
+- Patching, where applicable
+- Compliance requirements
+
+The customer's responsibilities vary depending on which AWS services are selected. :contentReference[oaicite:2]{index=2}
+
+### 3. Responsibility Depends on the Service
+
+One of the most important concepts is:
+
+> **The customer does not have the same security responsibilities for every AWS service.**
+
+AWS manages more of the underlying infrastructure when customers use highly managed or abstracted services.
+
+For example:
+
+### Amazon EC2
+
+With EC2, the customer has greater responsibility because the customer manages the guest operating system and applications.
+
+The customer may be responsible for:
+
+- Operating system updates
+- Security patches
+- Applications
+- Network configuration
+- Security groups
+- Access permissions
+
+AWS remains responsible for the underlying infrastructure. :contentReference[oaicite:3]{index=3}
+
+### Amazon S3
+
+With Amazon S3, AWS manages the underlying infrastructure, operating system, and platform.
+
+The customer is responsible for aspects such as:
+
+- Data
+- Data classification
+- Access permissions
+- Encryption configuration
+- IAM policies
+
+This demonstrates how responsibility changes depending on the service being used. :contentReference[oaicite:4]{index=4}
+
+### 4. Security of the Cloud vs Security in the Cloud
+
+The easiest way to remember the model is:
+
+| AWS | Customer |
+|---|---|
+| **Security of the Cloud** | **Security in the Cloud** |
+| Physical infrastructure | Customer data |
+| Data centers | IAM |
+| Hardware | Applications |
+| Networking infrastructure | Operating systems where applicable |
+| Virtualization | Security configuration |
+| AWS infrastructure | Encryption and permissions |
+
+### 5. Why the Model Matters
+
+The Shared Responsibility Model allows AWS to manage the underlying infrastructure while customers retain control over the security of their workloads and data.
+
+This reduces the customer's operational burden because AWS manages many infrastructure-level security controls. However, using AWS does **not** mean that AWS is responsible for all security.
+
+The customer must understand which responsibilities remain theirs for every AWS service they use. :contentReference[oaicite:5]{index=5}
+
+### Key Principle
+
+> **AWS secures the cloud. The customer secures what they put in the cloud.**
+
+A more precise AWS interpretation is:
+
+**AWS = Security of the Cloud**
+
+**Customer = Security in the Cloud**
+
+The division of responsibility changes depending on the AWS service being used.
+
+### Cloud Practitioner Exam Focus
+
+Remember these three points:
+
+1. **AWS is responsible for security of the cloud.**
+2. **The customer is responsible for security in the cloud.**
+3. **Customer responsibilities vary depending on the AWS services used.**
+
+### Memory Aid
+
+```
+                 AWS CLOUD
+                     │
+        ┌────────────┴────────────┐
+        │                         │
+     AWS                         CUSTOMER
+        │                         │
+ Security OF                  Security IN
+  the Cloud                    the Cloud
+        │                         │
+ Infrastructure                Data
+ Hardware                      IAM
+ Networking                    Applications
+ Data Centers                  Configuration
+ Virtualization                Permissions
+```
