@@ -44,3 +44,7 @@ The objective of this module is to develop **cloud engineering thinking**, not s
 
 ---
 
+### Definition of Cloud Computing
+
+Cloud computing is the on-demand delivery of IT resources over the internet with pay-as-you-go pricing. 
+
