@@ -249,7 +249,7 @@ Remember these three points:
 
 ## Amazon Elastic Compute Cloud (Amazon EC2)
 
-# Overview
+### Overview
 
 **Amazon Elastic Compute Cloud (Amazon EC2)** is an AWS service that provides **resizable compute capacity in the cloud**.
 
@@ -367,3 +367,18 @@ EC2 can be used to run engineering tools and workloads such as:
               Data Lake / Storage
 
 ```
+
+## EC2 Instance Types
+
+EC2 instance types are grouped into **five main categories**, each optimized for different workloads:
+
+- **General Purpose** — Balanced compute, memory, and networking for a wide range of workloads.
+- **Compute Optimized** — High-performance processors for compute-intensive workloads.
+- **Memory Optimized** — Designed for workloads that require large amounts of memory.
+- **Accelerated Computing** — Uses hardware accelerators such as GPUs for specialized workloads.
+- **Storage Optimized** — Designed for workloads requiring high, fast access to local storage.
+
+### Memory Aid
+
+**General → Compute → Memory → Accelerated → Storage**
+
