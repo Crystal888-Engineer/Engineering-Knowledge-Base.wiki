@@ -246,3 +246,124 @@ Remember these three points:
  Data Centers                  Configuration
  Virtualization                Permissions
 ```
+
+## Amazon Elastic Compute Cloud (Amazon EC2)
+
+# Overview
+
+**Amazon Elastic Compute Cloud (Amazon EC2)** is an AWS service that provides **resizable compute capacity in the cloud**.
+
+EC2 allows you to run virtual servers, called **instances**, without having to purchase or maintain physical servers.
+
+> **EC2 = Virtual servers in the AWS Cloud**
+
+---
+
+### What Does EC2 Provide?
+
+An EC2 instance provides computing resources such as:
+
+- **CPU** — Processing power
+- **Memory (RAM)** — Working memory
+- **Storage** — Data storage options
+- **Networking** — Connectivity to other systems and the internet
+- **Operating System** — Such as Linux or Windows
+
+You can select an instance configuration based on the workload you need to run.
+
+---
+
+### Why Use EC2?
+
+EC2 provides several important capabilities:
+
+- **Elasticity** — Increase or decrease compute capacity as demand changes.
+- **Scalability** — Run more or larger instances as workloads grow.
+- **Flexibility** — Choose different instance types, operating systems, and configurations.
+- **Pay-as-you-go pricing** — Pay for compute resources according to the pricing model selected.
+- **Control** — Customers have significant control over the operating system and software running on the instance.
+
+---
+
+### EC2 and the Shared Responsibility Model
+
+EC2 is a good example of how the **AWS Shared Responsibility Model** works.
+
+### AWS Manages
+
+- Physical servers
+- Data centers
+- Physical networking
+- Physical security
+- Underlying virtualization infrastructure
+
+### Customer Manages
+
+Depending on the configuration, the customer is responsible for:
+
+- Guest operating system
+- Operating-system patches
+- Applications
+- Installed software
+- Security configuration
+- Customer data
+- Access permissions
+
+Therefore, EC2 generally gives the customer **more management responsibility** than highly managed services such as Amazon S3.
+
+---
+
+### EC2 Instance Types
+
+AWS provides different instance families designed for different workloads.
+
+### General Purpose
+
+Provides a balance of:
+
+- Compute
+- Memory
+- Networking
+
+### Compute Optimized
+
+Designed for workloads requiring significant **CPU processing power**.
+
+### Memory Optimized
+
+Designed for workloads requiring large amounts of **RAM**.
+
+### Storage Optimized
+
+Designed for workloads requiring high-performance **local storage**.
+
+### Accelerated Computing
+
+Designed for workloads that benefit from specialized hardware such as:
+
+- GPUs
+- Other hardware accelerators
+
+---
+
+### EC2 in a Data Engineering Architecture
+
+EC2 can be used to run engineering tools and workloads such as:
+
+```text
+                 AWS Cloud
+                     │
+                    EC2
+                     │
+        ┌────────────┼────────────┐
+        │            │            │
+      Python       Apache       Airflow
+                    Spark
+        │            │            │
+        └────────────┼────────────┘
+                     │
+                    S3
+                     │
+              Data Lake / Storage
+
+```
