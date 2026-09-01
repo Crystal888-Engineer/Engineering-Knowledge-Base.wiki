@@ -439,3 +439,145 @@ AWS APIs
   ▼
 AWS Services
 ```
+---
+
+## Amazon Machine Images
+
+AMIs are pre-built virtual machine images that have the basic components for what is needed to start an instance. 
+
+### AMI components
+
+An AMI includes the operating system, storage setup, architecture type, permissions for launching, and any extra software that is already installed. You can use one AMI to launch several EC2 instances that all have the same setup.
+
+### Three ways to use AMIs
+
+**AMIs can be used in three ways. **
+1. You can create your own by building a custom AMI with specific configurations and software tailored to your needs. 
+2. You can use pre-configured AWS AMIs, which are set up for common operating systems and software. 
+3. You can purchase AMIs from the AWS Marketplace, where third-party vendors offer specialized software designed for specific use cases.
+
+---
+
+## AWS Pricing Options
+
+## Overview
+
+AWS offers different pricing options to help customers choose the most cost-effective way to use cloud resources.
+
+For **Amazon EC2**, the appropriate pricing option depends mainly on:
+
+- How long the workload will run
+- Whether usage is predictable or variable
+- Whether the workload can tolerate interruptions
+- How much flexibility is required
+
+The main EC2 pricing options covered in AWS Cloud Practitioner training are:
+
+---
+
+## 1. On-Demand Instances
+
+**On-Demand** allows you to pay for compute capacity without making a long-term commitment.
+
+### Best for
+
+- Short-term workloads
+- Unpredictable workloads
+- Testing and development
+- Applications where flexibility is important
+
+### Key idea
+
+> **Pay for what you use, with no long-term commitment.**
+
+**Trade-off:** Highest flexibility, but generally higher cost than commitment-based options.
+
+---
+
+## 2. Reserved Instances
+
+**Reserved Instances** provide a discount when you commit to a consistent amount of EC2 usage for a specified period.
+
+They are suitable when you know that you will need an instance for a long period.
+
+### Best for
+
+- Predictable workloads
+- Long-running applications
+- Stable production workloads
+
+### Key idea
+
+> **Commit to usage → receive a discount.**
+
+---
+
+## 3. Savings Plans
+
+**Savings Plans** provide discounted pricing in exchange for a commitment to a consistent amount of compute usage over a specified period.
+
+They provide more flexibility than traditional Reserved Instances because the discount can apply across eligible compute usage.
+
+### Best for
+
+- Consistent compute usage
+- Long-term workloads
+- Organizations wanting commitment-based savings with greater flexibility
+
+### Key idea
+
+> **Commit to compute spending → receive discounted rates.**
+
+---
+
+## 4. Spot Instances
+
+**Spot Instances** allow you to use unused EC2 capacity at significantly discounted prices.
+
+However, AWS can interrupt the instance when the capacity is needed.
+
+### Best for
+
+- Flexible workloads
+- Batch processing
+- Data processing
+- Testing
+- Workloads that can tolerate interruptions
+
+### Key idea
+
+> **Very low cost, but the workload must tolerate interruption.**
+
+---
+
+## 5. Dedicated Hosts
+
+A **Dedicated Host** is a physical EC2 server dedicated to a single customer.
+
+This provides greater control over the physical server and can help organizations meet specific licensing or compliance requirements.
+
+### Best for
+
+- Specific licensing requirements
+- Compliance requirements
+- Workloads requiring dedicated physical infrastructure
+
+### Key idea
+
+> **Dedicated physical server for your AWS workloads.**
+
+---
+
+# Pricing Options Comparison
+
+| Pricing Option | Commitment | Cost | Flexibility | Typical Use |
+
+| **On-Demand** | None | Higher | Very High | Short/unpredictable workloads |
+| **Reserved Instances** | Long-term | Lower | Lower | Predictable workloads |
+| **Savings Plans** | Long-term | Lower | High | Consistent compute usage |
+| **Spot Instances** | None | Very Low | Low | Interruptible workloads |
+| **Dedicated Hosts** | Depends | Higher | High | Licensing/compliance |
+
+---
+
+
