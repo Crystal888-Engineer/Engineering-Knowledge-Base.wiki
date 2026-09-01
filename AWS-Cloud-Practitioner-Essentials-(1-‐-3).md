@@ -636,3 +636,174 @@ Amazon SQS is a message queuing service that facilitates reliable communication 
 ### Amazon SNS
 
 Amazon SNS is a publish-subscribe service that publishers use to send messages to subscribers through SNS topics. In Amazon SNS, subscribers can include web servers, email addresses, Lambda functions, and various other endpoints. You will learn about Lambda in more detail later.
+
+---
+
+### Exploring Compute SErvices
+
+### Unmanaged and managed services
+
+AWS offers both unmanaged and managed services to suit different levels of control and responsibility. By understanding this model, you will know which tasks AWS manages and which you are responsible for, helping you secure and manage your cloud resources effectively.
+
+With unmanaged compute services like Amazon EC2, AWS takes care of the underlying physical infrastructure, but you're responsible for setting up, securing, and maintaining the operating system, network configurations, and applications on your instances. Managed services, on the other hand, reduce the amount of infrastructure you need to manage. While AWS handles much of the operational overhead, you might still need to perform some provisioning or configuration depending on the service.
+
+### Fully-managed services
+
+Fully-managed services—like serverless ones—take abstraction even further, eliminating the need to provision or manage any servers at all. The underlying infrastructure is fully managed by AWS, so you can focus entirely on writing and deploying code. Later in this module, you will explore Lambda. Lambda is a serverless compute service where AWS handles the infrastructure, scaling, and availability, while you remain responsible for securing and managing your application code.
+
+---
+
+# AWS Lambda
+
+## Introduction
+
+**AWS Lambda** is a **serverless compute service** that allows you to run code without managing servers. With Lambda, you provide your code and AWS automatically manages the underlying infrastructure, including provisioning, scaling, and server maintenance.
+
+> **Lambda = Run code without managing servers.**
+
+## Learning Objectives
+
+By completing this lesson, you should be able to:
+
+- Explain what **AWS Lambda** is.
+- Understand its core functionality as a **serverless compute service**.
+- Identify the key components of Lambda:
+  - **Functions**
+  - **Triggers**
+  - **Scaling**
+
+## How Lambda Works
+
+Lambda runs your code in response to an **event**.
+
+---
+
+## Containers and Orchestration on AWS
+
+### Introduction
+
+**Containers** package an application together with its code, dependencies, libraries, and configuration so that it can run consistently across different environments. AWS provides several services for working with containers, including **Amazon ECR, Amazon ECS, Amazon EKS, and AWS Fargate**.
+
+> **Containers package the application. Orchestration manages the containers.**
+
+### Learning Objectives
+
+By completing this lesson, you should be able to:
+
+- Explain how containers provide a **consistent and portable runtime environment**.
+- Understand how **Amazon Elastic Container Registry (Amazon ECR)** stores, manages, and versions container images.
+- Understand how **Amazon ECS** and **Amazon EKS** orchestrate containers.
+- Explain how **AWS Fargate** runs containers without requiring you to manage servers.
+
+### 1. Containers
+
+A **container** is a lightweight, isolated environment that contains everything an application needs to run.
+
+This can include:
+
+- Application code
+- Libraries
+- Dependencies
+- Configuration
+- Runtime environment
+
+Because the application and its dependencies are packaged together, the container can run consistently across different environments.
+
+```
+Application
+     │
+     ├── Code
+     ├── Libraries
+     ├── Dependencies
+     └── Configuration
+           │
+           ▼
+       Container
+           │
+     ┌─────┼─────┐
+     ▼     ▼     ▼
+   Local   AWS   Other
+   System        Environment
+
+```
+## 2. Amazon Elastic Container Registry (Amazon ECR)
+
+**Amazon Elastic Container Registry (Amazon ECR)** is a managed AWS service used to **store, manage, and version container images**. A container image contains the application code and everything required to run the application.
+
+### Key Purpose
+
+> **ECR = Store and manage container images.**
+
+```
+Application
+     ↓
+Container Image
+     ↓
+Amazon ECR
+     ↓
+Used to create containers
+
+```
+## Containers and VMs
+A container packages your application with everything it needs to run, so it works the same on any computer. This helps to move, update, and manage. Containers are faster and lighter than virtual machines (VMs) because they share the host computer’s operating system. VMs use a hypervisor to run full, separate operating systems, which makes them less resource-efficient and have longer startup times.
+
+## AWS container services
+
+AWS has a set of tools for managing containers that fits into three categories: orchestration, registry, and compute.
+
+### Amazon ECS
+
+Amazon Elastic Container Service (Amazon ECS) is a scalable container orchestration service for running and managing containers on AWS, like Docker containers. Docker is a software platform for building, testing, and deploying applications quickly.
+
+* Amazon ECS with Amazon EC2 is ideal for small-to-medium businesses that need full control over infrastructure. Suitable for custom applications requiring specific hardware or networking configurations, with the flexibility of Amazon EC2 and the simplicity of Amazon ECS.
+
+* Amazon ECS with AWS Fargate is perfect for startups or small teams building web applications with variable traffic. It's a serverless option—no server management required—so teams can focus on development while Amazon ECS handles scaling and orchestration.
+
+### Amazon EKS
+
+Amazon Elastic Kubernetes Service (Amazon EKS) is a fully managed service for running Kubernetes on AWS. It simplifies deploying, managing, and scaling containerized applications using open-source Kubernetes, with ongoing support and updates from the broader community.
+
+* Amazon EKS with Amazon EC2: This is best for enterprises needing full control over infrastructure. It offers deep customization of EC2 instances alongside Kubernetes scalability—ideal for complex, large-scale workloads.
+
+* Amazon EKS with AWS Fargate: This is great for teams wanting Kubernetes flexibility without managing servers. It combines Kubernetes power with serverless simplicity, helping to scale applications quickly across various use cases.
+
+### Amazon ECR
+
+Amazon Elastic Container Registry (Amazon ECR) is where you can store, manage, and deploy container images. It supports container images that follow the Open Container Initiative (OCI) standards. You can push, pull, and manage images in your Amazon ECR repositories using standard container tooling and command line interfaces (CLIs).
+
+### Fargate
+
+AWS Fargate is a serverless compute engine for containers. It works with both Amazon ECS and Amazon EKS. Fargate is a container hosting platform, unlike Amazon ECS and Amazon EKS, which are both container orchestration services.
+
+When using Fargate, you do not need to provision or manage servers. Fargate manages your server infrastructure for you. You can focus more on innovating and developing your applications, and you pay only for the resources that are required to run your containers.
+
+---
+## Additional Compute Services
+
+AWS offers purpose-built services for specific needs, such as streamlining web application deployment, managing batch workloads, providing virtual servers, and extending cloud infrastructure to on-premises data centers.
+
+### Elastic Beanstalk 
+
+Elastic Beanstalk is a fully managed service that streamlines the deployment, management, and scaling of web applications. Developers can upload their code, and Elastic Beanstalk automatically handles the provisioning of infrastructure, scaling, load balancing, and application health monitoring. It supports various programming languages and frameworks, such as Java, .NET, Python, Node.js, Docker, and more. It provides full control over the underlying AWS resources while automating many operational tasks.
+
+> Good for: Deploying and managing web applications, RESTful APIs, mobile backend services, and microservices architectures, with automated scaling and simplified infrastructure management
+
+### AWS Batch
+
+AWS Batch is a fully managed service that you can use to run batch computing workloads on AWS. It automatically schedules, manages, and scales compute resources for batch jobs, optimizing resource allocation based on job requirements.
+
+> Good for: Processing large-scale, parallel workloads in areas like scientific computing, financial risk analysis, media transcoding, big data processing, machine learning training, and genomics research
+
+### Lightsail
+
+Amazon Lightsail is a cloud service offering virtual private servers (VPSs), storage, databases, and networking at a predictable monthly price. It’s ideal for small businesses, basic workloads, and developers seeking a straightforward AWS experience without the complexity of the full AWS Management Console.
+
+> Good for: Basic web applications, low-traffic websites, development and testing environments, small business websites, blogs, and learning cloud services
+
+### Outposts
+
+AWS Outposts is a fully managed hybrid cloud solution that extends AWS infrastructure and services to on-premises data centers. It provides a consistent experience between on premises and the AWS Cloud, offering compute, storage, and networking components.
+
+> Good for: Low-latency applications, data processing in remote locations, migrating and modernizing legacy applications, and meeting regulatory compliance or data residency requirements.
+
+---
