@@ -568,16 +568,79 @@ This provides greater control over the physical server and can help organization
 
 ---
 
-# Pricing Options Comparison
+## Scaling Amazon EC2
 
-| Pricing Option | Commitment | Cost | Flexibility | Typical Use |
+**Scalability**
+Scalability refers to the ability of a system to handle an increased load by adding resources. You can scale up by adding more power to existing machines, or you can scale out by adding more machines. Scalability focuses on long-term capacity planning to make sure that the system can grow and accommodate more users or workloads as needed.
 
-| **On-Demand** | None | Higher | Very High | Short/unpredictable workloads |
-| **Reserved Instances** | Long-term | Lower | Lower | Predictable workloads |
-| **Savings Plans** | Long-term | Lower | High | Consistent compute usage |
-| **Spot Instances** | None | Very Low | Low | Interruptible workloads |
-| **Dedicated Hosts** | Depends | Higher | High | Licensing/compliance |
+**Elasticity**
+Elasticity is the ability to automatically scale resources up or down in response to real-time demand. A system can then rapidly adjust its resources, scaling out during periods of high demand and scaling in when the demand decreases. Elasticity provides cost efficiency and optimal resource usage at any given moment.
+
+### Amazon EC2 Auto Scaling
+
+Amazon EC2 Auto Scaling automatically adjusts the number of EC2 instances based on changes in application demand, providing better availability. It offers two approaches. Dynamic scaling adjusts in real time to fluctuations in demand. Predictive scaling preemptively schedules the right number of instances based on anticipated demand.
+
+### EC2 Auto Scaling
+
+With EC2 Auto Scaling, you maintain the desired amount of compute capacity for your application by dynamically adjusting the number of EC2 instances based on demand. You can create Auto Scaling groups, which are collections of EC2 instances that can scale in or out to meet your application’s needs.
 
 ---
 
+## Directing Traffic with Elastic Load Balancing
 
+## Overview
+
+**Elastic Load Balancing (ELB)** is an AWS service that automatically distributes incoming application traffic across multiple resources, such as EC2 instances.
+
+The purpose of load balancing is to prevent a single EC2 instance from handling all the traffic and to improve the **availability, scalability, and reliability** of an application.
+
+> **ELB = Distribute incoming traffic across multiple resources.**
+
+---
+
+### How Elastic Load Balancing Works
+
+Instead of users connecting directly to individual EC2 instances, they connect to the **load balancer**. The load balancer then distributes incoming requests across the available EC2 instances.
+
+```
+                 Users
+                   │
+                   ▼
+          Elastic Load Balancer
+                   │
+          ┌────────┼────────┐
+          ▼        ▼        ▼
+       EC2 #1   EC2 #2   EC2 #3
+          │        │        │
+          └────────┼────────┘
+                   ▼
+              Application
+```
+### Routing methods
+
+To optimize traffic distribution, ELB uses several routing methods: Round Robin, Least Connections, IP Hash, and Least Response Time. These routing strategies work together for efficient traffic management and optimal application performance.
+
+**Round Robin**
+Distributes traffic evenly across all available servers in a cyclic manner.
+
+**Least Connections**
+Routes traffic to the server with the fewest active connections, maintaining a balanced load.
+
+**IP Hash**
+Uses the client’s IP address to consistently route traffic to the same server.
+
+**Least Response Time**
+Directs traffic to the server with the fastest response time, minimizing latency.
+
+### EventBridge
+
+EventBridge is a serverless service that helps connect different parts of an application using events, helping to build scalable, event-driven systems. With EventBridge, you route events from sources like custom apps, AWS services, and third-party software to other applications. EventBridge simplifies the process of receiving, filtering, transforming, and delivering events, so you can quickly build reliable applications.
+
+### Amazon SQS
+
+Amazon SQS is a message queuing service that facilitates reliable communication between software components. It can send, store, and receive messages at any scale, making sure messages are not lost and that other services don't need to be available for processing. In Amazon SQS, an application places messages into a queue, and a user or service retrieves the message, processes it, and then removes it from the queue.
+
+
+### Amazon SNS
+
+Amazon SNS is a publish-subscribe service that publishers use to send messages to subscribers through SNS topics. In Amazon SNS, subscribers can include web servers, email addresses, Lambda functions, and various other endpoints. You will learn about Lambda in more detail later.
