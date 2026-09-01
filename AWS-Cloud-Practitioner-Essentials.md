@@ -382,3 +382,60 @@ EC2 instance types are grouped into **five main categories**, each optimized for
 
 **General → Compute → Memory → Accelerated → Storage**
 
+---
+
+## Interacting with AWS Services
+
+### Introduction
+
+AWS provides several ways to interact with and manage cloud resources. Whether you are launching an EC2 instance, stopping an instance, or changing its configuration, these actions are ultimately performed through **AWS API requests**.
+
+An **API (Application Programming Interface)** provides predefined methods that allow applications, tools, and users to interact with AWS services.
+
+There are **three main ways to interact with AWS APIs**:
+
+1. **AWS Management Console**
+2. **AWS Command Line Interface (AWS CLI)**
+3. **AWS Software Development Kits (AWS SDKs)**
+
+Understanding these methods is important because they provide different ways to manage and automate AWS resources.
+
+---
+
+### Learning Objectives
+
+By completing this lesson, you should be able to:
+
+- Explain how to use the **AWS Management Console**, **AWS CLI**, and **AWS SDK** to interact with AWS services.
+- Describe the responsibilities of the **customer and AWS** when using virtual machines.
+- Explain the difference between **managed and unmanaged services**.
+
+---
+
+## 1. AWS Management Console
+
+The **AWS Management Console** is a web-based graphical user interface (GUI) that allows you to interact with AWS services.
+
+You can use the console to:
+
+- Launch EC2 instances
+- Configure AWS resources
+- View resources
+- Modify settings
+- Monitor services
+- Manage permissions
+
+It is generally the easiest way for beginners to interact with AWS because it provides a visual interface rather than requiring commands or programming.
+
+```text
+User
+  │
+  ▼
+AWS Management Console
+  │
+  ▼
+AWS APIs
+  │
+  ▼
+AWS Services
+```
