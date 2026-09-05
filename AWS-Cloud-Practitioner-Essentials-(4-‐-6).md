@@ -485,4 +485,520 @@ These services are related but solve different problems:
 **Memory Aid:**
 
 **Global Accelerator → Global Network → Intelligent Routing → Lower Latency → Fast Failover**
+---
 
+# Introduction to Storage
+
+# Introduction to AWS Storage
+
+## Overview
+
+AWS provides several storage services designed for different types of data and workloads.
+
+The main storage models are:
+
+- **Block Storage** — Storage volumes used like hard drives.
+- **Object Storage** — Storage for large amounts of files and unstructured data.
+- **File Storage** — Shared file systems that can be accessed by multiple systems.
+- **Additional Storage Services** — Services for hybrid storage and disaster recovery.
+
+Choosing the correct storage type depends on how the application needs to **store, access, share, and process data**.
+
+---
+
+## 1. Block Storage
+
+**Block storage** provides storage volumes that can be attached to compute resources such as EC2 instances.
+
+The storage behaves similarly to a physical hard drive and is well suited to applications that require **low-latency access to data**.
+
+Block storage can support capabilities such as:
+
+- Persistent storage
+- Encryption
+- Backups through snapshots
+- Different performance options
+- Resizing in supported configurations
+
+### Amazon EC2 Instance Store
+
+**Amazon EC2 Instance Store** provides high-performance block storage that is physically attached to the host running an EC2 instance.
+
+It is primarily intended for **temporary data** because the data is not persistent if the instance or underlying host is stopped, terminated, or otherwise loses the instance store.
+
+> **Instance Store = High performance + Temporary storage**
+
+### Amazon Elastic Block Store (EBS)
+
+**Amazon Elastic Block Store (Amazon EBS)** provides **persistent block storage volumes** that can be attached to EC2 instances.
+
+EBS offers different volume types designed for different performance and workload requirements.
+
+> **EBS = Persistent block storage for EC2**
+
+---
+
+## 2. Object Storage
+
+**Object storage** stores data as individual objects rather than traditional files and blocks.
+
+Each object contains the data itself along with metadata and a unique identifier.
+
+Object storage is particularly useful for storing large amounts of **unstructured data** and can scale to very large datasets.
+
+Common examples include:
+
+- Images
+- Videos
+- Documents
+- Backups
+- Log files
+- Data lake data
+
+### Amazon Simple Storage Service (S3)
+
+**Amazon S3 (Simple Storage Service)** is AWS's primary object storage service.
+
+S3 is designed to store and retrieve large amounts of data from virtually anywhere.
+
+It is commonly used for:
+
+- Data lakes
+- Backups
+- Static website content
+- Application files
+- Analytics data
+- Machine learning datasets
+
+> **S3 = Scalable object storage**
+
+---
+
+## 3. File Storage
+
+**File storage** provides shared file systems that can be accessed by multiple users, applications, or compute resources over a network.
+
+It is useful when applications need to work with data using a traditional **file and directory structure**.
+
+> **File storage = Shared files and directories**
+
+### Amazon Elastic File System (EFS)
+
+**Amazon EFS** is a fully managed, scalable file system that uses the **Network File System (NFS)** protocol.
+
+It can be accessed by multiple AWS resources and can also support certain hybrid use cases involving on-premises environments.
+
+> **EFS = Scalable shared file system for AWS**
+
+### Amazon FSx
+
+**Amazon FSx** provides fully managed file systems designed for specific file system technologies.
+
+Examples include:
+
+- **Windows File Server**
+- **Lustre**
+- **NetApp ONTAP**
+- **OpenZFS**
+
+> **FSx = Managed file systems for specialized workloads**
+
+---
+
+## 4. Additional AWS Storage Services
+
+Some AWS storage-related services do not fit neatly into block, object, or file storage but are important for cloud architectures.
+
+## AWS Storage Gateway
+
+**AWS Storage Gateway** is a hybrid-cloud storage service that connects on-premises environments with AWS storage.
+
+It allows organizations to integrate existing on-premises applications and storage environments with AWS Cloud storage.
+
+> **Storage Gateway = Connect on-premises storage with AWS**
+
+---
+
+## AWS Elastic Disaster Recovery
+
+**AWS Elastic Disaster Recovery** helps organizations recover servers and applications into AWS following a disruptive event.
+
+It can support recovery scenarios involving:
+
+- Physical servers
+- Virtual servers
+- Cloud-based servers
+
+The service is designed to simplify and automate disaster recovery processes.
+
+> **Elastic Disaster Recovery = Recover workloads into AWS**
+
+---
+
+# 5. AWS Storage Service Categories
+
+AWS uses the **Shared Responsibility Model** to determine which security and administrative tasks are handled by AWS and which remain the customer's responsibility.
+
+Storage services can generally be considered in terms of how much infrastructure management AWS performs:
+
+### Fully Managed
+
+AWS handles most of the underlying infrastructure management.
+
+The customer primarily focuses on configuring and using the service.
+
+### Managed
+
+AWS manages significant portions of the service infrastructure, while the customer still has specific configuration and administrative responsibilities.
+
+### Unmanaged
+
+The customer has greater responsibility for managing the environment and underlying resources.
+
+> **More AWS management = Less infrastructure management for the customer.**
+
+---
+
+# Storage Models at a Glance
+
+| Storage Type | AWS Service | Primary Purpose |
+|---|---|---|
+| **Block** | Amazon EBS | Persistent storage for EC2 |
+| **Block** | EC2 Instance Store | High-performance temporary storage |
+| **Object** | Amazon S3 | Scalable storage for objects and unstructured data |
+| **File** | Amazon EFS | Shared scalable file storage |
+| **File** | Amazon FSx | Managed specialized file systems |
+| **Hybrid** | AWS Storage Gateway | Connect on-premises environments with AWS storage |
+| **Disaster Recovery** | AWS Elastic Disaster Recovery | Recover servers and applications into AWS |
+
+---
+
+### Quick Memory Guide
+
+```
+BLOCK
+├── EBS
+│   └── Persistent
+│
+└── EC2 Instance Store
+    └── Temporary
+
+OBJECT
+└── S3
+    └── Scalable object storage
+
+FILE
+├── EFS
+│   └── Shared NFS file system
+│
+└── FSx
+    └── Specialized file systems
+
+ADDITIONAL
+├── Storage Gateway
+│   └── Hybrid cloud storage
+│
+└── Elastic Disaster Recovery
+    └── Workload recovery
+```
+
+# EC2 Instance Store and Amazon Elastic Block Store (Amazon EBS)
+
+## Overview
+
+Amazon EC2 supports two important types of block storage:
+
+- **EC2 Instance Store** — Temporary, high-performance storage physically attached to the EC2 host.
+- **Amazon EBS** — Persistent block storage that remains available independently of the EC2 instance.
+
+The most important difference is **data persistence**.
+
+> **Instance Store = Temporary**
+
+> **EBS = Persistent**
+
+---
+
+# 1. Amazon EC2 Instance Store
+
+**EC2 Instance Store** provides block-level storage that is physically connected to the host computer running an EC2 instance.
+
+It is designed for **temporary data** where persistence is not required.
+
+### Key Characteristic: No Data Persistence
+
+Data stored on an instance store volume is lost when the associated EC2 instance is **stopped or terminated**.
+
+Therefore, it should not be used as the primary storage location for important data that needs to survive the lifecycle of an EC2 instance.
+
+### Common Use Cases
+
+Instance Store is well suited for temporary workloads such as:
+
+- Caches
+- Buffers
+- Temporary files
+- Scratch data
+- Intermediate processing data
+
+### Benefits
+
+#### High Performance
+
+Because the storage is physically attached to the host, it can provide **very low-latency and high I/O performance**.
+
+#### Cost Effective
+
+Instance Store storage is included with supported EC2 instance types, so there is no separate storage charge for the instance store itself.
+
+#### Temporary Storage
+
+It is useful when data only needs to exist while the EC2 instance is running.
+
+### Remember
+
+> **EC2 Instance Store = Fast + Temporary + Non-persistent**
+
+---
+
+## 2. Amazon Elastic Block Store (Amazon EBS)
+
+**Amazon Elastic Block Store (Amazon EBS)** provides **persistent block-level storage volumes** that can be attached to Amazon EC2 instances.
+
+An EBS volume works similarly to an external hard drive. Unlike Instance Store, the data on an EBS volume remains available when the associated EC2 instance is stopped.
+
+### Key Characteristic: Data Persistence
+
+If an EC2 instance is stopped, the data stored on an attached EBS volume remains available.
+
+This makes EBS suitable for applications where data must be retained.
+
+> **EBS = Persistent block storage for EC2**
+
+### Common Use Cases
+
+EBS is commonly used for:
+
+- Databases
+- File systems
+- Application data
+- Development environments
+- Persistent application storage
+- Backup and recovery
+
+---
+
+## EBS Snapshots
+
+**Amazon EBS Snapshots** provide point-in-time backups of EBS volumes.
+
+Snapshots can be used to:
+
+- Back up data
+- Restore volumes
+- Create new EBS volumes
+- Copy data between Availability Zones
+- Support disaster recovery
+
+EBS snapshots use **incremental backups**, meaning subsequent snapshots store only the blocks that have changed since the previous snapshot.
+
+---
+
+## Benefits of EBS
+
+### Data Portability
+
+EBS volumes can be detached from one EC2 instance and attached to another, subject to AWS attachment and Availability Zone requirements.
+
+### Instance Changes
+
+Because EBS storage is separate from the EC2 instance, you can change the instance configuration while keeping the data on the EBS volume.
+
+### Disaster Recovery
+
+EBS snapshots can be used to create backups and restore data when required.
+
+Snapshots can also support copying data to other Availability Zones or Regions.
+
+### Cost Optimization
+
+EBS provides different volume types and sizes, allowing storage to be selected according to workload requirements and adjusted as needs change.
+
+### Performance Tuning
+
+Different EBS volume types provide different performance characteristics, allowing storage to be selected based on requirements such as:
+
+- IOPS
+- Throughput
+- Latency
+- Workload type
+
+---
+
+### Instance Store vs EBS
+
+| Feature | EC2 Instance Store | Amazon EBS |
+|---|---|---|
+| **Storage Type** | Block storage | Block storage |
+| **Persistence** | **Temporary** | **Persistent** |
+| **Physical Location** | Attached to EC2 host | Separate EBS storage infrastructure |
+| **Data after Stop** | Lost | Remains available |
+| **Data after Termination** | Lost | Generally remains, depending on volume configuration |
+| **Performance** | Very high | High and configurable |
+| **Backups** | Not designed for persistent backup | EBS Snapshots |
+| **Common Uses** | Cache, buffers, scratch data | Databases, applications, file systems |
+| **Can detach and reattach** | No | Yes, subject to attachment requirements |
+
+---
+
+### Key Takeaway
+
+The most important concept is **persistence**:
+
+```
+EC2 Instance Store
+        ↓
+Temporary Storage
+        ↓
+Data is lost when instance stops/terminates
+
+
+Amazon EBS
+        ↓
+Persistent Storage
+        ↓
+Data remains when instance stops
+
+```
+## EBS Snapshots
+
+## Overview
+
+**Amazon EBS Snapshots** are point-in-time backups of **Amazon EBS volumes**. They can be used for several purposes, including **disaster recovery, data migration, resizing volumes, and maintaining consistent backups of production workloads**.
+
+EBS snapshots use an **incremental backup approach**. After the initial snapshot, subsequent snapshots only store the blocks of data that have changed since the previous snapshot.
+
+EBS snapshots can also be used to create multiple new EBS volumes. A volume created from a snapshot contains the same data represented by the original volume at the moment the snapshot was taken.
+
+EBS volume snapshots are stored redundantly using **Amazon S3 across multiple Availability Zones**, providing durable storage for the backup data.
+
+---
+
+## Working with EBS Snapshots
+
+Under the **AWS Shared Responsibility Model**, the customer is responsible for planning and managing EBS snapshots as part of their overall backup strategy.
+
+This includes:
+
+- Scheduling regular EBS snapshots.
+- Managing snapshot retention.
+- Monitoring snapshot-related storage costs.
+- Removing snapshots that are no longer required.
+- Ensuring sensitive data in snapshots is appropriately protected and encrypted.
+- Verifying that snapshots are usable.
+- Regularly testing the restoration process.
+
+Effective snapshot management is important because creating backups alone does not guarantee that data can be successfully recovered when needed.
+
+---
+
+## Benefits of EBS Snapshots
+
+## Data Protection and Recovery
+
+EBS snapshots provide **point-in-time backups** that can be used to recover data following events such as:
+
+- Data corruption
+- Accidental deletion
+- System failures
+- Other application or infrastructure problems
+
+This provides an important recovery mechanism for data stored on EBS volumes.
+
+---
+
+## Operational Flexibility
+
+EBS snapshots provide flexibility for a number of storage and infrastructure operations.
+
+They can be used for:
+
+- Creating new EBS volumes.
+- Cloning existing volumes.
+- Migrating data between Regions.
+- Resizing storage environments.
+- Sharing data across AWS accounts.
+
+Snapshots therefore provide more than just a backup mechanism; they can also help with infrastructure deployment and data management.
+
+---
+
+## Cost Effectiveness
+
+EBS snapshots use **incremental backups**.
+
+After the first snapshot, only the blocks that have changed since the previous snapshot need to be stored.
+
+This can reduce the amount of storage required for subsequent backups and can help reduce backup storage costs and backup processing time.
+
+> **Incremental snapshots = Store changes rather than creating a complete copy every time.**
+
+---
+
+## Amazon Data Lifecycle Manager
+
+**Amazon Data Lifecycle Manager (Amazon DLM)** can be used to automate the creation, retention, and deletion of EBS snapshots.
+
+Instead of managing snapshots manually, you can create lifecycle policies that determine when snapshots should be created and how long they should be retained.
+
+Amazon DLM can be configured to:
+
+- Create EBS snapshots on a defined schedule.
+- Run snapshot creation during off-peak periods.
+- Retain snapshots for a specified period.
+- Automatically remove older snapshots.
+- Help control snapshot storage costs.
+
+Scheduling snapshots during quieter periods can help minimize the potential impact on workloads.
+
+Amazon DLM is particularly useful for **large-scale environments**, where manually creating, tracking, and deleting snapshots would become time-consuming and could lead to configuration errors.
+
+---
+
+## EBS Snapshot Lifecycle
+
+A typical automated snapshot strategy can follow this process:
+
+1. **Create** — Generate an EBS snapshot according to a defined schedule.
+2. **Retain** — Keep the snapshot for the required retention period.
+3. **Manage** — Monitor backups and associated storage costs.
+4. **Delete** — Automatically remove snapshots that are no longer required.
+
+> **Amazon DLM = Automate the EBS snapshot lifecycle.**
+
+---
+
+## Key Concepts
+
+| Concept | Explanation |
+|---|---|
+| **EBS Snapshot** | Point-in-time backup of an EBS volume |
+| **Incremental** | Subsequent snapshots store only changed blocks |
+| **Data Recovery** | Snapshots can be used to restore data |
+| **Data Migration** | Snapshots can assist with moving data between environments |
+| **Volume Creation** | Snapshots can be used to create new EBS volumes |
+| **Amazon S3** | Provides the underlying storage for EBS snapshots |
+| **Amazon DLM** | Automates snapshot creation, retention, and deletion |
+| **Customer Responsibility** | The customer manages the snapshot and backup strategy |
+
+---
+
+## Key Takeaway
+
+> **EBS Snapshots provide point-in-time, incremental backups of EBS volumes and can be used for data protection, recovery, migration, cloning, and storage management.**
+
+**EBS Snapshot → Backup**
+
+**Incremental → Changed blocks**
+
+**Amazon DLM → Automated lifecycle management**
