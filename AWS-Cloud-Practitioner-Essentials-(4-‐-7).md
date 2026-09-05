@@ -328,4 +328,161 @@ EC2 Instance
 
 **Network ACL → Subnet → Stateless → Allow + Deny**
 
+## Global Networking
+
+### Edge networking services
+
+Secure and speedy networking for user-facing application data
+
+Edge networking is the process of bringing information storage and computing abilities closer to the devices that produce that information and the users who consume it. Edge computing is important because organizations often need lower latency access to their data and content. By performing tasks or caching data locally or closer to users, organizations can deliver faster, more responsive experiences while maintaining better control over their infrastructure. There are also many different services that are hosted on the edge, like the DNS service, Amazon Route 53.
+
+## Amazon Route 53
+
+**Amazon Route 53** is a highly available and scalable **Domain Name System (DNS) web service** that helps route users to applications and resources.
+
+Route 53 translates **domain names into the appropriate IP addresses or AWS resources**, allowing users to reach applications without needing to remember IP addresses.
+
+### What Route 53 Does
+
+Route 53 can:
+
+- Route user requests to AWS resources such as **Amazon EC2** instances and **load balancers**.
+- Route traffic to resources hosted **outside of AWS**.
+- Manage **DNS records** for domain names.
+- Register and manage domain names.
+- Provide highly available and scalable DNS resolution.
+
+## Amazon CloudFront
+
+**Amazon CloudFront** is a **Content Delivery Network (CDN)** service that delivers websites, applications, videos, images, and other content to users with **low latency, high performance, and reliability**.
+
+CloudFront uses a worldwide network of **Edge Locations** to store cached copies of frequently requested content closer to users. This reduces the distance that data needs to travel and can significantly improve loading times.
+
+### How CloudFront Works
+
+When a user requests content, CloudFront checks whether the requested content is already available at a nearby edge location.
+
+- If the content is **cached**, CloudFront delivers it directly from the edge location.
+- If the content is **not cached**, CloudFront retrieves it from the original **origin**, stores a copy at the edge location, and delivers it to the user.
+
+The origin can be an AWS service or infrastructure outside AWS.
+
+### Key Benefits
+
+- **Faster content delivery** — Content is served from locations closer to users.
+- **Reduced latency** — Less distance between users and the content they request.
+- **Improved scalability** — CloudFront can handle large numbers of requests.
+- **Reduced load on the origin** — Cached content does not need to be retrieved from the origin for every request.
+- **Improved reliability** — Uses AWS's globally distributed edge network.
+- **Cost optimization** — Caching can reduce the amount of data that needs to be transferred from the origin.
+
+### Common Use Cases
+
+#### Streaming Video
+
+Video platforms can use CloudFront to deliver video content efficiently to users around the world, helping provide smooth playback even when many users access the content simultaneously.
+
+#### E-commerce Websites
+
+Online stores can use CloudFront to deliver product images, web pages, JavaScript, and other content quickly. This is particularly useful during periods of high traffic such as major sales events.
+
+#### Mobile Applications
+
+Mobile applications can use CloudFront to deliver application assets, images, maps, and other content with reduced latency, providing a faster experience for users.
+
+### CloudFront and Edge Locations
+
+CloudFront uses **AWS Edge Locations** to cache and deliver content closer to end users.
+
+The more geographically distributed the edge network is, the more likely users are to access content from a location relatively close to them.
+
+### CloudFront and Route 53
+
+**Amazon Route 53** and **Amazon CloudFront** can work together.
+
+- **Route 53** provides DNS and can route users to the appropriate destination.
+- **CloudFront** delivers content through AWS's global edge network.
+
+### Key Concept
+
+> **Amazon CloudFront is a CDN that uses globally distributed edge locations and caching to deliver content to users faster and more reliably.**
+
+**Memory Aid:**
+
+**CloudFront → CDN → Edge Locations → Cache → Faster Delivery**
+
+![Route and Cloud Front Image](https://skillbuilder.aws/cds/51e472f9-7e3b-43c2-be8b-8bc24e37a68b/assets/M05_L6_CloudFrontand53.png)
+
+## AWS Global Accelerator
+
+**AWS Global Accelerator** is a networking service that uses the **AWS global network** to improve the **availability, performance, and reliability** of applications for users around the world.
+
+Instead of relying entirely on the public internet, Global Accelerator routes application traffic through the highly available AWS global network. It uses intelligent traffic routing to direct users toward healthy and optimal application endpoints.
+
+> **Global Accelerator = Faster, more reliable global application traffic.**
+
+### How Global Accelerator Works
+
+Global Accelerator provides users with static IP addresses that act as a fixed entry point to an application.
+
+When users connect, Global Accelerator determines an appropriate AWS endpoint and routes their traffic through the AWS global network.
+
+Traffic can be directed to application endpoints such as:
+
+- Amazon EC2 instances
+- Elastic Load Balancing load balancers
+- AWS Regions
+- Other supported AWS resources
+
+### Key Benefits
+
+- **Improved performance** — Traffic can enter the AWS network close to the user and travel across AWS's private global network.
+- **Lower latency** — Intelligent routing can help direct traffic through efficient network paths.
+- **High availability** — Traffic can be directed to healthy application endpoints.
+- **Fast failover** — If an endpoint becomes unhealthy, traffic can be redirected to another healthy endpoint.
+- **Global reach** — Helps applications provide a consistent experience to users in different geographic locations.
+- **Static IP addresses** — Provides fixed IP addresses that remain the same even when application endpoints change.
+
+### Global Application Example
+
+#### Online Gaming
+
+A global gaming company can use Global Accelerator to reduce latency and improve responsiveness for players in different regions.
+
+Players in locations such as Tokyo, London, and New York can have their traffic routed through AWS's global network toward an appropriate application endpoint.
+
+This can help provide a more consistent gaming experience.
+
+#### Financial Services
+
+A financial services application can use Global Accelerator to improve the availability and performance of critical applications.
+
+If network conditions or an application endpoint in one location become unavailable, traffic can be redirected to a healthy endpoint.
+
+This helps customers maintain access to services such as:
+
+- Account information
+- Balance enquiries
+- Financial transactions
+- Banking applications
+
+### CloudFront vs Global Accelerator
+
+These services are related but solve different problems:
+
+**CloudFront** is primarily used to **deliver and cache content closer to users**.
+
+**Global Accelerator** is primarily used to **optimize network traffic to applications** through the AWS global network.
+
+> **CloudFront → Content delivery and caching**
+
+> **Global Accelerator → Application traffic and network performance**
+
+### Key Concept
+
+> **AWS Global Accelerator improves global application performance and availability by intelligently routing traffic through the AWS global network and providing fast failover when endpoints become unhealthy.**
+
+**Memory Aid:**
+
+**Global Accelerator → Global Network → Intelligent Routing → Lower Latency → Fast Failover**
 
