@@ -1,4 +1,4 @@
-# AWS Cloud Practitioner Essentials (4 ‐ 7)
+# AWS Cloud Practitioner Essentials (4 ‐ 6)
 
 ## AWS Edge Locations, Infrastructure as Code & CloudFormation
 
@@ -904,7 +904,7 @@ Effective snapshot management is important because creating backups alone does n
 
 ## Benefits of EBS Snapshots
 
-## Data Protection and Recovery
+### Data Protection and Recovery
 
 EBS snapshots provide **point-in-time backups** that can be used to recover data following events such as:
 
@@ -917,7 +917,7 @@ This provides an important recovery mechanism for data stored on EBS volumes.
 
 ---
 
-## Operational Flexibility
+### Operational Flexibility
 
 EBS snapshots provide flexibility for a number of storage and infrastructure operations.
 
@@ -933,7 +933,7 @@ Snapshots therefore provide more than just a backup mechanism; they can also hel
 
 ---
 
-## Cost Effectiveness
+### Cost Effectiveness
 
 EBS snapshots use **incremental backups**.
 
@@ -965,7 +965,7 @@ Amazon DLM is particularly useful for **large-scale environments**, where manual
 
 ---
 
-## EBS Snapshot Lifecycle
+### EBS Snapshot Lifecycle
 
 A typical automated snapshot strategy can follow this process:
 
@@ -978,7 +978,7 @@ A typical automated snapshot strategy can follow this process:
 
 ---
 
-## Key Concepts
+### Key Concepts
 
 | Concept | Explanation |
 |---|---|
@@ -993,7 +993,7 @@ A typical automated snapshot strategy can follow this process:
 
 ---
 
-## Key Takeaway
+### Key Takeaway
 
 > **EBS Snapshots provide point-in-time, incremental backups of EBS volumes and can be used for data protection, recovery, migration, cloning, and storage management.**
 
@@ -1002,3 +1002,603 @@ A typical automated snapshot strategy can follow this process:
 **Incremental → Changed blocks**
 
 **Amazon DLM → Automated lifecycle management**
+
+## Amazon Simple Storage Service (S3)
+
+### Introduction
+
+Amazon Simple Storage Service (**Amazon S3**) is a fully managed **object storage service** used to store and retrieve virtually any amount of data.
+
+S3 is designed for **high durability and availability**, with a durability target of **99.999999999% (11 nines)**. It provides features such as:
+
+- Versioning
+- Lifecycle management
+- Multiple storage classes
+- Security and access controls
+- Encryption
+- Integration with other AWS services
+
+S3 can be used for simple file backups as well as large-scale solutions such as **data lakes, application storage, archiving, and content delivery**.
+
+---
+
+### S3 Objects
+
+An **object** is the basic unit of storage in Amazon S3.
+
+When you upload a file to S3, AWS stores it as an **object**. Objects are stored durably across multiple facilities within the AWS Region where the bucket is located.
+
+An S3 object generally consists of:
+
+- **Data** – the actual file or information being stored
+- **Metadata** – information describing the object
+- **Key** – the unique identifier used to identify the object within its bucket
+
+Objects can contain almost any type of data, including:
+
+- Images
+- Videos
+- Documents
+- Backups
+- Application data
+- Logs
+
+Objects can range in size from a few bytes to several terabytes.
+
+### Object Key
+
+Every object has a unique **key** within its bucket.
+
+The key can be thought of as the object's **file name or path**.
+
+Objects can also have additional properties, including:
+
+- Version ID
+- Access control information
+- User-defined metadata
+
+### Key Point
+
+> **S3 stores data as objects, not as traditional files or blocks.**
+
+---
+
+### S3 Buckets
+
+A **bucket** is the container used to store objects in Amazon S3.
+
+Think of the relationship as:
+
+**Bucket → Objects → Data**
+
+For example:
+
+```
+my-company-data
+│
+├── sales/
+│   ├── january.csv
+│   └── february.csv
+│
+├── images/
+│   ├── product1.jpg
+│   └── product2.jpg
+│
+└── backups/
+    └── database-backup.zip
+```
+
+# Amazon S3 Storage Classes and S3 Lifecycle
+
+## Introduction
+
+Amazon S3 provides several **storage classes**, each designed for different combinations of:
+
+- Data access frequency
+- Performance requirements
+- Availability and resiliency
+- Retrieval requirements
+- Storage costs
+- Data residency requirements
+- Archival and long-term retention needs
+
+Choosing the appropriate storage class allows you to balance **performance, availability, and cost** based on how your data is actually used.
+
+---
+
+# Amazon S3 Storage Classes
+
+## 1. S3 Standard
+
+**S3 Standard** is the general-purpose S3 storage class.
+
+It is suitable for data that is accessed frequently and requires high performance.
+
+### Common use cases
+
+- Cloud applications
+- Dynamic websites
+- Content distribution
+- Mobile applications
+- Gaming applications
+- Big data analytics
+
+When you upload an object without selecting a storage class, **S3 Standard is used by default**.
+
+### Remember
+
+> **S3 Standard = General-purpose, frequently accessed data**
+
+---
+
+## 2. S3 Intelligent-Tiering
+
+**S3 Intelligent-Tiering** is designed for data where access patterns are **unknown, unpredictable, or constantly changing**.
+
+S3 monitors how objects are accessed and automatically moves them between storage tiers to help reduce storage costs.
+
+The tiers include:
+
+- **Frequent Access**
+- **Infrequent Access**
+- **Archive Instant Access**
+
+### Best use case
+
+Use Intelligent-Tiering when you don't know exactly how often your data will be accessed or when its access frequency changes over time.
+
+### Remember
+
+> **Intelligent-Tiering = AWS automatically optimizes the storage tier based on access patterns.**
+
+---
+
+## 3. S3 Standard-Infrequent Access (Standard-IA)
+
+**S3 Standard-IA** is designed for data that is accessed less frequently but still needs **rapid access when required**.
+
+It provides:
+
+- High durability
+- High throughput
+- Low latency
+- Lower storage cost than S3 Standard
+- A retrieval fee when data is accessed
+
+### Common use cases
+
+- Long-term backups
+- Disaster recovery data
+- Other data that is rarely accessed but must remain quickly available
+
+### Remember
+
+> **Standard-IA = Infrequently accessed + fast retrieval**
+
+---
+
+## 4. S3 One Zone-Infrequent Access (One Zone-IA)
+
+**S3 One Zone-IA** stores data in **a single Availability Zone**.
+
+Because it does not provide the same multi-AZ storage model as Standard-IA, it can be less expensive.
+
+It is appropriate when the data:
+
+- Is accessed infrequently
+- Does not require high availability
+- Can be recreated or has another copy elsewhere
+
+### Common use cases
+
+- Secondary backups
+- Easily recreatable data
+- Infrequently accessed data where multi-AZ resiliency is not required
+
+### Remember
+
+> **One Zone-IA = Infrequent access + lower cost + single AZ**
+
+---
+
+## 5. S3 Express One Zone
+
+**S3 Express One Zone** stores data in a **single Availability Zone** and is designed for applications that require extremely fast access to frequently used data.
+
+It provides consistent **single-digit millisecond access** for latency-sensitive workloads.
+
+Compared with S3 Standard, it can provide:
+
+- Up to **10x faster data access**
+- Up to **80% lower request costs**
+
+### Best use cases
+
+- Frequently accessed data
+- Latency-sensitive applications
+- Workloads requiring very fast object access
+
+### Remember
+
+> **S3 Express One Zone = Very high performance + single AZ**
+
+---
+
+## S3 Glacier Storage Classes
+
+S3 Glacier storage classes are designed primarily for **archiving and long-term data retention**.
+
+---
+
+## 6. S3 Glacier Instant Retrieval
+
+**S3 Glacier Instant Retrieval** is intended for data that is **rarely accessed** but still needs **millisecond retrieval** when required.
+
+It can provide significant storage savings compared with S3 Standard-IA while maintaining similar latency and throughput performance.
+
+### Best use cases
+
+- Rarely accessed archives
+- Data that must remain immediately retrievable
+- Long-term storage where occasional instant access is required
+
+### Remember
+
+> **Glacier Instant Retrieval = Archive data + millisecond retrieval**
+
+---
+
+## 7. S3 Glacier Flexible Retrieval
+
+**S3 Glacier Flexible Retrieval** provides low-cost storage for archived data that might only be accessed **once or twice per year**.
+
+Data can be retrieved using different retrieval options.
+
+### Retrieval times
+
+- **Expedited retrieval:** as little as **1–5 minutes**
+- **Bulk retrieval:** approximately **5–12 hours**
+
+Bulk retrievals can be performed at no additional retrieval cost.
+
+### Common use cases
+
+- Backup
+- Disaster recovery
+- Offsite data storage
+- Archives that occasionally need to be retrieved within minutes
+
+### Remember
+
+> **Glacier Flexible Retrieval = Very infrequent access + flexible retrieval times**
+
+---
+
+## 8. S3 Glacier Deep Archive
+
+**S3 Glacier Deep Archive** is the **lowest-cost S3 storage class**.
+
+It is designed for data that must be retained for very long periods but is rarely accessed.
+
+Data may typically be accessed **once or twice per year**, with a default retrieval time of approximately **12 hours**.
+
+It is particularly useful for organizations that need to retain data for **7–10 years or longer**.
+
+### Common use cases
+
+- Regulatory compliance
+- Long-term data retention
+- Digital preservation
+- Financial records
+- Healthcare records
+- Public-sector archives
+
+### Remember
+
+> **Glacier Deep Archive = Lowest cost + very long-term retention + slow retrieval**
+
+---
+
+## 9. Amazon S3 on Outposts
+
+**Amazon S3 on Outposts** provides S3 object storage within an organization's **on-premises AWS Outposts environment**.
+
+It uses S3 APIs and features while keeping the data close to applications running on-premises.
+
+### Best use cases
+
+- Local data residency requirements
+- Applications that need data to remain on-premises
+- Workloads where low latency to local applications is important
+
+### Remember
+
+> **S3 on Outposts = S3 object storage in your on-premises Outposts environment**
+
+---
+
+## S3 Storage Class Mental Model
+
+A useful way to think about the storage classes is:
+
+```
+Frequently accessed
+        │
+        ▼
+S3 Standard
+        │
+        ├── Unknown/changing access
+        │       ↓
+        │   Intelligent-Tiering
+        │
+        ├── Infrequent but fast access
+        │       ↓
+        │   Standard-IA
+        │
+        ├── Infrequent + single AZ
+        │       ↓
+        │   One Zone-IA
+        │
+        └── Very fast, latency-sensitive
+                ↓
+            Express One Zone
+
+
+Rarely accessed / Archived
+        │
+        ├── Millisecond retrieval
+        │       ↓
+        │   Glacier Instant Retrieval
+        │
+        ├── Retrieval in minutes/hours
+        │       ↓
+        │   Glacier Flexible Retrieval
+        │
+        └── Long-term archive
+                ↓
+            Glacier Deep Archive
+
+```
+## Amazon Elastic File System (Amazon EFS)
+
+## Introduction
+
+**Amazon Elastic File System (EFS)** is a fully managed, scalable **file storage service** that can be used with AWS services and on-premises resources.
+
+EFS uses the **Linux Network File System (NFS) protocol** and automatically adjusts its storage capacity as files are added or removed.
+
+It can scale to **petabytes of data** without requiring you to manually provision storage or interrupt applications.
+
+One of the most important characteristics of EFS is that **multiple EC2 instances can access the same file system at the same time**.
+
+### Key Concept
+
+> **EFS = Managed, scalable shared file storage for Linux workloads.**
+
+---
+
+## Amazon EFS Benefits
+
+## 1. Multi-AZ Redundancy
+
+Amazon EFS can automatically replicate data across **multiple Availability Zones within an AWS Region**.
+
+This provides:
+
+- High availability
+- Built-in redundancy
+- Protection against an Availability Zone failure
+- Continuous access to the file system
+
+### Remember
+
+> **EFS Standard = Multi-AZ file storage and high availability**
+
+---
+
+## 2. Shared Access
+
+EFS allows **multiple EC2 instances to connect to and use the same file system simultaneously**.
+
+It supports thousands of concurrent NFS connections.
+
+This makes EFS particularly useful for:
+
+- Distributed applications
+- Shared application data
+- Collaborative workloads
+- Applications running across multiple EC2 instances
+
+### Example
+
+```
+             Amazon EFS
+                 │
+       ┌─────────┼─────────┐
+       │         │         │
+       ▼         ▼         ▼
+    EC2 #1     EC2 #2     EC2 #3
+       │         │         │
+       └──── Shared Files ─┘
+```
+
+## Amazon FSx
+
+### Introduction
+
+**Amazon FSx** is a fully managed AWS service for launching, running, and scaling **high-performance file systems** in the cloud.
+
+Unlike Amazon EFS, which primarily uses the **NFS protocol**, Amazon FSx supports several different file-system technologies and protocols.
+
+Amazon FSx supports:
+
+- **Windows File Server**
+- **NetApp ONTAP**
+- **OpenZFS**
+- **Lustre**
+
+AWS manages much of the underlying infrastructure, including:
+
+- Hardware provisioning
+- Patching
+- Backups
+- Scaling and infrastructure management
+
+This makes FSx useful when an application requires the features, compatibility, or performance of a particular file system without requiring you to manage the underlying infrastructure yourself.
+
+### Key Concept
+
+> **FSx = Fully managed, high-performance file systems for different workloads and file-system technologies.**
+
+---
+
+# Amazon FSx Benefits
+
+## 1. File System Integration
+
+FSx supports **industry-standard file-system protocols and technologies**.
+
+This allows organizations to integrate existing:
+
+- Applications
+- Workflows
+- Development tools
+- File-based workloads
+
+without necessarily having to redesign them for AWS.
+
+---
+
+## 2. Managed Infrastructure
+
+Amazon FSx is a **fully managed service**.
+
+AWS handles much of the infrastructure management, reducing the operational work required to run traditional file systems.
+
+This includes activities such as:
+
+- Hardware provisioning
+- Patching
+- Backups
+- Infrastructure management
+
+### Remember
+
+> **FSx = AWS manages the underlying file-system infrastructure.**
+
+---
+
+## 3. Scalable Storage
+
+Amazon FSx can dynamically adjust resources to accommodate changing workload requirements.
+
+This reduces the need for:
+
+- Complex capacity planning
+- Manual infrastructure management
+- Constant hardware provisioning
+
+### Key Point
+
+> **FSx can scale with workload requirements.**
+
+---
+
+## 4. Cost Effective
+
+FSx provides pricing and storage-management capabilities designed to help control costs.
+
+Automated tiering can move **infrequently accessed data to lower-cost storage tiers**.
+
+This means organizations can optimize costs by keeping frequently accessed data on appropriate high-performance storage while moving less frequently used data to cheaper tiers.
+
+### Remember
+
+> **FSx = Managed performance + automated cost optimization**
+
+---
+
+## Amazon FSx File Systems
+
+Amazon FSx provides four main file-system options.
+
+```text
+                    Amazon FSx
+                        │
+        ┌───────────────┼────────────────┐
+        │               │                │
+        ▼               ▼                ▼
+ Windows File       NetApp ONTAP      OpenZFS
+ Server                                  │
+        │               │                │
+        └───────────────┼────────────────┘
+                        ▼
+                     Lustre
+```
+## AWS Storage Gateway
+
+## Introduction
+
+**AWS Storage Gateway** is a **hybrid cloud storage service** that connects on-premises environments with AWS Cloud storage.
+
+It allows organizations to extend their existing local storage environment into AWS while maintaining **low-latency access to frequently used data**.
+
+Storage Gateway is particularly useful when an organization wants to continue using existing on-premises applications and storage workflows while taking advantage of AWS Cloud storage.
+
+### Common Hybrid Cloud Use Cases
+
+- Moving backups to the cloud
+- Using on-premises file shares backed by cloud storage
+- Providing on-premises applications with low-latency access to data stored in AWS
+- Archiving data in the cloud
+- Supporting disaster recovery
+
+### Key Concept
+
+> **Storage Gateway = Bridge between on-premises storage and AWS Cloud storage.**
+
+---
+
+## Benefits of AWS Storage Gateway
+
+## 1. Seamless Integration
+
+Storage Gateway connects on-premises applications and existing workflows with AWS Cloud storage.
+
+This allows organizations to adopt cloud storage while minimizing changes to their existing applications and processes.
+
+---
+
+## 2. Improved Data Management
+
+Storage Gateway provides centralized management for hybrid storage environments.
+
+It can help organizations improve:
+
+- Data accessibility
+- Storage management
+- Security
+- Compliance
+
+---
+
+## 3. Local Caching
+
+Storage Gateway can maintain frequently accessed data locally.
+
+This provides **low-latency access** to commonly used information while less frequently accessed data can remain in AWS Cloud storage.
+
+### Mental Model
+
+```
+Frequently used data
+        ↓
+ Local cache
+        ↓
+ Fast local access
+
+Less frequently used data
+        ↓
+ AWS Cloud storage
+
+```
