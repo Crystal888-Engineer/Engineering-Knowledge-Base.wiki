@@ -1602,3 +1602,45 @@ Less frequently used data
  AWS Cloud storage
 
 ```
+---
+
+## AWS Elastic Disaster Recovery
+
+## Introduction
+
+**AWS Elastic Disaster Recovery (AWS DRS)** is a disaster recovery service that continuously replicates critical workloads to AWS.
+
+It uses **block-level data replication** to copy server data to AWS, allowing workloads to be recovered quickly when a disruption occurs.
+
+Elastic Disaster Recovery supports both:
+
+- Physical servers
+- Virtual servers
+
+It is particularly useful for organizations where **system availability and rapid recovery are critical**.
+
+### Key Concept
+
+> **Elastic Disaster Recovery = Continuously replicate workloads to AWS so they can be rapidly recovered after a disruption.**
+
+---
+
+## How Elastic Disaster Recovery Works
+
+At a high level:
+
+```
+Production Server
+       │
+       │ Continuous
+       │ block-level replication
+       ▼
+      AWS
+       │
+       │ Disaster / outage
+       ▼
+Recovery Instances
+       │
+       ▼
+Workload Restored
+```
