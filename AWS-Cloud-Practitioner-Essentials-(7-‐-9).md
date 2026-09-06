@@ -23,7 +23,7 @@ This makes it easier to migrate existing relational databases to AWS without com
 
 ---
 
-# Amazon Relational Database Service (Amazon RDS)
+## Amazon Relational Database Service (Amazon RDS)
 
 **Amazon Relational Database Service (Amazon RDS)** is a managed relational database service.
 
@@ -43,7 +43,7 @@ RDS provides different **DB instance classes** that can be selected based on wor
 
 ---
 
-# RDS Backup and Resilience
+## RDS Backup and Resilience
 
 Amazon RDS provides several options for protecting databases and improving availability.
 
