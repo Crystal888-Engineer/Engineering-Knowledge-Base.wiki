@@ -1,7 +1,7 @@
 # AWS Cloud Practitioner Essentials (7 ‐ 9)
 
 ***
-# Relational Database Services
+## Relational Database Services
 
 ## Introduction
 
@@ -93,7 +93,7 @@ An RDS DB snapshot is a backup of the database instance that can be useful for:
 
 ---
 
-# RDS Scaling
+## RDS Scaling
 
 Amazon RDS can scale resources to accommodate changing workloads.
 
@@ -422,3 +422,86 @@ Replica Node
 New Primary Node
 ```
 ---
+
+## Additional Database Services
+
+### Amazon DocumentDB
+
+**Amazon DocumentDB (with MongoDB compatibility)** is a fully managed database service designed for working with **semi-structured data**.
+
+Semi-structured data is information that does not follow a strict relational structure, such as the fixed rows and columns commonly used in relational databases.
+
+Amazon DocumentDB is **MongoDB-compatible** and is designed to work with **JSON-like documents** that can use flexible or dynamic schemas.
+
+This makes DocumentDB well suited to applications where:
+
+- Data structures change frequently
+- Applications work with document-oriented data
+- Developers need to iterate quickly without depending on rigid predefined schemas
+- JSON data needs to be stored, queried, and indexed
+
+Amazon DocumentDB provides these capabilities while also offering managed AWS features such as:
+
+- Automatic storage scaling
+- Continuous backups
+- Enterprise-grade security
+
+### Use Cases
+
+Common use cases for Amazon DocumentDB include:
+
+- **Content management systems**
+- **Catalog and inventory management**
+- **User profile and personalization systems**
+
+### Benefits
+
+#### MongoDB Compatibility
+
+Amazon DocumentDB is designed to be compatible with **MongoDB workloads** and supports MongoDB:
+
+- APIs
+- Drivers
+- Tools
+
+This allows organizations to make use of existing MongoDB knowledge and application development skills.
+
+Existing MongoDB applications can also be migrated to Amazon DocumentDB with **minimal changes to application code**.
+
+> **Exam memory:** MongoDB workload → Think **Amazon DocumentDB**
+
+---
+
+#### Performance and Scalability
+
+Amazon DocumentDB automatically scales its storage capacity according to application requirements.
+
+Storage can scale up to **64 TB**, increasing in **10 GB increments**.
+
+The service can handle **millions of requests per second** while maintaining consistent performance.
+
+Compute resources can also be scaled up or down when application requirements change.
+
+This allows DocumentDB to accommodate workloads that grow over time without requiring manual management of the underlying storage infrastructure.
+
+> **Exam memory:** DocumentDB = automatic storage scaling + scalable compute
+
+---
+
+#### Increased Read Throughput
+
+Amazon DocumentDB can improve read performance for applications that handle high volumes of read requests.
+
+You can create up to **15 replica instances** that share the same underlying storage.
+
+```
+                    DocumentDB
+                        |
+              Shared Underlying Storage
+                        |
+          +-------------+-------------+
+          |             |             |
+       Primary       Replica       Replica
+                       ...
+                  Up to 15 Replicas
+```
