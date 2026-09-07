@@ -542,3 +542,843 @@ The trained model can then be applied to **new, previously unseen data** to make
 
 ### Machine Learning Process
 
+The AWS AI/ML stack is composed of the following three tiers of solutions:
+
+* AI services - pre-built models that are already trained to perform specific functions
+* ML services - a more customized approach with Amazon SageMaker AI where you build, train, and deploy your own ML models with fully managed infrastructure
+* ML frameworks and infrastructure - a completely custom approach to building models using purpose-built chips that integrate with popular ML frameworks
+
+## AWS AI/ML Solutions
+
+AWS provides AI and machine learning solutions at different levels of customization.
+
+The three main tiers are:
+
+1. **Tier 1 — Pre-built AWS AI services**
+2. **Tier 2 — Machine Learning services**
+3. **Tier 3 — ML frameworks and infrastructure**
+
+The higher the tier, the more control and customization you have over the machine learning solution.
+
+---
+
+## Tier 1: Pre-built AWS AI Services
+
+The **AWS AI services tier** provides pre-built machine learning models that have already been trained to perform specific functions.
+
+These are **ready-to-use, fully managed services**, allowing organizations to solve common business problems quickly without having to build and train their own ML models.
+
+The main groups of AWS AI services covered in this tier are:
+
+- **Language services**
+- **Computer vision and search services**
+- **Conversational AI and personalization services**
+
+---
+
+## Language Services
+
+AWS language services are designed for situations where applications need to **understand text or speech and transform that information into useful results**.
+
+### Amazon Comprehend
+
+**Amazon Comprehend** uses **Natural Language Processing (NLP)** to analyze documents and extract useful insights.
+
+It can identify information such as:
+
+- Key phrases
+- Language
+- Sentiment
+- Other common elements within documents
+
+#### Use Cases
+
+- Content classification
+- Customer sentiment analysis
+- Compliance monitoring
+
+> **Exam Memory:**  
+> **Comprehend = Understand and analyze text**
+
+---
+
+### Amazon Polly
+
+**Amazon Polly** converts written **text into lifelike speech**.
+
+It supports:
+
+- Multiple languages
+- Different voices and genders
+- A variety of accents
+
+#### Use Cases
+
+- Virtual assistants
+- E-learning applications
+- Accessibility solutions for visually impaired users
+
+> **Exam Memory:**  
+> **Polly = Text → Speech**
+
+---
+
+### Amazon Transcribe
+
+**Amazon Transcribe** converts **spoken audio into text**.
+
+It supports multiple languages and provides features including:
+
+- Speaker identification
+- Custom vocabulary
+- Real-time transcription
+
+#### Use Cases
+
+- Customer call transcription
+- Automated subtitling
+- Metadata generation for media content
+
+> **Exam Memory:**  
+> **Transcribe = Speech → Text**
+
+---
+
+### Amazon Translate
+
+**Amazon Translate** is a machine translation service for converting text from one language to another.
+
+It supports:
+
+- Real-time translation
+- Batch translation
+- Multiple languages
+
+This makes it useful for applications and organizations that need to communicate with users around the world.
+
+#### Use Cases
+
+- Document translation
+- Multi-language application integration
+- Global communication
+
+> **Exam Memory:**  
+> **Translate = Text → Another Language**
+
+---
+
+## Computer Vision and Search Services
+
+These AWS AI services help applications **understand and search different types of content**, including:
+
+- Documents
+- Images
+- Videos
+- Enterprise information
+
+They can be used to extract information, answer questions, identify objects, and search large collections of content.
+
+---
+
+## Amazon Kendra
+
+**Amazon Kendra** is an intelligent enterprise search service that uses **Natural Language Processing (NLP)** to find answers within large collections of enterprise content.
+
+Rather than simply matching keywords, Kendra understands the **context and meaning of a query**.
+
+This allows it to provide more relevant answers instead of simply returning a list of documents containing matching keywords.
+
+#### Use Cases
+
+- Intelligent enterprise search
+- Chatbots
+- Search integration within applications
+
+> **Exam Memory:**  
+> **Kendra = Intelligent enterprise search**
+
+---
+
+## Amazon Rekognition
+
+**Amazon Rekognition** is a computer vision and video analysis service.
+
+It can analyze images and videos to identify:
+
+- Objects
+- People
+- Text
+- Scenes
+- Activities
+
+Rekognition can analyze content stored in services such as **Amazon S3**.
+
+#### Use Cases
+
+- Content moderation
+- Identity verification
+- Media analysis
+- Home automation experiences
+
+> **Exam Memory:**  
+> **Rekognition = Analyze images and videos**
+
+---
+
+## Amazon Textract
+
+**Amazon Textract** automatically detects and extracts information from documents.
+
+It can recognize:
+
+- Typed text
+- Handwritten text
+- Forms
+- Tables
+
+This allows information contained within documents to be extracted and processed by applications.
+
+#### Use Cases
+
+- Financial document processing
+- Healthcare form processing
+- Government document processing
+- Automated extraction of text from forms and tables
+
+> **Exam Memory:**  
+> **Textract = Extract text and structured information from documents**
+
+---
+
+## Conversational AI and Personalization Services
+
+These services allow applications to interact with users using **text and voice conversations**.
+
+They can also use customer data and historical information to provide **personalized recommendations**.
+
+The two services covered here are:
+
+- **Amazon Lex**
+- **Amazon Personalize**
+
+---
+
+### Amazon Lex
+
+**Amazon Lex** allows developers to add **voice and text conversational interfaces** to applications.
+
+It uses technologies including:
+
+- **Natural Language Understanding (NLU)**
+- **Automatic Speech Recognition (ASR)**
+
+These capabilities allow applications to understand user input and create more natural conversational experiences.
+
+#### Use Cases
+
+- Virtual assistants
+- Natural-language FAQ search
+- Automated application bots
+- Voice and text-based conversational interfaces
+
+> **Exam Memory:**  
+> **Lex = Build conversational interfaces**
+
+---
+
+### Amazon Personalize
+
+**Amazon Personalize** uses **historical data** to create intelligent applications that provide personalized recommendations to customers.
+
+The service can analyze user behavior and historical information to help generate recommendations tailored to individual users.
+
+#### Use Cases
+
+- Personalized streaming recommendations
+- Personalized product recommendations
+- Trending recommendations
+
+> **Exam Memory:**  
+> **Personalize = Customer data → Personalized recommendations**
+
+---
+
+## Tier 2: Machine Learning Services
+
+The **ML services tier** provides a more customized approach for organizations that need greater control over their machine learning solutions but **do not want to manage the underlying infrastructure themselves**.
+
+A key AWS service in this tier is:
+
+- **Amazon SageMaker AI**
+
+---
+
+### Amazon SageMaker AI
+
+**Amazon SageMaker AI** is a fully managed machine learning service that allows you to:
+
+- Build ML models
+- Train ML models
+- Deploy ML models
+
+without having to manage the underlying infrastructure yourself.
+
+SageMaker AI provides an integrated development environment (**IDE**) that gives ML teams simplified access control and greater visibility into their machine learning projects.
+
+Within the environment, you can:
+
+- Track model training experiments
+- Visualize data
+- Debug ML workflows
+- Monitor workflows
+- Manage ML development activities
+
+SageMaker AI also provides access to **hundreds of pre-trained models** that can be deployed in a few steps.
+
+---
+
+## Key Benefits of SageMaker AI
+
+## #Choice of ML Tools
+
+SageMaker AI provides different tools for different types of users.
+
+For example:
+
+- **Data scientists** can work within the integrated development environment.
+- **Business analysts** can use a no-code interface.
+
+This flexibility allows different teams to participate in machine learning development without requiring everyone to have the same technical skill set.
+
+### Key Benefit
+
+> **Different users can use different ML tools according to their skills and requirements.**
+
+---
+
+### Fully Managed Infrastructure
+
+SageMaker AI provides the underlying infrastructure required for machine learning workloads.
+
+This allows teams to focus on **developing and improving ML models** instead of managing infrastructure.
+
+SageMaker AI provides high-performance and cost-effective infrastructure for machine learning workloads.
+
+### Key Benefit
+
+> **SageMaker AI = Focus on ML development while AWS manages the infrastructure.**
+
+---
+
+### Repeatable ML Workflows
+
+SageMaker AI can help organizations automate and standardize their **MLOps practices and governance**.
+
+This allows enterprises to create repeatable machine learning workflows across the organization.
+
+Standardized workflows can improve:
+
+- Transparency
+- Governance
+- Auditability
+- Consistency
+- Operational efficiency
+
+### Key Benefit
+
+> **Repeatable ML workflows = Standardized MLOps + governance + auditability**
+
+---
+
+## Tier 3: ML Frameworks and Infrastructure
+
+Some organizations have highly specialized machine learning requirements and need **complete control over the ML development and training process**.
+
+For these situations, organizations can combine:
+
+- In-house ML expertise
+- Machine learning frameworks
+- AWS infrastructure
+
+to build their own customized machine learning solutions.
+
+This tier provides the **highest level of control and flexibility**, but it also requires more technical expertise and management.
+
+---
+
+### ML Frameworks
+
+An **ML framework** is a software library or tool that provides experienced machine learning practitioners with **pre-built and optimized components** for developing machine learning models.
+
+AWS supports machine learning frameworks such as:
+
+- **PyTorch**
+- **Apache MXNet**
+- **TensorFlow**
+
+These frameworks give ML practitioners greater control over how models are developed and trained.
+
+### Key Concept
+
+> **ML frameworks = Tools and libraries for building custom machine learning models**
+
+---
+
+## AWS ML Infrastructure
+
+AWS provides infrastructure that can support custom and advanced machine learning workloads.
+
+Examples include:
+
+- **Amazon EC2 ML-optimized instances**
+- **Amazon EMR**
+- **Amazon ECS**
+
+These services provide the **performance, flexibility, and infrastructure control** needed for specialized ML workloads.
+
+Organizations can combine this infrastructure with ML frameworks and their own expertise to create highly customized ML solutions.
+
+---
+
+### AWS AI/ML Tier Comparison
+
+| Tier | Solution | Level of Control | Infrastructure Management |
+|---|---|---|---|
+| **Tier 1** | Pre-built AI Services | Low | AWS managed |
+| **Tier 2** | SageMaker AI / ML Services | Medium | AWS managed |
+| **Tier 3** | ML Frameworks + AWS Infrastructure | High | Customer manages more |
+
+---
+
+### AWS AI/ML Mental Model
+
+```
+                    AWS AI/ML
+                        |
+        +---------------+---------------+
+        |               |               |
+      Tier 1          Tier 2          Tier 3
+        |               |               |
+   Pre-built AI      ML Services    Frameworks +
+    Services         SageMaker AI   Infrastructure
+        |               |               |
+   Use existing      Build/train/   Build highly
+   AI capabilities   deploy models  customized ML
+        |               |               |
+     Least           More control     Most control
+     control
+```
+---
+
+# Introduction to Generative AI on AWS
+
+## Deep Learning
+
+**Deep Learning (DL)** is a subset of **Machine Learning (ML)** where models are trained using layers of artificial neurons that are inspired by the way the human brain processes information.
+
+Each layer within a neural network processes and summarizes information before passing it to the next layer. This process continues through the network until the final model is produced.
+
+---
+
+## Generative AI
+
+**Generative AI** is a type of deep learning that is powered by extremely large machine learning models called **Foundation Models (FMs)**.
+
+Foundation Models are **pre-trained using vast collections of data**.
+
+Traditional machine learning models are generally trained to perform a specific task. In contrast, Foundation Models can be adapted and used to perform **multiple different tasks**.
+
+### Large Language Models
+
+**Large Language Models (LLMs)** are a popular type of Foundation Model that are trained to work with **human language**.
+
+Foundation Models are not limited to language-based applications. They can also be used to generate different types of content, including:
+
+- **Videos**
+- **Images**
+- **Music**
+- **Text**
+- Other types of content
+
+---
+
+## Generative AI on AWS
+
+AWS provides several solutions for building and working with generative AI applications.
+
+The main AWS generative AI solutions covered here are:
+
+- **Amazon SageMaker JumpStart**
+- **Amazon Bedrock**
+- **Amazon Q**
+
+### Amazon SageMaker JumpStart
+
+**Amazon SageMaker JumpStart** is an **ML hub** that provides access to Foundation Models and pre-built machine learning solutions.
+
+These models and solutions can be deployed with just a few clicks, making it easier to quickly begin working with existing ML capabilities.
+
+### Amazon Bedrock
+
+**Amazon Bedrock** is a **fully managed AWS service** that allows you to adapt and deploy Foundation Models.
+
+It provides access to Foundation Models from:
+
+- **Amazon**
+- Other **leading AI companies**
+
+This allows organizations to work with Foundation Models without having to manage the underlying infrastructure themselves.
+
+### Amazon Q
+
+**Amazon Q** is an **interactive AI assistant** that can be integrated with a company's information repositories.
+
+This allows users to interact with organizational information through an AI-powered assistant.
+
+---
+
+## AWS Generative AI Solutions
+
+| AWS Service | Description |
+|---|---|
+| **Amazon SageMaker JumpStart** | An ML hub containing Foundation Models and pre-built ML solutions that can be deployed with a few clicks. |
+| **Amazon Bedrock** | A fully managed service for adapting and deploying Foundation Models from Amazon and other leading AI companies. |
+| **Amazon Q** | An interactive AI assistant that can be integrated with a company's information repositories. |
+
+---
+
+## Key Concepts
+
+- **Deep Learning (DL)** is a subset of Machine Learning that uses layers of artificial neurons.
+- **Generative AI** is a type of deep learning powered by large Foundation Models.
+- **Foundation Models (FMs)** are pre-trained on vast collections of data and can be adapted for multiple tasks.
+- **Large Language Models (LLMs)** are Foundation Models trained to work with human language.
+- Foundation Models can also generate **images, videos, music, and other content**.
+- **Amazon SageMaker JumpStart** provides Foundation Models and pre-built ML solutions.
+- **Amazon Bedrock** provides a fully managed way to adapt and deploy Foundation Models.
+- **Amazon Q** provides an interactive AI assistant that can work with company information.
+
+---
+
+## Exam Memory
+
+> **Deep Learning → Layers of artificial neurons**
+
+> **Generative AI → Deep Learning + Foundation Models**
+
+> **Foundation Model → Pre-trained on huge amounts of data + adaptable to multiple tasks**
+
+> **LLM → Foundation Model focused on human language**
+
+> **SageMaker JumpStart → ML hub + Foundation Models + pre-built solutions**
+
+> **Amazon Bedrock → Adapt and deploy Foundation Models**
+
+> **Amazon Q → Interactive AI assistant + company information**# Introduction to Generative AI on AWS
+
+## Deep Learning
+
+**Deep Learning (DL)** is a subset of **Machine Learning (ML)** where models are trained using layers of artificial neurons that are inspired by the way the human brain processes information.
+
+Each layer within a neural network processes and summarizes information before passing it to the next layer. This process continues through the network until the final model is produced.
+
+---
+
+## Generative AI
+
+**Generative AI** is a type of deep learning that is powered by extremely large machine learning models called **Foundation Models (FMs)**.
+
+Foundation Models are **pre-trained using vast collections of data**.
+
+Traditional machine learning models are generally trained to perform a specific task. In contrast, Foundation Models can be adapted and used to perform **multiple different tasks**.
+
+### Large Language Models
+
+**Large Language Models (LLMs)** are a popular type of Foundation Model that are trained to work with **human language**.
+
+Foundation Models are not limited to language-based applications. They can also be used to generate different types of content, including:
+
+- **Videos**
+- **Images**
+- **Music**
+- **Text**
+- Other types of content
+
+---
+
+## Generative AI on AWS
+
+AWS provides several solutions for building and working with generative AI applications.
+
+The main AWS generative AI solutions covered here are:
+
+- **Amazon SageMaker JumpStart**
+- **Amazon Bedrock**
+- **Amazon Q**
+
+### Amazon SageMaker JumpStart
+
+**Amazon SageMaker JumpStart** is an **ML hub** that provides access to Foundation Models and pre-built machine learning solutions.
+
+These models and solutions can be deployed with just a few clicks, making it easier to quickly begin working with existing ML capabilities.
+
+### Amazon Bedrock
+
+**Amazon Bedrock** is a **fully managed AWS service** that allows you to adapt and deploy Foundation Models.
+
+It provides access to Foundation Models from:
+
+- **Amazon**
+- Other **leading AI companies**
+
+This allows organizations to work with Foundation Models without having to manage the underlying infrastructure themselves.
+
+### Amazon Q
+
+**Amazon Q** is an **interactive AI assistant** that can be integrated with a company's information repositories.
+
+This allows users to interact with organizational information through an AI-powered assistant.
+
+---
+
+## AWS Generative AI Solutions
+
+| AWS Service | Description |
+|---|---|
+| **Amazon SageMaker JumpStart** | An ML hub containing Foundation Models and pre-built ML solutions that can be deployed with a few clicks. |
+| **Amazon Bedrock** | A fully managed service for adapting and deploying Foundation Models from Amazon and other leading AI companies. |
+| **Amazon Q** | An interactive AI assistant that can be integrated with a company's information repositories. |
+
+---
+
+## Key Concepts
+
+- **Deep Learning (DL)** is a subset of Machine Learning that uses layers of artificial neurons.
+- **Generative AI** is a type of deep learning powered by large Foundation Models.
+- **Foundation Models (FMs)** are pre-trained on vast collections of data and can be adapted for multiple tasks.
+- **Large Language Models (LLMs)** are Foundation Models trained to work with human language.
+- Foundation Models can also generate **images, videos, music, and other content**.
+- **Amazon SageMaker JumpStart** provides Foundation Models and pre-built ML solutions.
+- **Amazon Bedrock** provides a fully managed way to adapt and deploy Foundation Models.
+- **Amazon Q** provides an interactive AI assistant that can work with company information.
+
+---
+
+## Exam Memory
+
+> **Deep Learning → Layers of artificial neurons**
+
+> **Generative AI → Deep Learning + Foundation Models**
+
+> **Foundation Model → Pre-trained on huge amounts of data + adaptable to multiple tasks**
+
+> **LLM → Foundation Model focused on human language**
+
+> **SageMaker JumpStart → ML hub + Foundation Models + pre-built solutions**
+
+> **Amazon Bedrock → Adapt and deploy Foundation Models**
+
+> **Amazon Q → Interactive AI assistant + company information**
+
+# AWS Generative AI Solutions
+
+AWS provides several generative AI solutions that can help organizations build, customize, deploy, and use AI applications.
+
+This includes:
+
+- **Amazon SageMaker JumpStart** — Helps accelerate machine learning model development.
+- **Amazon Bedrock** — Provides access to high-performing Foundation Models (FMs) through a unified API.
+- **Amazon Q** — Connects with existing information repositories to answer questions, generate insights, and create new content.
+
+---
+
+## Amazon SageMaker JumpStart
+
+**Amazon SageMaker JumpStart** is a machine learning hub within **Amazon SageMaker AI** that helps accelerate the process of:
+
+- Building ML models
+- Training ML models
+- Deploying ML models
+
+SageMaker JumpStart provides a library of **pre-built machine learning solutions** covering areas such as:
+
+- Computer vision
+- Natural Language Processing (NLP)
+- Tabular data
+
+These pre-trained models can be **fine-tuned using your own requirements and data** and then deployed with just a few clicks.
+
+### Common Use Cases for SageMaker JumpStart
+
+#### Rapid ML Model Deployments
+
+SageMaker JumpStart allows organizations to quickly deploy **pre-trained models** without requiring extensive machine learning expertise.
+
+#### Custom Fine-Tuned Solutions
+
+Pre-trained **Foundation Models (FMs)** can be fine-tuned using **domain-specific data** so that they are better suited to a particular business requirement.
+
+#### ML Experiments and Prototypes
+
+SageMaker JumpStart can be used to experiment with different models and **compare their performance** before selecting the most appropriate approach.
+
+---
+
+## Amazon Bedrock
+
+**Amazon Bedrock** is a fully managed AWS service designed specifically for working with **large Foundation Models (FMs)** and building **generative AI applications**.
+
+Bedrock provides access to Foundation Models from:
+
+- **Amazon**
+- **Leading AI companies and startups**
+
+Examples include models such as **Claude** and **Stable Diffusion**.
+
+These models can be accessed through a **single, unified API**.
+
+With Amazon Bedrock, you can:
+
+- Experiment with Foundation Models
+- Fine-tune models using your own data
+- Integrate Foundation Models into AWS applications
+- Build generative AI applications
+
+### Common Use Cases for Amazon Bedrock
+
+#### Enterprise-Grade Generative AI
+
+Amazon Bedrock can be used to build **production-ready generative AI applications** with enterprise-level capabilities for:
+
+- Security
+- Privacy
+- Scalability
+
+#### Multimodal Content Generation
+
+Bedrock can be used to create applications capable of generating **multiple types of content**.
+
+For example:
+
+- Text
+- Images
+
+This makes it suitable for applications that require multimodal generative AI capabilities.
+
+#### Advanced Conversational AI
+
+Amazon Bedrock can be used to develop advanced **conversational AI agents** that connect to enterprise data.
+
+These agents can use organizational information to provide more accurate and relevant responses.
+
+---
+
+## Amazon Q Products
+
+**Amazon Q** is a generative AI assistant designed to help organizations:
+
+- Streamline business processes
+- Reach decisions faster
+- Improve employee productivity
+- Gain insights from organizational data
+- Accelerate everyday tasks
+
+Amazon Q consists of two main products:
+
+1. **Amazon Q Business**
+2. **Amazon Q Developer**
+
+---
+
+## Amazon Q Business
+
+**Amazon Q Business** is a generative AI assistant that can answer questions, help solve problems, and perform actions using information and expertise contained within an organization's **information repositories**.
+
+It provides tailored assistance through secure connections to commonly used business systems.
+
+This allows employees to interact with organizational information using natural language rather than manually searching through multiple systems.
+
+### Use Cases
+
+- Information requests
+- Automated workflows
+- Insight extraction
+
+### Key Concept
+
+> **Amazon Q Business = AI assistant for business information, questions, workflows, and insights**
+
+---
+
+## Amazon Q Developer
+
+**Amazon Q Developer** is a generative AI assistant designed to help developers write code and accelerate software development.
+
+It provides **code recommendations** for programming languages and applications including:
+
+- C#
+- Java
+- JavaScript
+- Python
+- TypeScript
+
+Amazon Q Developer integrates with multiple **Integrated Development Environments (IDEs)**.
+
+It can help developers write code faster by generating:
+
+- Individual code suggestions
+- Complete functions
+- Logical blocks of code
+
+### Key Concept
+
+> **Amazon Q Developer = Generative AI assistant for software development and coding**
+
+---
+
+## AWS Generative AI Solutions — Quick Comparison
+
+| AWS Service | Primary Purpose | Key Capability |
+|---|---|---|
+| **Amazon SageMaker JumpStart** | Accelerate ML development | Pre-trained models, ML solutions, fine-tuning, experimentation |
+| **Amazon Bedrock** | Build generative AI applications | Access and customize Foundation Models through a unified API |
+| **Amazon Q Business** | Assist business users | Questions, business data, workflows, insights |
+| **Amazon Q Developer** | Assist developers | Code recommendations, functions, and code generation |
+
+---
+
+## Exam Memory
+
+> **SageMaker JumpStart → Pre-built ML models + Fine-tuning + Rapid deployment**
+
+> **Amazon Bedrock → Foundation Models + Unified API + Generative AI applications**
+
+> **Amazon Q Business → Business information + Questions + Insights + Workflows**
+
+> **Amazon Q Developer → Coding + Code recommendations + Software development**
+
+### Simple Mental Model
+
+```
+AWS Generative AI
+        |
+        +----------------------+
+        |                      |
+        v                      v
+SageMaker JumpStart        Amazon Bedrock
+        |                      |
+        v                      v
+Pre-built ML models       Foundation Models
+Fine-tuning               Generative AI apps
+Rapid deployment          Unified API
+                               |
+                               v
+                         Amazon Q
+                         /       \
+                        /         \
+                       v           v
+                 Q Business   Q Developer
+                    |              |
+              Business AI       Coding AI
+
+```
