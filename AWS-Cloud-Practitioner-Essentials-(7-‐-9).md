@@ -505,3 +505,40 @@ You can create up to **15 replica instances** that share the same underlying sto
                        ...
                   Up to 15 Replicas
 ```
+---
+
+## Introduction to AI and Machine Learning
+
+## Artificial Intelligence (AI)
+
+**Artificial Intelligence (AI)** is a broad field of technology focused on developing **intelligent computer systems** that can perform tasks that typically require human-like intelligence.
+
+AI systems can be designed to perform tasks such as:
+
+- Understanding information
+- Recognizing patterns
+- Making decisions
+- Solving problems
+- Learning from information
+- Performing human-like tasks
+
+### Key Concept
+
+> **AI = The broader field of creating intelligent computer systems capable of performing human-like tasks.**
+
+---
+
+## Machine Learning (ML)
+
+**Machine Learning (ML)** is a branch of **Artificial Intelligence** that enables machines to perform complex tasks **without being explicitly programmed with every instruction or rule**.
+
+Instead of manually defining every rule, machine learning systems are **trained using historical data**.
+
+During training, the ML system analyzes large amounts of historical data to identify **patterns and relationships** within that data.
+
+These learned patterns are used to create an **ML model**.
+
+The trained model can then be applied to **new, previously unseen data** to make predictions or decisions based on the patterns it learned during training.
+
+### Machine Learning Process
+
