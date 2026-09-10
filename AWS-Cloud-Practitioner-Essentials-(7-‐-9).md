@@ -1382,3 +1382,335 @@ Rapid deployment          Unified API
               Business AI       Coding AI
 
 ```
+## Introduction to Data Analytics
+
+### Data Pipelines for ETL Processes
+
+Both AI/ML and traditional data analytics need clean and accessible data in a format that can be effectively used by analytics tools and AI algorithms.
+
+**ETL (Extract, Transform, Load)** processes are commonly used to prepare data for these purposes.
+
+With ETL, you perform the following steps:
+
+1. **Extract** the data from various sources and store it.
+2. **Transform** the data into a consistent, usable format for downstream tools to consume.
+3. **Load** the transformed data into a destination system, such as a data warehouse or analytics platform.
+
+### Data Pipelines
+
+Data pipelines are automated workflows that make the ETL process more efficient, consistent, and repeatable.
+
+AWS provides a suite of integrated services that can be combined to build and operate data pipelines.
+
+---
+
+### Data Analytics
+
+Data analytics is the process of transforming raw historical data to uncover valuable **insights, patterns, and trends**.
+
+Traditional data analysis can be applied to many important use cases, including:
+
+- Loan companies explaining lending decisions to customers.
+- Medical researchers analyzing clinical trial data through hypothesis testing.
+- Insurance companies making their risk assessment models transparent to regulators.
+
+---
+
+### AWS Data Pipeline Services
+
+Let's look at the AWS services commonly used within a typical AWS data pipeline.
+
+---
+
+## Data Ingestion Services
+
+**Data ingestion** involves moving data from source systems into a chosen storage solution.
+
+The type of ingestion depends on how quickly the data needs to be available:
+
+- **Real-time ingestion** is used when data is needed immediately.
+- **Batch ingestion** is used when some latency or delay is acceptable.
+
+### Amazon Kinesis Data Streams
+
+**Amazon Kinesis Data Streams** can be used for real-time ingestion of terabytes of data from sources such as:
+
+- Applications
+- Data streams
+- Sensors
+
+Kinesis Data Streams is a **serverless service** that can provide automatic provisioning and scaling when operating in on-demand mode.
+
+> **Key Concept:** Kinesis Data Streams is primarily used for **real-time data ingestion and streaming** at large scale.
+
+### Amazon Data Firehose
+
+**Amazon Data Firehose** is an option for **near-real-time data ingestion**.
+
+This fully managed service provides automatic provisioning and scaling. It can also deliver data within seconds to destinations such as:
+
+- Data lakes
+- Data warehouses
+- Analytics services
+
+> **Key Concept:** Data Firehose is designed for **near-real-time data delivery** into analytics and storage destinations.
+
+### Kinesis Data Streams vs. Data Firehose
+
+| Service | Primary Purpose | Data Delivery |
+|---|---|---|
+| **Amazon Kinesis Data Streams** | Real-time data ingestion and streaming | Real-time |
+| **Amazon Data Firehose** | Managed delivery of streaming data | Near real-time |
+
+---
+
+## Data Storage Services
+
+Data can originate from many different sources.
+
+To gain useful insights, organizations commonly consolidate data into a central storage location.
+
+Two common storage approaches are:
+
+- **Data lakes** — Flexible storage for large amounts of raw data.
+- **Data warehouses** — More structured storage optimized for business intelligence and analytics.
+
+### Data Lakes
+
+Flexible **data lakes** can store vast amounts of raw data.
+
+They can contain different types of data, including structured, semi-structured, and unstructured information.
+
+### Data Warehouses
+
+More structured **data warehouses** are designed and optimized for business intelligence and analytical workloads.
+
+---
+
+### Amazon S3
+
+**Amazon S3** is a popular choice for building data lakes.
+
+S3 is an **object storage service** that can securely store virtually any amount of:
+
+- Structured data
+- Semi-structured data
+- Unstructured data
+
+Amazon S3 is also **fully elastic**, automatically scaling as data is added or removed.
+
+> **Key Concept:** Amazon S3 is commonly used as the storage layer for a **data lake**.
+
+---
+
+### Amazon Redshift
+
+**Amazon Redshift** is a fully managed **data warehouse service** that can store petabytes of structured and semi-structured data.
+
+Its scalability and pay-as-you-go pricing model allow organizations to analyze large datasets cost-effectively.
+
+> **Key Concept:** Amazon Redshift is primarily a **data warehouse for large-scale analytics**.
+
+---
+
+## Data Cataloging Services
+
+### AWS Glue Data Catalog
+
+**AWS Glue Data Catalog** provides a centralized, scalable, and managed **metadata repository**.
+
+It enhances **data discovery** and improves the overall efficiency of data pipelines by providing metadata to different data stores and analytics services.
+
+Metadata can help describe information about datasets, including their structure, location, and characteristics.
+
+> **Key Concept:** AWS Glue Data Catalog = **centralized metadata repository and data discovery**.
+
+---
+
+## Data Processing Services
+
+### AWS Glue
+
+**AWS Glue** is a fully managed **ETL service** that makes data preparation:
+
+- Simpler
+- Faster
+- More cost-effective
+
+AWS Glue ETL jobs can use the **AWS Glue Data Catalog** to access metadata about data sources.
+
+This metadata can help inform the transformations defined within the ETL script.
+
+> **Key Concept:** AWS Glue = **managed ETL and data preparation**.
+
+---
+
+### Amazon EMR
+
+**Amazon EMR** is designed for **large-scale data processing** and is particularly suitable for organizations with existing big data expertise.
+
+Amazon EMR automatically handles:
+
+- Infrastructure provisioning
+- Cluster management
+- Scaling
+
+Amazon EMR supports popular big data frameworks such as:
+
+- **Apache Spark**
+- **Apache Hadoop**
+- **Apache Hive**
+
+> **Key Concept:** Amazon EMR = **large-scale big data processing using frameworks such as Spark, Hadoop, and Hive**.
+
+---
+
+### Amazon Athena
+
+With **Amazon Athena**, you can run SQL queries to analyze data from:
+
+- Relational data sources
+- Nonrelational data sources
+- Object data sources
+- Custom data sources
+
+Athena is a **fully managed, serverless service**.
+
+It can access data hosted in environments such as:
+
+- Amazon S3
+- On-premises environments
+- Multi-cloud environments
+
+Athena provides a cost-effective approach to data analysis because you pay for the queries you run rather than managing dedicated query infrastructure.
+
+> **Key Concept:** Amazon Athena = **serverless SQL querying and analysis across different data sources**.
+
+---
+
+### Amazon Redshift
+
+**Amazon Redshift** is a fully managed **data warehouse solution**.
+
+Its architecture uses:
+
+- **Columnar storage**
+- **Massively parallel processing (MPP)**
+
+These capabilities make Redshift well suited for analyzing large datasets.
+
+You can use Redshift to perform complex SQL queries against large datasets for **frequent, high-performance analytical workloads**.
+
+> **Key Concept:** Amazon Redshift = **high-performance analytics and complex SQL over large datasets**.
+
+---
+
+### Amazon QuickSight
+
+**Amazon QuickSight** allows both technical and non-technical users to quickly create modern, interactive:
+
+- Dashboards
+- Reports
+- Data visualizations
+
+QuickSight can use data from various sources without requiring users to manage the underlying infrastructure.
+
+### Amazon Q in QuickSight
+
+**Amazon Q in QuickSight** provides **natural language query capabilities**.
+
+Business analysts and other users can use natural language to:
+
+- Build insights
+- Discover insights
+- Explore data
+- Share meaningful insights
+
+This allows users to work with analytical information and generate insights within seconds.
+
+> **Key Concept:** QuickSight = **interactive dashboards and business intelligence**.
+
+> **Key Concept:** Amazon Q in QuickSight = **natural language interaction with analytics and insights**.
+
+---
+
+### Amazon OpenSearch Service
+
+**Amazon OpenSearch Service** allows users to search for relevant content using:
+
+- Precise keyword matching
+- Natural language queries
+
+OpenSearch Service also provides **unified dashboards** for real-time data visualization.
+
+You can use these capabilities to analyze and monitor:
+
+- Logs
+- Traces
+- Metrics
+- Application data
+
+This makes OpenSearch Service useful for searching, monitoring, analyzing, and visualizing operational data from applications.
+
+> **Key Concept:** Amazon OpenSearch Service = **search, visualization, and analysis of logs, traces, metrics, and other operational data**.
+
+---
+
+# AWS Data Analytics Pipeline
+
+A typical AWS data analytics pipeline can be understood as a series of stages:
+
+```
+Data Sources
+     |
+     v
+Data Ingestion
+(Kinesis Data Streams / Data Firehose)
+     |
+     v
+Data Storage
+(S3 / Redshift)
+     |
+     v
+Data Cataloging
+(Glue Data Catalog)
+     |
+     v
+Data Processing
+(AWS Glue / Amazon EMR)
+     |
+     v
+Data Analytics
+(Athena / Redshift)
+     |
+     v
+Visualization & Insights
+(QuickSight / Amazon Q)
+     |
+     v
+Search & Monitoring
+(OpenSearch Service)
+
+```
+
+# Data Analytics and AI/ML
+
+## Data Analytics and AI/ML Architecture Diagram
+
+### Delivering Customer Data for Analysis and ML Model Training
+
+Let's review the solution discussed in the video.
+
+An e-commerce company uses an **automated data pipeline** to ingest, process, and deliver data to multiple stakeholders.
+
+As a result, **data scientists** and **ML engineers** can use the same dataset for:
+
+- Data analysis
+- ML model training
+
+### Core Concept
+
+The automated data pipeline ensures that customer data can be collected, processed, and made available to different teams from a common data source.
+
+<img width="1680" height="576" alt="AWS VPC and Gateways" src="https://github.com/user-attachments/assets/d3268754-18de-4bf4-82b7-8f4e31dfd0fd" />
+---
