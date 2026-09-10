@@ -1714,3 +1714,494 @@ The automated data pipeline ensures that customer data can be collected, process
 
 <img width="1680" height="576" alt="AWS VPC and Gateways" src="https://github.com/user-attachments/assets/d3268754-18de-4bf4-82b7-8f4e31dfd0fd" />
 ---
+
+# Introduction to Security on AWS
+
+## Authentication and Authorization
+
+**Authentication** is the process of verifying the identity of a user or entity by using credentials such as a username and password combination.
+
+- **Use case:** An employee logs in to an employee portal.
+
+**Authorization** determines what access rights and permissions an authenticated user has. These permissions define which actions the user is allowed to perform within a system or application.
+
+- **Use case:** An employee can only access their own employee records within the employee portal.
+
+---
+
+## AWS Shared Responsibility Model
+
+Cloud security is a **shared responsibility** between the customer and AWS.
+
+The **AWS Shared Responsibility Model** defines which security responsibilities belong to AWS and which belong to the customer.
+
+### Customers: Security *in* the Cloud
+
+When using AWS services, customers maintain complete control over their content.
+
+As a result, customers are responsible for securing the resources, data, systems, and applications that they create and manage in the AWS Cloud.
+
+Customer responsibilities include:
+
+- Managing the security of data, systems, and applications.
+- Deciding which data and workloads to store or run in AWS.
+- Determining which AWS services to use.
+- Controlling who has access to environments and resources.
+
+> **Key Concept:** Customers are responsible for **security in the cloud**.
+
+### AWS: Security *of* the Cloud
+
+AWS is responsible for **security of the cloud**.
+
+AWS operates, manages, and controls the underlying components across the different layers of AWS infrastructure.
+
+AWS responsibilities include securing:
+
+- The foundational software that powers AWS services.
+- The virtualization layer.
+- The hardware and global infrastructure supporting AWS data centers.
+- AWS Regions.
+- Availability Zones.
+- Edge locations.
+
+This includes protecting the physical and foundational infrastructure on which AWS services operate.
+
+> **Key Concept:** AWS is responsible for **security of the cloud**.
+
+---
+
+## AWS Security Controls
+
+AWS provides multiple security mechanisms and controls that help protect cloud resources.
+
+These security controls can help organizations:
+
+- **Prevent** security incidents through appropriate permission and access management.
+- **Protect** networks, applications, and data.
+- **Detect and respond** to security incidents as they occur.
+
+### Core Security Objectives
+
+---
+
+# AWS Identity and Access Management (IAM)
+
+> **Securely manage identities and access to AWS services and resources.**
+
+One of the most effective ways to prevent security incidents before they occur is through proper **permission and access management**.
+
+**AWS Identity and Access Management (IAM)** allows you to control who can access AWS resources and what actions they are permitted to perform.
+
+By default, **all actions are denied**. You must explicitly grant permissions to a user, group, or role before they can perform actions within your AWS account.
+
+## Principle of Least Privilege
+
+When granting permissions, you should provide access only when it is **needed** and only to the resources and actions required.
+
+This concept is known as the **principle of least privilege**.
+
+![AWS IAM Principle of Least Privilege](https://skillbuilder.aws/cds/c914d245-52a1-4bdf-9b26-2233b735b3c6/scormcontent/assets/M09_AWSSecurityControls_pr.png)
+
+> **Principle of Least Privilege:** Only give people and systems access to the resources and actions they need — and nothing more.
+
+### Why Least Privilege Matters
+
+The principle of least privilege helps reduce security risks by limiting unnecessary access.
+
+Instead of giving users broad permissions, provide only the permissions required to perform their specific responsibilities.
+
+<img width="1525" height="675" alt="M09_IAMIdentities" src="https://github.com/user-attachments/assets/80ca3288-03fe-4431-8f75-91d64b92e1b8" />
+
+### Additional Access Management Services
+
+Let's examine some additional AWS services that can help enforce the **principle of least privilege** across AWS environments.
+
+Collectively, these services help streamline the administration of AWS environments while strengthening security practices.
+
+---
+
+## AWS IAM Identity Center
+
+![AWS IAM Identity Center](https://skillbuilder.aws/cds/c914d245-52a1-4bdf-9b26-2233b735b3c6/scormcontent/assets/Icon_AWSIAM_IdentityCenter.png)
+
+**AWS IAM Identity Center** centralizes identity and access management across:
+
+- AWS accounts
+- Applications
+- Connected AWS services
+
+IAM Identity Center can also connect to an existing **identity source** and provide your workforce with **single sign-on (SSO)** access to connected AWS services and accounts.
+
+This approach is known as **federated identity management**.
+
+### Federated Identity Management
+
+> **Federated identity management** is a system that allows users to access multiple applications, services, or domains using a single set of credentials.
+
+### Key Concept
+
+**IAM Identity Center → Centralized identity management + Single Sign-On + Multiple AWS accounts/applications**
+
+---
+
+## AWS Secrets Manager
+
+![AWS Secrets Manager](https://skillbuilder.aws/cds/c914d245-52a1-4bdf-9b26-2233b735b3c6/scormcontent/assets/Icon_AWSSecretsManager.png)
+
+**AWS Secrets Manager** provides a secure way to manage, rotate, and retrieve sensitive credentials and other secrets throughout their lifecycle.
+
+It can be used to manage information such as:
+
+- Database credentials
+- API keys
+- Passwords
+- Other sensitive secrets
+
+Using Secrets Manager helps keep applications, services, and IT resources secure.
+
+### Secrets
+
+> **Secrets** are confidential or private information intended to be known only by specific individuals or groups.
+
+Examples include:
+
+- Passwords
+- Database credentials
+- API keys
+
+### Key Concept
+
+**Secrets Manager → Store + Retrieve + Rotate sensitive credentials and secrets**
+
+---
+
+## AWS Systems Manager
+
+![AWS Systems Manager](https://skillbuilder.aws/cds/c914d245-52a1-4bdf-9b26-2233b735b3c6/scormcontent/assets/Icon_AWSSystemsManager.png)
+
+**AWS Systems Manager** provides a centralized view of nodes across:
+
+- AWS accounts
+- AWS Regions
+- Multi-cloud environments
+- Hybrid environments
+
+With Systems Manager, you can quickly access information about nodes, including:
+
+- Node IDs
+- Operating system details
+
+You can also use Systems Manager to automate administrative and security-related tasks, such as:
+
+- Registry edits
+- User management
+- Security patching
+
+### What Are Nodes?
+
+> **Nodes** are connection points within a network, system, or structure.
+
+In AWS Systems Manager, nodes can represent managed computing resources that you need to monitor, manage, and maintain.
+
+### Key Concept
+
+**Systems Manager → Centralized management + Automation + Patching**
+
+---
+
+# Additional Access Management Services — Quick Reference
+
+| AWS Service | Primary Purpose | Key Features |
+|---|---|---|
+| **AWS IAM Identity Center** | Centralized identity and access management | Single Sign-On, federated identity, multiple AWS accounts and applications |
+| **AWS Secrets Manager** | Secure management of secrets | Store, retrieve, and rotate credentials, API keys, and passwords |
+| **AWS Systems Manager** | Centralized management of computing nodes | Node information, automation, user management, registry edits, security patching |
+
+---
+
+# Exam Memory
+
+> **IAM Identity Center** → **Identity + SSO + Multiple AWS accounts**
+
+> **Secrets Manager** → **Passwords + Database credentials + API keys + Rotation**
+
+> **Systems Manager** → **Manage nodes + Automation + Patching**
+
+### Simple Mental Model
+
+```
+AWS IAM Identity Center
+        |
+        v
+WHO can access AWS?
+        |
+        v
+Single Sign-On / Federated Identity
+
+
+AWS Secrets Manager
+        |
+        v
+WHAT sensitive credentials are being used?
+        |
+        v
+Store / Retrieve / Rotate Secrets
+
+
+AWS Systems Manager
+        |
+        v
+WHAT resources need to be managed?
+        |
+        v
+Manage / Automate / Patch Nodes
+```
+
+---
+
+# Protecting Networks and Applications
+
+## Network and Application Attacks
+
+Network and application protection is another vital component of a secure environment on AWS.
+
+In the previous video, you learned about **Denial of Service (DoS)** attacks that might be used against your enterprise.
+
+Let's review how these denial of service attacks work.
+
+### DoS Attacks
+
+In a **Denial of Service (DoS)** attack, an attacker floods a web application with excessive network traffic.
+
+If the web application becomes overloaded and can no longer respond, legitimate customer requests may be denied.
+
+### DDoS Attacks
+
+In a **Distributed Denial of Service (DDoS)** attack, an attacker can use multiple infected computers, sometimes called **zombie bots**, to unknowingly send excessive traffic to a web application.
+
+Because the traffic comes from multiple systems, it can be more difficult to distinguish the attack traffic from legitimate requests.
+
+---
+
+## AWS Network and Application Protection
+
+AWS automatically provides protection against many low-level, brute-force attacks, including DDoS attacks, through its built-in infrastructure and network architecture.
+
+AWS infrastructure extends across the globe and includes:
+
+- **AWS Regions**
+- **Availability Zones**
+- **Edge locations**
+
+This distributed infrastructure is designed to make it difficult for attackers to overwhelm AWS systems.
+
+Let's review some of the ways AWS infrastructure and services provide network and application protection.
+
+---
+
+## AWS Protection Through Infrastructure
+
+### Security Groups
+
+**Security groups** control which network traffic is allowed to reach AWS resources.
+
+They operate at the AWS network level and can help absorb and manage large amounts of traffic by taking advantage of the capacity available within an AWS Region.
+
+> **Key Concept:** Security Groups help control which network traffic is allowed to reach your resources.
+
+### Elastic Load Balancing (ELB)
+
+**Elastic Load Balancing (ELB)** receives incoming traffic before forwarding it to your application servers.
+
+It distributes traffic across available resources so that a single frontend or application server is less likely to become overwhelmed.
+
+Like security groups, ELB operates at the **AWS Region level**.
+
+```
+Users
+  |
+  | Incoming Traffic
+  v
++---------------------------+
+| Elastic Load Balancing    |
+|          (ELB)            |
++-------------+-------------+
+              |
+        +-----+-----+
+        |           |
+        v           v
+   Application  Application
+     Server 1     Server 2
+```
+# Data Encryption
+
+Much of what you do on AWS is driven by data. Keeping your data secure is important for ensuring that applications operate reliably and for maintaining customer trust.
+
+**Encryption** is a key component of data protection. It helps prevent unauthorized users from accessing sensitive information.
+
+Let's review how data encryption works.
+
+## Encryption Basics
+
+Data encryption works similarly to a **lock-and-key mechanism**.
+
+If you have the correct key, you can access the encrypted data. Without the appropriate key, the encrypted information cannot be accessed in its usable form.
+
+For example, imagine that you need to protect a customer's profile information.
+
+An **encryption key** is used to transform the customer's profile information into a randomized and unreadable set of characters.
+
+When the application needs to access the customer's information, such as their name, a **decryption key** is used to convert the encrypted data back into a usable form.
+
+# AWS Data Protection
+
+AWS provides a variety of methods for protecting data. These include **built-in data protection features** within AWS storage services, as well as dedicated services designed to provide enhanced data protection.
+
+Let's review some of the key AWS data protection methods.
+
+![AWS Data Protection](https://skillbuilder.aws/cds/c914d245-52a1-4bdf-9b26-2233b735b3c6/scormcontent/assets/UyFy-e/M09_AWSSecurityControls_pr.png)
+
+---
+
+## AWS Built-in Data Protection
+
+AWS services include built-in features that help protect data.
+
+### Amazon S3
+
+By default, all new **Amazon S3 buckets** have encryption configured, and all objects uploaded to S3 are encrypted **at rest**.
+
+> **Key Concept:** Amazon S3 provides encryption at rest for uploaded objects.
+
+### Amazon EBS
+
+**Amazon EBS volumes and snapshots** can be encrypted at rest.
+
+This includes both:
+
+- Boot volumes
+- Data volumes
+
+of an **Amazon EC2 instance**.
+
+> **Key Concept:** EBS supports encryption at rest for both volumes and snapshots.
+
+### Amazon DynamoDB
+
+**Amazon DynamoDB** provides server-side encryption at rest for all table data.
+
+The encryption keys are stored and managed through **AWS Key Management Service (AWS KMS)**.
+
+> **Key Concept:** DynamoDB table data is encrypted at rest using server-side encryption, with encryption keys stored in AWS KMS.
+
+---
+
+# AWS Data Protection Services
+
+AWS also provides dedicated services that help organizations protect and manage their data.
+
+---
+
+## AWS Key Management Service (AWS KMS)
+
+![AWS KMS](https://skillbuilder.aws/cds/c914d245-52a1-4bdf-9b26-2233b735b3c6/scormcontent/assets/Icon_AWSKMS.png)
+
+**AWS Key Management Service (AWS KMS)** allows you to create and manage **cryptographic keys**.
+
+These keys can be used to:
+
+- Encrypt data.
+- Decrypt data.
+- Control how encryption keys are used across AWS services.
+- Control how encryption keys are used by applications.
+
+You can also control which identities are allowed to manage your keys.
+
+For example, you can specify which:
+
+- IAM users
+- IAM roles
+
+are permitted to manage encryption keys.
+
+Your keys remain within **AWS KMS** and do not leave the service.
+
+You can also temporarily disable keys so that they can no longer be used.
+
+### Cryptographic Keys
+
+> **Cryptographic keys** are random strings of characters used to lock (encrypt) and unlock (decrypt) data.
+
+# Detecting and Responding to Security Incidents
+
+## Detection and Response Services
+
+Preventing and protecting against security threats are important methods for securing your AWS resources.
+
+However, you should also be prepared to **detect and respond to security incidents** that may occur.
+
+AWS provides a variety of services that can help you identify threats, investigate security incidents, and respond to them.
+
+The key services covered in this section are:
+
+- **Amazon Inspector**
+- **Amazon GuardDuty**
+- **Amazon Detective**
+- **AWS Security Hub**
+
+---
+
+## Amazon Inspector
+
+**Amazon Inspector** helps improve the security and compliance of applications by performing **automated security assessments**.
+
+Inspector can assess:
+
+- **Amazon EC2 instances**
+- **Containers**
+- **AWS Lambda functions**
+
+It checks applications and workloads for:
+
+- Security vulnerabilities
+- Deviations from security best practices
+- Open or unintended access to EC2 instances
+- Vulnerable software versions
+
+### Security Findings
+
+You can view completed assessments in the **Amazon Inspector console**.
+
+These assessments provide a list of security findings that are:
+
+- Identified by Amazon Inspector
+- Prioritized according to severity
+- Accompanied by detailed descriptions
+- Provided with recommendations for remediation
+
+The findings can also be retrieved programmatically through an **API**.
+
+> **Key Concept:** Amazon Inspector performs **automated security assessments** to identify vulnerabilities and security issues.
+
+### Inspector Mental Model
+
+```text
+EC2 / Containers / Lambda
+           |
+           v
+   Amazon Inspector
+           |
+           v
+Automated Security Assessment
+           |
+           v
+  Security Vulnerabilities
+           |
+           v
+ Prioritized Findings
+           |
+           v
+ Remediation Recommendation
+```
+
