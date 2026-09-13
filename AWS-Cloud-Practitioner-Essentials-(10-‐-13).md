@@ -1423,3 +1423,676 @@ The company could then work with an AWS Partner specializing in:
 
 The AWS Partner could help improve the website's ability to personalize customer experiences.
 
+## Introduction to Migration
+
+AWS provides a structured approach to help organizations plan, prepare for, and execute migrations to the AWS Cloud.
+
+The migration process can be divided into **three sequential phases**:
+
+1. **Assess**
+2. **Mobilize**
+3. **Migrate and Modernize**
+
+AWS provides services and tools to support organizations throughout each phase. The services listed here are core examples rather than an exhaustive list of every AWS migration service.
+
+---
+
+## Three Phases of the Migration Process
+
+```
+┌──────────────┐
+│    ASSESS    │
+│              │
+│ Build the    │
+│ business case│
+│ + assess     │
+│ readiness    │
+└──────┬───────┘
+       │
+       ▼
+┌──────────────┐
+│   MOBILIZE   │
+│              │
+│ Prepare the  │
+│ organization │
+│ + resources  │
+└──────┬───────┘
+       │
+       ▼
+┌──────────────────────┐
+│ MIGRATE & MODERNIZE  │
+│                      │
+│ Execute the migration│
+│ + modernize workloads│
+└──────────────────────┘
+```
+
+## AWS Cloud Adoption Framework
+
+### Improve Your Cloud Readiness
+
+When an organization migrates to the AWS Cloud, there are many important planning activities, stakeholder groups, and best practices to consider.
+
+The **AWS Cloud Adoption Framework (AWS CAF)** helps organizations understand where to begin and provides a structured approach for preparing for cloud adoption.
+
+---
+
+## AWS CAF
+
+The **AWS Cloud Adoption Framework (AWS CAF)** is a framework that brings together AWS experience, guidance, and best practices to help organizations prepare for and manage their migration to the AWS Cloud.
+
+AWS CAF provides tools and guidance to help organizations:
+
+- Accelerate their cloud migration journey.
+- Organize the resources required for cloud adoption.
+- Align management and stakeholders during the transition.
+- Improve cloud readiness.
+- Reduce risks associated with cloud adoption.
+
+---
+
+### Benefits of AWS CAF
+
+AWS CAF can help organizations:
+
+- Reduce **business risk** during cloud adoption.
+- Improve **sustainability**.
+- Increase **corporate transparency**.
+- Create new products and services.
+- Generate new revenue opportunities.
+- Reduce operational costs.
+- Increase employee productivity.
+- Improve customer experience.
+- Align business and IT objectives.
+
+---
+
+### Use Cases
+
+AWS CAF can be used to support the migration and transformation of:
+
+- Legacy infrastructure.
+- Applications.
+- Business processes.
+- IT operations.
+- Organizational processes.
+
+It can also help organizations:
+
+- Optimize existing business processes.
+- Modernize operations.
+- Develop new business models.
+- Identify opportunities created by moving to the cloud.
+
+---
+
+### AWS CAF Perspectives
+
+AWS CAF organizes cloud adoption considerations into **six perspectives**.
+
+```
+                    AWS Cloud Adoption Framework
+                               │
+        ┌──────────────────────┼──────────────────────┐
+        │                      │                      │
+     Business                People               Governance
+        │                      │                      │
+        └──────────────────────┼──────────────────────┘
+                               │
+        ┌──────────────────────┼──────────────────────┐
+        │                      │                      │
+      Platform               Security              Operations
+```
+
+# Seven Migration Strategies
+
+## Seven Migration Strategies
+
+**The most common paths to the cloud**
+
+When customers are migrating applications to the cloud, they can use seven common migration strategies. The decision on which strategy depends on factors such as the complexity of existing applications, business goals, time constraints, and available resources. Often, organizations will use a combination of these strategies across their application portfolio. By carefully considering each option and aligning it with specific applications and objectives, organizations can create a tailored migration plan that maximizes the benefits of cloud adoption while minimizing risks and disruptions.
+
+## Relocate
+
+Relocating is changing the hosting location to the cloud. This could be if applications are already virtual machines (VMs) or containers running on premises and then moving to the cloud.
+
+## Rehost
+
+Rehosting, also known as **lift-and-shift**, involves moving applications without changes.
+
+In a scenario of a large legacy migration, in which the company is looking to implement its migration and scale quickly to meet a business case, the majority of applications are rehosted.
+
+## Replatform
+
+Replatforming, also known as **lift, tinker, and shift**, involves making a few cloud optimizations to realize a tangible benefit. Optimization is achieved without changing the core architecture of the application.
+
+## Refactor
+
+Refactoring, also known as **re-architecting**, involves reimagining how an application is architected and developed by using features built for the cloud. Refactoring is driven by a strong business need to add features, scale, or improve performance that would otherwise be difficult to achieve in the application’s existing environment.
+
+## Repurchase
+
+Repurchasing involves moving from a traditional license to a **software-as-a-service (SaaS)** model.
+
+For example, a business might choose to implement the repurchasing strategy by migrating from a customer relationship management (CRM) system to a new sales force software.
+
+## Retain
+
+Retaining consists of keeping applications that are critical for the business in the source environment. This might include applications that require major refactoring before they can be migrated or work that can be postponed until a later time.
+
+## Retire
+
+Retiring is the process of removing applications that are no longer needed.
+
+# Migration Services and Tools
+
+## Assess Phase
+
+### Migration Evaluator
+
+The **Migration Evaluator** is a migration assessment service that helps you create a business case for AWS Cloud planning and migration. It uses a **data-driven approach** by analyzing your current state, target state, and developing a migration readiness plan with projected cloud costs.
+
+**Benefits:**
+
+- Removes the guesswork when migrating.
+- Provides visibility into multiple cost-effective cloud migration scenarios.
+- Provides insights into reusing existing software licensing, which can further reduce costs.
+
+**Use Cases:**
+
+You can use Migration Evaluator to:
+
+- Conduct broad-based discovery.
+- Take a snapshot of your current on-premises footprint to fine-tune licensing.
+- View server dependencies.
+- Gain visibility into multiple migration scenarios.
+- Estimate cloud costs.
+- Identify opportunities to reduce cloud costs.
+
+---
+
+## Mobilize Phase
+
+### Application Discovery Service
+
+The **AWS Application Discovery Service** discovers on-premises server inventory and connections.
+
+It gathers:
+
+- Configuration details.
+- Performance information.
+- Connection details.
+- Server information.
+- Database information.
+
+This information helps create a **detailed migration plan**.
+
+**Benefits:**
+
+With Application Discovery Service, you can:
+
+- Get a comprehensive snapshot of your on-premises inventory.
+- Integrate discovery data with other services such as **AWS Migration Hub**.
+- Protect the data collected by Application Discovery Service.
+
+**Use Cases:**
+
+You can use AWS Application Discovery Service to:
+
+- Conduct discovery and inventory.
+- Map connections and dependencies.
+- Generate a migration plan.
+
+## AWS Migration Hub
+
+**AWS Migration Hub** is a centralized hub that helps guide you through the migration process, from **discovery, assessment, and planning through to migration execution**.
+
+It provides tools, guidance, and automated recommendations to help teams collaborate and track their migration progress.
+
+### Benefits
+
+With AWS Migration Hub, you have:
+
+- One central location for your migration activities.
+- Expert guidance through **prescriptive journey templates**.
+- A centralized way to track migration progress.
+- Cost savings because there is **no additional charge to use Migration Hub**.
+
+### Use Cases
+
+You can use AWS Migration Hub for:
+
+- Migration assessment and planning.
+- Tracking migration progress and completion.
+- Collaboration between migration teams.
+- Modernization efforts.
+- Fast-tracking application refactoring.
+
+## Migrate and Modernize Phase
+
+As you start moving resources to the cloud, you might continue to use **AWS Migration Hub** to track your progress.
+
+You can also use Migration Hub during migration to modernize your applications.
+
+In the following lessons, you will explore database and data migrations. But first, let's look at another service that focuses on application migration: **AWS Application Migration Service**.
+
+## Application Migration Service
+
+**AWS Application Migration Service** is a tool for moving and improving on-premises and cloud-based applications.
+
+It helps customers:
+
+- Streamline application migrations.
+- Expedite the migration process.
+- Reduce the cost of migrating applications.
+- Modernize applications during migration.
+
+### Benefits
+
+The benefits of Application Migration Service include:
+
+- Supports migration from source infrastructure that runs a supported operating system (OS).
+- Makes it possible to modernize applications during migration.
+- Allows normal business operations to continue during the application replication process.
+- Reduces costs by using one tool for a wide range of applications.
+
+### Use Cases
+
+You can use **AWS Application Migration Service** for:
+
+- On-premises applications running on physical servers or infrastructure.
+- Cloud-based applications.
+- Moving applications between AWS Regions.
+- Modernizing applications during migration.
+
+## Database Migrations
+
+### Migrating Databases
+
+**Services to plan, migrate, and, if needed, convert**
+
+Migrating your database to the cloud can provide an opportunity to redesign and improve your database architecture.
+
+Because legacy systems and requirements change over time, you might also consider whether to migrate to an **AWS managed database service** or an **open source database** to reduce licensing costs.
+
+It is fairly simple to migrate data from one server to another when both are using the same database engine. This is known as a **homogeneous migration**.
+
+Moving to a different database engine, known as a **heterogeneous migration**, is more complex and might require changes to your application.
+
+The good news is that whether your migration is:
+
+- **Homogeneous** — same type of database to the same type.
+- **Heterogeneous** — one type of database to a different type.
+
+There are AWS services available to support the migration.
+
+---
+
+### AWS Database Migration Service (AWS DMS)
+
+**AWS Database Migration Service (AWS DMS)** makes it possible to quickly and securely migrate databases and perform ongoing data replication tasks for live databases and data warehouses.
+
+It provides a way to:
+
+- Plan databases.
+- Assess databases.
+- Convert databases.
+- Migrate databases.
+- Replicate data continuously.
+
+AWS DMS provides these capabilities through one central tool.
+
+### Benefits
+
+AWS DMS provides several benefits for database migrations:
+
+- Maintains high availability during migration.
+- Helps minimize downtime.
+- Supports **homogeneous migrations**.
+- Supports **heterogeneous migrations**.
+- Makes it possible to migrate terabyte-sized databases at a low cost.
+- Supports ongoing data replication.
+
+### Use Cases
+
+You can use AWS DMS to:
+
+- Move to managed databases.
+- Remove database licensing costs.
+- Replicate ongoing changes in your database.
+- Improve integration with data lakes.
+- Migrate databases to AWS.
+
+---
+
+### AWS Schema Conversion Tool (AWS SCT)
+
+If you want to change from a **commercial database to an open source database** during your migration, there are additional considerations.
+
+When the source and target databases use different database engines, you need to consider how to recreate existing resources, such as the **database schema**, in the target environment.
+
+A **schema** defines the structure and organization of data inside a database. It acts like a blueprint for:
+
+- Table structures.
+- Field types.
+- Relationships between items.
+- Other database objects.
+
+Recreating everything manually can be time-consuming.
+
+This is where the **AWS Schema Conversion Tool (AWS SCT)** can help.
+
+### What AWS SCT Does
+
+**AWS SCT** makes it possible to convert:
+
+- Database schemas.
+- Code objects.
+- Stored procedures.
+- Views.
+- Functions.
+
+These can be converted from one database engine to another.
+
+AWS SCT can also provide estimates of how much effort may be required for a conversion, which helps with migration planning.
+
+### Benefits
+
+AWS SCT simplifies database migrations by:
+
+- Automating schema analysis.
+- Providing conversion recommendations.
+- Automating schema conversion at scale.
+- Supporting popular databases and analytics services as source and target engines.
+- Reducing the manual time and resources required for database conversions.
+- Potentially saving weeks or months of manual work.
+
+### Use Cases
+
+You can use AWS SCT to:
+
+- Move from commercial databases to open source databases.
+- Migrate large data warehouse workloads.
+- Modernize database schemas.
+- Update database schemas in place.
+- Convert database schemas between different database engines.
+
+---
+
+## AWS DMS vs AWS SCT
+
+| Service | Primary Purpose |
+|---|---|
+| **AWS DMS** | Migrate and replicate database data |
+| **AWS SCT** | Convert database schemas and code between database engines |
+
+### 🧠 Exam Memory
+
+> **AWS DMS = Move the data**
+
+> **AWS SCT = Convert the database structure**
+
+```
+Different Database Engines
+          │
+          ▼
+      AWS SCT
+          │
+          │ Convert schema,
+          │ procedures, views,
+          │ functions, etc.
+          ▼
+   Target Database
+          │
+          ▼
+      AWS DMS
+          │
+          │ Migrate data
+          │ + replicate changes
+          ▼
+   Target Database
+```
+
+# Transferring Data Online
+
+## Transferring Data to and from the AWS Cloud
+
+### Online Data Transfer
+
+Several AWS services facilitate **online data transfer** to the AWS Cloud.
+
+In the previous lesson, you learned that **AWS Database Migration Service (AWS DMS)** transfers databases and their data to the AWS Cloud.
+
+In this lesson, you will identify services that can help with the considerations of transferring other types of data and files online.
+
+The three services covered are:
+
+- **AWS DataSync**
+- **AWS Transfer Family**
+- **AWS Direct Connect**
+
+When migrating data to the AWS Cloud, there are several considerations to keep in mind:
+
+- **Security** — Will the data get there safely?
+- **Data validation** — Will the data arrive correctly and completely?
+- **Scheduling** — When is the best time to transfer the data?
+- **Bandwidth requirements** — Is there enough network capacity to support the transfer?
+
+For the majority of data migration workloads, **AWS DataSync** will meet these requirements.
+
+---
+
+## AWS DataSync
+
+**AWS DataSync** is specifically designed to **automate and accelerate data transfers**.
+
+DataSync simplifies and accelerates the movement of large amounts of data between **on-premises storage** and AWS storage services such as **Amazon Simple Storage Service (Amazon S3)**.
+
+It automates many aspects of the data transfer process, including:
+
+- Running transfer instances.
+- Encryption.
+- Network optimization.
+- Data movement management.
+
+### Benefits
+
+The benefits of AWS DataSync include:
+
+- Streamlining secure data migrations.
+- Accelerating data transfers.
+- Managing data movement workloads.
+- Bandwidth throttling.
+- Migration scheduling.
+- Task filtering.
+- Task reporting.
+- Rapid data replication.
+
+### Use Cases
+
+You can use **AWS DataSync** to:
+
+- Migrate data to AWS.
+- Archive cold data.
+- Manage hybrid data workflows.
+- Replicate data between storage environments.
+
+---
+
+## AWS Transfer Family
+
+AWS Transfer Family provides **fully managed support for file transfers into and out of Amazon S3**.
+
+It supports multiple file-transfer protocols.
+
+A **transfer protocol** is a set of rules or standards that governs how data is moved from one location to another.
+
+The AWS Transfer Family provides fully managed support for secure file transfers using protocols such as:
+
+- **FTP** — File Transfer Protocol
+- **SFTP** — Secure File Transfer Protocol
+- **FTPS** — File Transfer Protocol Secure
+
+It can transfer files directly into and out of AWS storage services such as:
+
+- **Amazon S3**
+- **Amazon EFS**
+
+### Benefits
+
+The benefits of AWS Transfer Family include:
+
+- Simplifying the setup of file transfers.
+- Simplifying file-transfer management.
+- Reducing the need for complex infrastructure management.
+- Providing secure data transfers.
+- Supporting encryption and authentication.
+- Protecting data integrity and confidentiality.
+- Scaling to support file-transfer workloads.
+- Streamlining file-transfer workflows.
+
+### Use Cases
+
+You can use **AWS Transfer Family** to:
+
+- Modernize file-transfer processes.
+- Manage file transfers.
+- Simplify data sharing with employees and partners.
+- Integrate transactional business data into a unified data lake.
+- Transfer files securely into and out of AWS storage services.
+
+---
+
+## AWS DataSync vs AWS Transfer Family
+
+| Service | Primary Purpose |
+|---|---|
+| **AWS DataSync** | Automate and accelerate large-scale data transfers |
+| **AWS Transfer Family** | Managed file transfers using protocols such as FTP, SFTP, and FTPS |
+
+### 🧠 Exam Memory
+
+> **DataSync = Move large amounts of data**
+
+> **Transfer Family = Secure file transfers**
+
+---
+
+## Core Mental Model
+
+```
+ON-PREMISES / OTHER STORAGE
+            │
+            │
+      ┌─────┴─────┐
+      │           │
+      ▼           ▼
+ AWS DataSync   Transfer Family
+      │           │
+      │           │
+ Large-scale    File-based
+ data transfer  transfers
+      │           │
+      └─────┬─────┘
+            │
+            ▼
+       AWS STORAGE
+       ├── Amazon S3
+       └── Amazon EFS
+```
+
+# Transferring Data Offline
+
+## Alternatives for Data Migration
+
+### Transferring Data Offline
+
+Many customers prefer online migrations, but there are some customers who need to transfer data offline.
+
+An example would be if:
+
+- Bandwidth is limited.
+- The location is remote and has no internet access.
+- AWS Direct Connect is not an option.
+- There are very large volumes of data to transfer.
+
+For example, sending **petabytes of data over the internet** could take longer than simply sending a physical device.
+
+In these situations, AWS provides physical devices that can be used to transfer data offline.
+
+The following section focuses on **AWS Snowball Edge Storage Optimized devices**.
+
+---
+
+## Snowball Edge Storage Optimized Devices
+
+**AWS Snowball Edge Storage Optimized devices** are a solution for offline data migration when connecting to the internet might not be an option.
+
+These devices provide:
+
+- High-performance **NVMe storage**
+- Large storage capacity
+- High-speed data transfer
+- The ability to simplify **multi-petabyte data migrations**
+- Support for moving data from **on-premises locations to AWS**
+
+Snowball Edge devices are particularly useful when transferring large amounts of data over a network would be impractical or too slow.
+
+---
+
+## Benefits
+
+The benefits of Snowball Edge Storage Optimized devices include:
+
+- Better compute performance
+- Larger storage capacity
+- Data migration speeds of **gigabytes per second**
+- Support for data migration workloads where **offline transfer is required**
+
+---
+
+## Use Cases
+
+Snowball Edge devices can be used for:
+
+- **Offline data migration** when internet connectivity is limited or unavailable.
+- **Large-scale data migrations** where transferring data over the internet would take too long.
+- **Edge computing** when a secure and rugged device is required.
+
+---
+
+## Key Concept
+
+> **Snowball Edge = Offline Data Transfer**
+
+When transferring extremely large amounts of data over the internet is impractical, AWS Snowball Edge provides a **physical device for securely moving data to AWS**.
+
+---
+
+## Exam Memory
+
+- **Limited bandwidth** → Consider Snowball Edge
+- **No internet connection** → Consider Snowball Edge
+- **Petabytes of data** → Consider Snowball Edge
+- **Offline migration** → Snowball Edge
+- **Rugged edge computing device** → Snowball Edge
+
+### Simple Mental Model
+
+```
+Online Migration
+       │
+       ├── Internet
+       ├── AWS DataSync
+       └── AWS Direct Connect
+
+Offline Migration
+       │
+       └── AWS Snowball Edge
+               │
+               ├── Large data volumes
+               ├── Limited bandwidth
+               ├── No internet
+               └── Edge computing
+```
+
