@@ -1048,3 +1048,378 @@ IAM Access Analyzer can be used to:
 
 ---
 
+## Introduction to Pricing and Support
+
+### AWS Pricing, AWS Support, and Cost Optimization
+
+Understanding AWS pricing is important when designing, deploying, and managing cloud solutions.
+
+AWS pricing is based on several key principles that allow organizations to scale their infrastructure while controlling costs.
+
+---
+
+## Key Concepts of AWS Pricing
+
+### 1. Pay As You Go
+
+With the **Pay As You Go** pricing model, you pay for the AWS resources and services you actually use.
+
+This allows you to:
+
+- Adapt to changing business needs
+- Avoid paying for unused capacity
+- Reduce the risk of overprovisioning
+- Scale resources up or down as requirements change
+
+### Example
+
+```
+Business demand increases
+        ↓
+Use more AWS resources
+        ↓
+Pay for additional usage
+
+Business demand decreases
+        ↓
+Use fewer AWS resources
+        ↓
+Pay less
+```
+
+## AWS Pricing and Billing Services
+
+AWS provides several pricing and billing services and tools to help you:
+
+- **Forecast** AWS costs
+- **Track** AWS spending and usage
+- **Manage** budgets and costs
+- **View and analyze** AWS expenses
+- **Estimate** the cost of AWS solutions
+
+When you are new to AWS, these services can be difficult to distinguish because they all relate to AWS costs.
+
+The easiest way to remember them is to focus on their **primary purpose**.
+
+---
+
+## AWS Pricing and Billing Services
+
+### AWS Organizations
+
+**AWS Organizations** provides centralized management and governance of your AWS environment.
+
+With AWS Organizations, you can:
+
+- Create AWS accounts
+- Group accounts into **Organizational Units (OUs)**
+- Centrally manage multiple accounts
+- Apply organization-wide policies
+- Apply security policies at the account level
+- Consolidate billing for multiple AWS accounts
+- Use a single payment method for multiple accounts
+
+### Use Cases
+
+- Consolidate multiple AWS accounts into one central organization.
+- Implement organization-wide policies.
+- Centrally manage and govern AWS accounts.
+- Consolidate billing across multiple AWS accounts.
+
+### Mental Model
+
+```
+AWS Organizations
+        ↓
+Multiple AWS Accounts
+        ↓
+Centralized Management
+        ↓
+Governance + Policies
+        ↓
+Consolidated Billing
+```
+# AWS Support Plans
+
+## Types of AWS Support
+
+AWS offers several support plans designed for different customer needs.
+
+The plans range from **Basic Support** for customers getting started with AWS to **Enterprise Support** for organizations running complex, business-critical, and mission-critical workloads.
+
+Each higher-level plan builds on the previous level by adding:
+
+- More advanced support tools
+- Faster response times
+- More personalized technical guidance
+- Additional Trusted Advisor checks
+- Technical Account Management (TAM)
+
+---
+
+# AWS Support Plans
+
+| Support Plan | Recommended For | Response Times | Trusted Advisor | Technical Account Management |
+|---|---|---|---|---|
+| **Basic Support** | All AWS customers | No technical support response SLA | Core checks | Not included |
+| **Developer Support** | Experimenting and testing | < 24 hours for general guidance; < 12 hours when systems are impaired | Core checks | Not included |
+| **Business Support** | Production workloads | < 4 hours when production is impaired; < 1 hour when production is down | Full set of checks | Not included |
+| **Enterprise On-Ramp** | Production and business-critical workloads | < 30 minutes when a business-critical system is down | Full set of checks | Pool of TAMs |
+| **Enterprise Support** | Business-critical and mission-critical workloads | < 15 minutes when a business- or mission-critical system is down | Full set + prioritized recommendations | Designated TAM |
+
+---
+
+# Basic Support
+
+**Basic Support** is included with all AWS customers.
+
+It provides access to foundational AWS resources such as:
+
+- AWS documentation
+- Whitepapers
+- AWS re:Post
+- Core AWS Trusted Advisor checks
+
+Basic Support does not include Technical Account Management.
+
+### Best For
+
+> Customers who are getting started with AWS or managing workloads without requiring personalized technical support.
+
+---
+
+# Developer Support
+
+**Developer Support** is recommended for customers who are:
+
+- Experimenting with AWS
+- Testing AWS services
+- Developing applications
+
+### Response Times
+
+- **Less than 24 hours** for general guidance
+- **Less than 12 hours** when systems are impaired
+
+### Trusted Advisor
+
+- Core AWS Trusted Advisor checks
+
+### Technical Account Management
+
+- Not included
+
+### Best For
+
+> **Development, experimentation, and testing.**
+
+---
+
+## Business Support
+
+**Business Support** is the recommended minimum support tier for **production workloads**.
+
+### Response Times
+
+Includes the response times from the previous plan, plus:
+
+- **Less than 4 hours** when a production system is impaired
+- **Less than 1 hour** when a production system is down
+
+### Trusted Advisor
+
+- Full set of AWS Trusted Advisor checks
+
+### Technical Account Management
+
+- Not included
+
+### Best For
+
+> **Production workloads that require faster technical support.**
+
+---
+
+## Enterprise On-Ramp Support
+
+**Enterprise On-Ramp Support** is recommended for:
+
+- Production workloads
+- Business-critical workloads
+
+### Response Times
+
+Includes previous plan response times, plus:
+
+- **Less than 30 minutes** when a business-critical system is down
+
+### Trusted Advisor
+
+- Full set of AWS Trusted Advisor checks
+
+### Technical Account Management
+
+A **pool of Technical Account Managers (TAMs)** provides proactive guidance.
+
+### Best For
+
+> Organizations running **production and business-critical workloads** that need proactive technical guidance.
+
+---
+
+## Enterprise Support
+
+**Enterprise Support** is recommended for:
+
+- Business-critical workloads
+- Mission-critical workloads
+
+### Response Times
+
+Includes previous plan response times, plus:
+
+- **Less than 15 minutes** when a business-critical or mission-critical system is down
+
+### Trusted Advisor
+
+Includes:
+
+- Full set of AWS Trusted Advisor checks
+- Prioritized recommendations from the AWS account team
+
+### Technical Account Management
+
+A **designated Technical Account Manager (TAM)** provides:
+
+- Consultative architectural guidance
+- Operational guidance
+- Proactive recommendations
+- Best-practice guidance
+
+### Best For
+
+> Organizations running **business-critical and mission-critical workloads**.
+
+## AWS Marketplace and AWS Partner Network
+
+AWS provides two important ecosystems that help customers find software, solutions, services, and specialized expertise:
+
+- **AWS Marketplace** → Find, test, and purchase software and solutions.
+- **AWS Partner Network (APN)** → Work with AWS Partners that provide specialized solutions and services.
+
+---
+
+## AWS Marketplace
+
+## What Is AWS Marketplace?
+
+**AWS Marketplace** is a digital catalog containing **thousands of software listings from independent software vendors (ISVs)**.
+
+Customers can use AWS Marketplace to:
+
+- Find software that runs on AWS
+- Evaluate and test software
+- Purchase software
+- Review pricing options
+- Read reviews from other AWS customers
+- Explore solutions by industry
+- Explore solutions by use case
+
+Each listing provides information about the available solution, including **pricing options and customer reviews**.
+
+---
+
+## Solutions Available in AWS Marketplace
+
+AWS Marketplace provides solutions across many categories.
+
+### Software as a Service (SaaS)
+
+Examples include:
+
+- Business applications
+  - Project management tools
+- Marketing tools
+  - Customer engagement platforms
+- Collaboration tools
+  - File-sharing services
+
+> **SaaS = Software applications delivered as a service.**
+
+---
+
+### Machine Learning and AI
+
+AWS Marketplace includes ML and AI solutions such as:
+
+- Prebuilt machine learning models
+- Image recognition models
+- Natural language processing models
+- ML algorithms for training custom models
+
+These solutions can help organizations add AI/ML capabilities without having to build everything from scratch.
+
+---
+
+### Data and Analytics
+
+Examples include:
+
+- Business intelligence platforms
+- Data visualization and reporting tools
+- Data integration tools
+
+These solutions can help organizations collect, integrate, analyze, and visualize data.
+
+---
+
+## AWS Marketplace by Industry and Use Case
+
+AWS Marketplace also allows customers to explore solutions based on their **industry** and **business requirements**.
+
+### Example: Healthcare
+
+A healthcare organization could use AWS Marketplace to find solutions for:
+
+- Protecting patient records
+- Managing sensitive healthcare information
+- Analyzing medical data
+- Using machine learning to analyze patient histories
+- Predicting potential health risks
+
+The key idea is that customers can search for **solutions to specific business problems**, rather than only searching for individual software products.
+
+---
+
+## AWS Partner Network (APN)
+
+## What Is the AWS Partner Network?
+
+The **AWS Partner Network (APN)** is a global community of organizations that use AWS technologies, programs, expertise, and tools to build solutions and services for customers.
+
+AWS Partners work together with AWS to:
+
+- Build innovative solutions
+- Solve technical challenges
+- Deliver specialized services
+- Provide expertise
+- Create solutions tailored to specific business needs
+
+---
+
+## Working With AWS Partners
+
+Organizations can work with AWS Partners when they need specialized expertise or solutions.
+
+### Example
+
+A retail company might host its website on AWS.
+
+The company could then work with an AWS Partner specializing in:
+
+- Advanced analytics
+- Machine learning
+- Customer personalization
+
+The AWS Partner could help improve the website's ability to personalize customer experiences.
+
