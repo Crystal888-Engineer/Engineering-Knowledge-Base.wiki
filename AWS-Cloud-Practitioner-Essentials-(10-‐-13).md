@@ -74,9 +74,9 @@ Help ensure that an organization's **security practices and controls** meet the 
 - **Audit** → Review and assess
 - **Compliance** → Ensure requirements and standards are met
 
-# Amazon CloudWatch
+## Amazon CloudWatch
 
-## Watch Over Your Resources and Applications
+### Watch Over Your Resources and Applications
 
 **Amazon CloudWatch** is a monitoring and observability service that monitors your **AWS resources** and the **applications running on AWS in real time**.
 
